@@ -3,6 +3,8 @@ on:
   push:
     branches:
       - main
+  # Recover when a prior Autoupdate [ci skip] tip skipped this workflow.
+  workflow_dispatch:
 jobs:
   release:
     name: Release

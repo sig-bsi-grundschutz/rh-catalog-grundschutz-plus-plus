@@ -6,6 +6,8 @@ on:
 jobs:
   auto-content-update:
     name: Autoupdate content
+    # Skip the bot's own Autoupdate commit (no [ci skip] in message; see push.sh).
+    if: ${{ !contains(github.event.head_commit.message, 'Autoupdate') }}
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7
