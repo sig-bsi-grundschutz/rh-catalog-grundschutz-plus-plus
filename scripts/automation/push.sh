@@ -42,8 +42,15 @@ function github-branch-commit() {
         msg "Nothing to commit" 
         return 0 
     fi
-    # make Github CI skip this build
-    if ! git commit -m "Autoupdate [ci skip]" -s; then
+    # develop: no [ci skip] — tip may FF/squash onto main; main-push must still run
+    # (release + downstream). Re-entry on develop is blocked in dev-push.yml.
+    # main: keep [ci skip] so the release job's own Autoupdate push does not
+    # re-trigger Push to main.
+    local commit_msg="Autoupdate"
+    if [[ $GIT_BRANCH = main ]]; then
+        commit_msg="Autoupdate [ci skip]"
+    fi
+    if ! git commit -m "$commit_msg" -s; then
         err "failed to commit updates"
         return 1
     fi
