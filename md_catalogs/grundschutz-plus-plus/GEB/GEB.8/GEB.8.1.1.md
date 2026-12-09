@@ -1,4 +1,4 @@
-# GEB.8.1.1 - \[Verwahrung von Speichermedien\] Archiv
+# GEB.8.1.1 - \[Verwahrung von Speichermedien\] Kritische Medien ins Archiv
 
 ## Control Statement
 

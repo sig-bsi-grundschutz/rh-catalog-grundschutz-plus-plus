@@ -1,8 +1,14 @@
+---
+x-trestle-set-params:
+  konf.15.2-prm1:
+    values:
+---
+
 # KONF.15.2 - \[Ressourcenauslastung\] Begrenzung der Rechenleistung
 
 ## Control Statement
 
-Konfiguration für Anwendungen von Hostsystemen KANN die Rechenleistung einschränken.
+Konfiguration für Anwendungen von Hostsystemen KANN die Rechenleistung pro {{ insert: param, konf.15.2-prm1 }} einschränken.
 
 ## Control guidance
 

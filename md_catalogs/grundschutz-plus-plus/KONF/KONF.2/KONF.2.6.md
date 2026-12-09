@@ -1,4 +1,4 @@
-# KONF.2.6 - \[Konfiguration von Systemen\] Automatische Konfigurationsverwaltung
+# KONF.2.6 - \[Konfiguration von Systemen\] Mobile Device Management
 
 ## Control Statement
 

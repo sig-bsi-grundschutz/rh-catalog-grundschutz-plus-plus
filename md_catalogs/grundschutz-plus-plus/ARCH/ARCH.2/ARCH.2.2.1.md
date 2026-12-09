@@ -1,4 +1,4 @@
-# ARCH.2.2.1 - \[Netzdesign\] Externe Netzanschlüsse
+# ARCH.2.2.1 - \[Netzdesign\] Externe Netzanschlüsse einschränken
 
 ## Control Statement
 

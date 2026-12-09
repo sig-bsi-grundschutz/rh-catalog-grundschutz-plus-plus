@@ -1,8 +1,8 @@
-# BER.5.1 - \[Umgang mit Authentisierungsmitteln\] Vorgehensweise zur Ausgabe
+# BER.5.1 - \[Umgang mit Authentisierungsmitteln\] Ausgabe, Registrierung und Zuordnung
 
 ## Control Statement
 
-Berechtigung SOLLTE eine Vorgehensweise zur initialen Ausgabe von Authentifizierungsmitteln verankern.
+Berechtigung SOLLTE eine Vorgehensweise zur initialen Ausgabe oder Registrierung von Authentifizierungsmitteln und ihrer Zuordnung zu den vorgesehenen Zugangskonten oder Berechtigungsumfängen verankern.
 
 ## Control guidance
 

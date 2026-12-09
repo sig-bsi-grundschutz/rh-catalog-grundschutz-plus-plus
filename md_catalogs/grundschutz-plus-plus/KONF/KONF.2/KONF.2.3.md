@@ -1,4 +1,4 @@
-# KONF.2.3 - \[Konfiguration von Systemen\] Änderung von Default-Zugangsdaten
+# KONF.2.3 - \[Konfiguration von Systemen\] Default-Zugangsdaten in IT-Systemen
 
 ## Control Statement
 

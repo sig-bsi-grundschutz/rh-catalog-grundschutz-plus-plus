@@ -1,4 +1,4 @@
-# KONF.10.3 - \[Konfiguration von Anwendungen\] Änderung von Default-Zugangsdaten
+# KONF.10.3 - \[Konfiguration von Anwendungen\] Default-Zugangsdaten in Anwendungen
 
 ## Control Statement
 
