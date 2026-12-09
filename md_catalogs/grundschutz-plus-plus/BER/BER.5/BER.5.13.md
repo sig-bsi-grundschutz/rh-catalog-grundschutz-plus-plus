@@ -1,8 +1,8 @@
-# BER.5.13 - \[Umgang mit Authentisierungsmitteln\] Identitätsüberprüfung
+# BER.5.13 - \[Umgang mit Authentisierungsmitteln\] Identität vor Zurücksetzung und Ersetzung
 
 ## Control Statement
 
-Berechtigung SOLLTE vor dem Zurücksetzen von Berechtigungsmitteln eine Identitätsüberprüfung verankern.
+Berechtigung SOLLTE vor der Zurücksetzung oder Ersetzung von Authentifizierungsmitteln eine Überprüfung der Identität der anfragenden Person oder technischen Instanz verankern.
 
 ## Control guidance
 

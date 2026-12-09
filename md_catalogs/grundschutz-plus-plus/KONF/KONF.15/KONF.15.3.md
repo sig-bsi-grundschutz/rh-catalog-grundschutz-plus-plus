@@ -1,4 +1,4 @@
-# KONF.15.3 - \[Ressourcenauslastung\] Denial of Service
+# KONF.15.3 - \[Ressourcenauslastung\] Schutz gegen Denial of Service
 
 ## Control Statement
 

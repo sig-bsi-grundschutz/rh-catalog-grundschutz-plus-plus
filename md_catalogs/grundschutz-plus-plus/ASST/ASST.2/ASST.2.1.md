@@ -2,7 +2,7 @@
 
 ## Control Statement
 
-Informationen und Assets SOLLTE ein Inventar der Informationen und damit verbundener Assets dokumentieren.
+Informationen und Assets für Daten SOLLTE ein Inventar der Informationen und damit verbundener Assets dokumentieren.
 
 ## Control guidance
 

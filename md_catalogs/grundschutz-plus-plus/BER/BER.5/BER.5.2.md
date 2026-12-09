@@ -1,8 +1,8 @@
-# BER.5.2 - \[Umgang mit Authentisierungsmitteln\] Vorgehensweise zur Zurücksetzung
+# BER.5.2 - \[Umgang mit Authentisierungsmitteln\] Zurücksetzung und Ersetzung von Authentifizierungsmitteln
 
 ## Control Statement
 
-Berechtigung SOLLTE eine Vorgehensweise zur Zurücksetzung von Authentifizierungsmitteln verankern.
+Berechtigung SOLLTE eine Vorgehensweise zur Zurücksetzung oder Ersetzung von Authentifizierungsmitteln verankern.
 
 ## Control guidance
 

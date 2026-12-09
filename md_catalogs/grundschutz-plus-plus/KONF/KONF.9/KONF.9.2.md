@@ -4,7 +4,7 @@ x-trestle-set-params:
     values:
 ---
 
-# KONF.9.2 - \[Verfügbarkeit von Ressourcen\] Begrenzung der Rechenleistung
+# KONF.9.2 - \[Verfügbarkeit von Ressourcen\] Begrenzung der Hostleistung
 
 ## Control Statement
 
