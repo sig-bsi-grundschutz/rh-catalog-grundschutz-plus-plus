@@ -13,6 +13,7 @@ This repo does **not** edit, extend, or reinterpret catalog content. Profile sel
 
 - [View catalog markdown](#view-catalog-markdown)
 - [Sync catalog from upstream](#sync-catalog-from-upstream)
+- [Schema lint](#schema-lint)
 - [References](#references)
 
 -----
@@ -82,6 +83,15 @@ Manual fallback: copy the upstream resolved catalog into `catalogs/grundschutz-p
 </details>
 
 </details>
+
+-----
+
+##### Schema lint
+
+[`.github/workflows/oscal-schema-lint.yml`](.github/workflows/oscal-schema-lint.yml) runs on PRs/pushes that touch `catalogs/**/*.json` (and on manual dispatch). It validates each catalog JSON with:
+
+1. **NIST OSCAL** via [`oscal-cli`](https://github.com/metaschema-framework/oscal-cli) (same approach as [BSI-Bund/Stand-der-Technik-Bibliothek#120](https://github.com/BSI-Bund/Stand-der-Technik-Bibliothek/pull/120))
+2. **BSI overlay** via [`check-jsonschema`](https://github.com/python-jsonschema/check-jsonschema) against [`bsi_oscal_overlay_schema.json`](https://github.com/BSI-Bund/Stand-der-Technik-Bibliothek/blob/main/documentation/schemas/bsi_oscal_overlay_schema.json) from upstream `main`
 
 -----
 
