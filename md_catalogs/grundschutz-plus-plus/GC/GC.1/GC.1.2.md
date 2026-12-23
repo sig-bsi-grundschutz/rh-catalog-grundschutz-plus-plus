@@ -1,4 +1,4 @@
-# GC.1.2 - \[Grundlagen\] Freigabe des ISMS
+# _d6d44aa6-9010-40f0-9c3b-cc568b951410 - \[Grundlagen\] Freigabe des ISMS
 
 ## Control Statement
 

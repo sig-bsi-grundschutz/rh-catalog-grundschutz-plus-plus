@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.3.7-prm1:
+  _29802e29-c17b-454a-9860-e137a3772820:
     values:
 ---
 
-# GEB.3.7 - \[Physischer Zutritt\] Kontrolle der Zutrittskontrolle
+# _407e3436-9719-4c45-a009-183c7818d376 - \[Physischer Zutritt\] Kontrolle der Zutrittskontrolle
 
 ## Control Statement
 
-Gebäudemanagement für Standorte SOLLTE die angewendeten Zutrittskontrollmaßnahmen {{ insert: param, geb.3.7-prm1 }} überprüfen.
+Gebäudemanagement für Standorte SOLLTE die angewendeten Zutrittskontrollmaßnahmen {{ insert: param, _29802e29-c17b-454a-9860-e137a3772820 }} überprüfen.
 
 ## Control guidance
 

@@ -1,4 +1,4 @@
-# GEB.6.2 - \[Platzierung von Assets\] Geschützte Aufstellung
+# _4bd461c1-265d-4823-8b2c-4c435af0943a - \[Platzierung von Assets\] Geschützte Aufstellung
 
 ## Control Statement
 

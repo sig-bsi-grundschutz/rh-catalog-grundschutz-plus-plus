@@ -1,4 +1,4 @@
-# BES.5.4 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Informationssicherheitskontrollmechanismen
+# _d2df7724-3a8a-4125-bd43-fa78cfe61d7b - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Informationssicherheitskontrollmechanismen
 
 ## Control Statement
 

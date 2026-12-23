@@ -1,4 +1,4 @@
-# BER.7.16.6 - \[Schlüsselmanagement\] Revocationstatus
+# _7d843f5e-e393-4f0b-a72c-0c3de4936859 - \[Schlüsselmanagement\] Revocationstatus
 
 ## Control Statement
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.7.4.12-prm1:
+  _9b9cde1a-ec0c-454e-b19a-445adfb24a3c:
     values:
 ---
 
-# BES.7.4.12 - \[Abnahme\] Software Bill of Materials (SBOM) - Cloud
+# _7a3321a5-9f54-4ada-955d-647aeb0e51b5 - \[Abnahme\] Software Bill of Materials (SBOM) - Cloud
 
 ## Control Statement
 
-Beschaffungsmanagement für Cloud-Dienste KANN für jede gelieferte Software-as-a-Service (SaaS) die entsprechende Software Bill of Materials (SBOM) nach {{ insert: param, bes.7.4.12-prm1 }} dokumentieren.
+Beschaffungsmanagement für Cloud-Dienste KANN für jede gelieferte Software-as-a-Service (SaaS) die entsprechende Software Bill of Materials (SBOM) nach {{ insert: param, _9b9cde1a-ec0c-454e-b19a-445adfb24a3c }} dokumentieren.
 
 ## Control guidance
 

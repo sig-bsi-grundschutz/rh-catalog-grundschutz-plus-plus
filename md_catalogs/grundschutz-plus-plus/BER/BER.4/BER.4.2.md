@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.4.2-prm1:
+  _9a137cd5-6b9d-45da-be32-58621385ae74:
     values:
 ---
 
-# BER.4.2 - \[Berechtigungsmanagement\] Autorisierung von Berechtigungen
+# _1a2d43f4-d5ca-4967-80e0-6b8bb7c20389 - \[Berechtigungsmanagement\] Autorisierung von Berechtigungen
 
 ## Control Statement
 
-Berechtigung SOLLTE die Zuweisung von Berechtigungen durch {{ insert: param, ber.4.2-prm1 }} autorisieren.
+Berechtigung SOLLTE die Zuweisung von Berechtigungen durch {{ insert: param, _9a137cd5-6b9d-45da-be32-58621385ae74 }} autorisieren.
 
 ## Control guidance
 

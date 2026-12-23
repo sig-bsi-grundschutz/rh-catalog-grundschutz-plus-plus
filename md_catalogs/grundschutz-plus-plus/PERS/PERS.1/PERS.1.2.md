@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  pers.1.2-prm1:
+  _fc56a818-f60a-4fc7-9e82-a2554dc1fad8:
     values:
 ---
 
-# PERS.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _f351ba29-d68c-43be-b5e2-0492942c98e4 - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Personal MUSS die Verfahren und Regelungen {{ insert: param, pers.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Personal MUSS die Verfahren und Regelungen {{ insert: param, _fc56a818-f60a-4fc7-9e82-a2554dc1fad8 }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

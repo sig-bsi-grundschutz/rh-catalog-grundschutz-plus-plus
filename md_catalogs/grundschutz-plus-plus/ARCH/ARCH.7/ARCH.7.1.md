@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.7.1-prm1:
+  _97281ea7-171f-4667-9549-775b4dedde7b:
     values:
 ---
 
-# ARCH.7.1 - \[Dedizierte Systeme\] Dedizierte Hostsysteme für Server
+# _dbc89a40-82e3-48c7-9422-ce8f874ca1cf - \[Dedizierte Systeme\] Dedizierte Hostsysteme für Server
 
 ## Control Statement
 
-Architektur für Anwendungen SOLLTE Serverdienste ausschließlich auf für die Anwendung dedizierten {{ insert: param, arch.7.1-prm1 }} Hostsystemen platzieren.
+Architektur für Anwendungen SOLLTE Serverdienste ausschließlich auf für die Anwendung dedizierten {{ insert: param, _97281ea7-171f-4667-9549-775b4dedde7b }} Hostsystemen platzieren.
 
 ## Control guidance
 

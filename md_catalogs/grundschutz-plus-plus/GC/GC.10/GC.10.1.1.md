@@ -1,4 +1,4 @@
-# GC.10.1.1 - \[Kommunikation\] Externer Austausch zur Informationssicherheit
+# _4fb02efc-1b80-497d-af10-77433319be96 - \[Kommunikation\] Externer Austausch zur Informationssicherheit
 
 ## Control Statement
 

@@ -1,4 +1,4 @@
-# BES.2.1.4.2 - \[Bedarfserfassung\] Kompatibilität der Netzanbindung
+# _004ebc71-2ee1-4b26-993e-9bc3f5088bfc - \[Bedarfserfassung\] Kompatibilität der Netzanbindung
 
 ## Control Statement
 

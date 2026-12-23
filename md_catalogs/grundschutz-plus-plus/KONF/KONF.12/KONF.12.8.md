@@ -1,4 +1,4 @@
-# KONF.12.8 - \[Kontrollierte Datenverarbeitung\] Teilnahme per Default ohne Bild und Ton
+# _bbea53dc-e082-4ac7-80f7-a25e0bf04a76 - \[Kontrollierte Datenverarbeitung\] Teilnahme per Default ohne Bild und Ton
 
 ## Control Statement
 

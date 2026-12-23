@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.5.3-prm1:
+  _2371f338-88e6-4183-888a-7d45bd34917c:
     values:
 ---
 
-# ASST.5.3 - \[Wartung\] Autorisierung von Wartungen
+# _59a96eb8-75ad-420d-aab5-4d448f5c12ae - \[Wartung\] Autorisierung von Wartungen
 
 ## Control Statement
 
-Informationen und Assets für IT-Systeme KANN Wartungen durch {{ insert: param, asst.5.3-prm1 }} autorisieren.
+Informationen und Assets für IT-Systeme KANN Wartungen durch {{ insert: param, _2371f338-88e6-4183-888a-7d45bd34917c }} autorisieren.
 
 ## Control guidance
 

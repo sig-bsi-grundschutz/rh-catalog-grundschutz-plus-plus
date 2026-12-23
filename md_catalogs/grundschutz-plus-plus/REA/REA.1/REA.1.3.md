@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  rea.1.3-prm1:
+  _11856ef4-2c9a-4a5c-838c-81ce2a140a9f:
     values:
 ---
 
-# REA.1.3 - \[Grundlagen\] Übungen zur Vorfallsbehandlung
+# _3dc90c0b-c5bb-49e1-bb56-10397acc8be9 - \[Grundlagen\] Übungen zur Vorfallsbehandlung
 
 ## Control Statement
 
-Sicherheitsvorfallsbehandlung KANN die Abwehrfähigkeit durch Übungen {{ insert: param, rea.1.3-prm1 }} überprüfen.
+Sicherheitsvorfallsbehandlung KANN die Abwehrfähigkeit durch Übungen {{ insert: param, _11856ef4-2c9a-4a5c-838c-81ce2a140a9f }} überprüfen.
 
 ## Control guidance
 

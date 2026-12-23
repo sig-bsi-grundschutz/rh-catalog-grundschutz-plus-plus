@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  rea.2.5-prm1:
+  _32bcfd7e-c18a-4afe-86c7-ae66d8eb72f4:
     values:
 ---
 
-# REA.2.5 - \[Reaktion\] IT-Forensik
+# _6de9ac83-2280-4fbd-ac54-f570faa7b211 - \[Reaktion\] IT-Forensik
 
 ## Control Statement
 
-Sicherheitsvorfallsbehandlung SOLLTE eine forensische Analyse bei Vorfällen, die {{ insert: param, rea.2.5-prm1 }} erfüllen, ausführen.
+Sicherheitsvorfallsbehandlung SOLLTE eine forensische Analyse bei Vorfällen, die {{ insert: param, _32bcfd7e-c18a-4afe-86c7-ae66d8eb72f4 }} erfüllen, ausführen.
 
 ## Control guidance
 

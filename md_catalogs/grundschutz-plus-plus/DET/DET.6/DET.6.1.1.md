@@ -1,16 +1,16 @@
 ---
 x-trestle-set-params:
-  det.6.1.1-prm1:
+  _bc7cffa1-90a8-49ae-ba10-7051e420238e:
     values:
-  det.6.1.1-prm2:
+  _9b4a53b9-91ae-426d-a16a-272c4ad78dca:
     values:
 ---
 
-# DET.6.1.1 - \[Vorfallserkennung\] Automatisierte Feststellung
+# _92f55893-595b-4d3d-80eb-ef8e7b5ed1cb - \[Vorfallserkennung\] Automatisierte Feststellung
 
 ## Control Statement
 
-Detektion SOLLTE kritische Vorfälle anhand von {{ insert: param, det.6.1.1-prm1 }} durch {{ insert: param, det.6.1.1-prm2 }} protokollieren.
+Detektion SOLLTE kritische Vorfälle anhand von {{ insert: param, _bc7cffa1-90a8-49ae-ba10-7051e420238e }} durch {{ insert: param, _9b4a53b9-91ae-426d-a16a-272c4ad78dca }} protokollieren.
 
 ## Control guidance
 

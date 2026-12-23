@@ -21,13 +21,15 @@ else
 	echo "Bumping version of catalogs to ${version_tag}" 
 	export VERSION_TAG="$version_tag"
 	echo "VERSION_TAG=${VERSION_TAG}" >> $GITHUB_ENV
-	# There is no md but json has at least one control
+	# Markdown is generated from catalog.json only — never assemble md → json.
 	COUNT=$(ls -1 md_catalogs | wc -l)
 	if [ $COUNT -lt 1 ]
 	then
 		./scripts/automation/regenerate_catalogs.sh 
 	fi
-	./scripts/automation/assemble_catalogs.sh $version_tag
+	if [ -n "$version_tag" ]; then
+		python3 scripts/automation/stamp_catalog_version.py --catalog "$CATALOG" --version "$version_tag"
+	fi
 	git config --global user.email "$EMAIL"
 	git config --global user.name "$NAME"
 	# --no-push/--no-vcs-release: push.sh commits catalog updates and moves the tag.

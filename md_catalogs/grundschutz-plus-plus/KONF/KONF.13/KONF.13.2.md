@@ -1,4 +1,4 @@
-# KONF.13.2 - \[Senden und Empfangen von Nachrichten\] Authentizität von Nachrichten
+# _04eaf9de-736e-4dfc-898e-04dc85fa36f0 - \[Senden und Empfangen von Nachrichten\] Authentizität von Nachrichten
 
 ## Control Statement
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  perf.1.2-prm1:
+  _36840492-0e82-4cba-906d-0b111400b6db:
     values:
 ---
 
-# PERF.1.2 - \[Leistungsbewertung des ISMS\] Evaluation des Umsetzungsplans
+# _ffabec9a-1a60-4edc-bdbb-adc79c43d7c8 - \[Leistungsbewertung des ISMS\] Evaluation des Umsetzungsplans
 
 ## Control Statement
 
-Monitoring-Evaluation MUSS die {{ insert: param, perf.1.2-prm1 }} Überprüfung und Fortschreibung des Umsetzungsplans in Bezug auf Fortschritt, Fristeinhaltung und inhaltlicher Korrektheit verankern.
+Monitoring-Evaluation MUSS die {{ insert: param, _36840492-0e82-4cba-906d-0b111400b6db }} Überprüfung und Fortschreibung des Umsetzungsplans in Bezug auf Fortschritt, Fristeinhaltung und inhaltlicher Korrektheit verankern.
 
 ## Control guidance
 

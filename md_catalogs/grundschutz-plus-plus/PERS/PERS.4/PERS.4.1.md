@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  pers.4.1-prm1:
+  _b09e8a3b-5409-4679-b67c-984314ff92f1:
     values:
 ---
 
-# PERS.4.1 - \[Personalentwicklung\] Qualifikationsbedarf
+# _9c551357-437f-4662-a8b5-0fac98831755 - \[Personalentwicklung\] Qualifikationsbedarf
 
 ## Control Statement
 
-Personal für Mitarbeitende SOLLTE den Bedarf an Qualifikationsmaßnahmen anhand der Aufgaben {{ insert: param, pers.4.1-prm1 }} überprüfen.
+Personal für Mitarbeitende SOLLTE den Bedarf an Qualifikationsmaßnahmen anhand der Aufgaben {{ insert: param, _b09e8a3b-5409-4679-b67c-984314ff92f1 }} überprüfen.
 
 ## Control guidance
 

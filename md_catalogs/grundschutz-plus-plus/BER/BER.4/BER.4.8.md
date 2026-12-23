@@ -1,4 +1,4 @@
-# BER.4.8 - \[Berechtigungsmanagement\] Entzug von Berechtigungen
+# _12ab3443-67a1-4ecd-9177-d9547f62d27e - \[Berechtigungsmanagement\] Entzug von Berechtigungen
 
 ## Control Statement
 

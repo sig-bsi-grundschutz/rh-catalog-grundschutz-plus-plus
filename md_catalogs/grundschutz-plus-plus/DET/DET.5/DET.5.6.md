@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.5.6-prm1:
+  _4946e859-e156-4fa5-a104-2caac380c1f5:
     values:
 ---
 
-# DET.5.6 - \[Management von Schwachstellen\] Threat Hunting
+# _ff549367-0992-4b06-a2c0-246915632cb1 - \[Management von Schwachstellen\] Threat Hunting
 
 ## Control Statement
 
-Detektion KANN den Informationsverbund durch Sicherheitsexperten auf Anzeichen für Angriffe {{ insert: param, det.5.6-prm1 }} überprüfen.
+Detektion KANN den Informationsverbund durch Sicherheitsexperten auf Anzeichen für Angriffe {{ insert: param, _4946e859-e156-4fa5-a104-2caac380c1f5 }} überprüfen.
 
 ## Control guidance
 

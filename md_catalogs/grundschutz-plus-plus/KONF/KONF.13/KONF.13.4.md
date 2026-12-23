@@ -1,4 +1,4 @@
-# KONF.13.4 - \[Senden und Empfangen von Nachrichten\] Kryptographische Signatur durch Nutzende
+# _8cda47f9-692a-485d-bc73-a4c3b691c501 - \[Senden und Empfangen von Nachrichten\] Kryptographische Signatur durch Nutzende
 
 ## Control Statement
 

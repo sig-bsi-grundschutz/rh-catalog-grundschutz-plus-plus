@@ -1,4 +1,4 @@
-# BES.8.3 - \[Kompensierende Kontrollmechanismen\] Ressourcensouveränität
+# _c928db22-3ace-445e-b501-7ebb8fbd9c2d - \[Kompensierende Kontrollmechanismen\] Ressourcensouveränität
 
 ## Control Statement
 

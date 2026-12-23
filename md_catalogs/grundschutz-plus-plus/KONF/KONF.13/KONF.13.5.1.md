@@ -1,4 +1,4 @@
-# KONF.13.5.1 - \[Senden und Empfangen von Nachrichten\] Strenge Senderpolicy
+# _b44ec8f5-20f7-43ad-94a6-545a12cc7a67 - \[Senden und Empfangen von Nachrichten\] Strenge Senderpolicy
 
 ## Control Statement
 

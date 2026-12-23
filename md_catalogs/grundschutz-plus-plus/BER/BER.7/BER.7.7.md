@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.7.7-prm1:
+  _1ed1a34d-90b5-4fb2-bb96-37101bc2996a:
     values:
 ---
 
-# BER.7.7 - \[Schlüsselmanagement\] Kein Transport privater Schlüssel
+# _c28426cd-d01c-427d-bade-141936177c55 - \[Schlüsselmanagement\] Kein Transport privater Schlüssel
 
 ## Control Statement
 
-Berechtigung KANN den Export privater Schlüssel durch {{ insert: param, ber.7.7-prm1 }} autorisieren.
+Berechtigung KANN den Export privater Schlüssel durch {{ insert: param, _1ed1a34d-90b5-4fb2-bb96-37101bc2996a }} autorisieren.
 
 ## Control guidance
 

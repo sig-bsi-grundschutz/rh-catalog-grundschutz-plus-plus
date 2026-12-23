@@ -1,4 +1,4 @@
-# GC.4.2 - \[Stakeholder\] Analyse der internen interessierten Parteien
+# _491ec81c-443b-4792-83f3-c9f4363c64ce - \[Stakeholder\] Analyse der internen interessierten Parteien
 
 ## Control Statement
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.4.2-prm1:
+  _67d81762-552c-40bc-a868-4dc738f7e9df:
     values:
 ---
 
-# ARCH.4.2 - \[Zugangsbeschränkungen\] Autorisiertes Routing
+# _77aebab8-462b-4849-aaa2-9c939af5e1dc - \[Zugangsbeschränkungen\] Autorisiertes Routing
 
 ## Control Statement
 
-Architektur für Netze SOLLTE Routing-Verbindungen durch {{ insert: param, arch.4.2-prm1 }} autorisieren.
+Architektur für Netze SOLLTE Routing-Verbindungen durch {{ insert: param, _67d81762-552c-40bc-a868-4dc738f7e9df }} autorisieren.
 
 ## Control guidance
 

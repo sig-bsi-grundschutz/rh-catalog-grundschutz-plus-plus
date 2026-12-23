@@ -1,4 +1,4 @@
-# BES.5.7 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Schulung
+# _c95ea1ad-f766-43e2-a07d-1eb50cc58907 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Schulung
 
 ## Control Statement
 

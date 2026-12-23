@@ -1,4 +1,4 @@
-# STM.1.2 - \[Informationsverbund\] Dokumentation der externen Schnittstellen
+# _c30d414e-65e5-460e-8239-892f9a196a1f - \[Informationsverbund\] Dokumentation der externen Schnittstellen
 
 ## Control Statement
 

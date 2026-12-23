@@ -1,13 +1,11 @@
 #!/bin/bash
+# Legacy helper — not used by CI.
+#
+# This repo treats catalogs/*/catalog.json as source of truth (upstream sync).
+# Develop/main automation only runs regenerate_catalogs.sh. Do not assemble
+# markdown into catalog.json; trestle assemble drops props and rewrites JSON.
 set -eo pipefail
 
-source config.env
-
-version_tag=$1
-if [ ${version_tag} != "" ]; then 
-	echo "Assembling ${CATALOG} with version ${version_tag}"
-	trestle author catalog-assemble --set-parameters --markdown md_catalogs/$CATALOG --output $CATALOG --version $version_tag 
-else
-	echo "Assembling ${CATALOG}"
-	trestle author catalog-assemble --set-parameters --markdown md_catalogs/$CATALOG --output $CATALOG
-fi
+echo "assemble_catalogs.sh is disabled: catalog.json is never built from markdown." >&2
+echo "Use regenerate_catalogs.sh after catalog JSON changes." >&2
+exit 1

@@ -1,16 +1,16 @@
 ---
 x-trestle-set-params:
-  det.6.1.2-prm1:
+  _a9920e31-a737-4bad-8630-aab5123336e2:
     values:
-  det.6.1.2-prm2:
+  _33999ddf-eda2-4315-bef8-3974d2d80f38:
     values:
 ---
 
-# DET.6.1.2 - \[Vorfallserkennung\] Automatische Alarmierung
+# _f45e08b7-8f42-469a-aa22-63b93daba60e - \[Vorfallserkennung\] Automatische Alarmierung
 
 ## Control Statement
 
-Detektion SOLLTE bei sicherheitskritischen Ereignissen eine Alarmierung von {{ insert: param, det.6.1.2-prm1 }} durch {{ insert: param, det.6.1.2-prm2 }} ausführen.
+Detektion SOLLTE bei sicherheitskritischen Ereignissen eine Alarmierung von {{ insert: param, _a9920e31-a737-4bad-8630-aab5123336e2 }} durch {{ insert: param, _33999ddf-eda2-4315-bef8-3974d2d80f38 }} ausführen.
 
 ## Control guidance
 

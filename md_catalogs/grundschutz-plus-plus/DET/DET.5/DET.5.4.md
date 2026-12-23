@@ -1,16 +1,16 @@
 ---
 x-trestle-set-params:
-  det.5.4-prm1:
+  _d1fe402b-7e13-46ae-8251-c25b1a8c0dfb:
     values:
-  det.5.4-prm2:
+  _50b1fce3-42c7-4c1b-b6c2-156bd03c6b3c:
     values:
 ---
 
-# DET.5.4 - \[Management von Schwachstellen\] Regelmäßige Penetrationstests
+# _622f98fa-a211-4c1e-b655-5e9dd6c0d507 - \[Management von Schwachstellen\] Regelmäßige Penetrationstests
 
 ## Control Statement
 
-Detektion für IT-Systeme KANN die tatsächliche Abwehrfähigkeit nach {{ insert: param, det.5.4-prm1 }} {{ insert: param, det.5.4-prm2 }} überprüfen.
+Detektion für IT-Systeme KANN die tatsächliche Abwehrfähigkeit nach {{ insert: param, _d1fe402b-7e13-46ae-8251-c25b1a8c0dfb }} {{ insert: param, _50b1fce3-42c7-4c1b-b6c2-156bd03c6b3c }} überprüfen.
 
 ## Control guidance
 

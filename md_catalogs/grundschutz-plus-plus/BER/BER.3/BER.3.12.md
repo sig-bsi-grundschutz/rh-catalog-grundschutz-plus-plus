@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.3.12-prm1:
+  _721012f5-5db9-49af-aade-f8eb48d92834:
     values:
 ---
 
-# BER.3.12 - \[Zugangskonten\] Systemsperre bei Inaktivität
+# _de11e8f3-d1fa-4b11-a6b0-e0d327b42849 - \[Zugangskonten\] Systemsperre bei Inaktivität
 
 ## Control Statement
 
-Berechtigung für IT-Systeme SOLLTE eine Sperre bei Inaktivität nach {{ insert: param, ber.3.12-prm1 }} aktivieren.
+Berechtigung für IT-Systeme SOLLTE eine Sperre bei Inaktivität nach {{ insert: param, _721012f5-5db9-49af-aade-f8eb48d92834 }} aktivieren.
 
 ## Control guidance
 

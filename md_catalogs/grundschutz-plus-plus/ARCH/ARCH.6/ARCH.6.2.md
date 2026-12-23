@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.6.2-prm1:
+  _2dce8a65-d3ab-437a-99d3-32a9a5cc90fe:
     values:
 ---
 
-# ARCH.6.2 - \[Vertraulichkeit und Integrität im Weitverkehrsnetz\] Verschlüsselung von Weiterverkehrsverbindungen
+# _1999335e-7d66-4dc5-8960-8115234e8e23 - \[Vertraulichkeit und Integrität im Weitverkehrsnetz\] Verschlüsselung von Weiterverkehrsverbindungen
 
 ## Control Statement
 
-Architektur für Externe Netzanschlüsse SOLLTE Verbindungen ins Weitverkehrsnetz nach {{ insert: param, arch.6.2-prm1 }} verschlüsseln.
+Architektur für Externe Netzanschlüsse SOLLTE Verbindungen ins Weitverkehrsnetz nach {{ insert: param, _2dce8a65-d3ab-437a-99d3-32a9a5cc90fe }} verschlüsseln.
 
 ## Control guidance
 

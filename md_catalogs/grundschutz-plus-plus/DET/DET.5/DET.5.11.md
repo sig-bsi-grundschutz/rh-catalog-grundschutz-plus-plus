@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.5.11-prm1:
+  _c84c4051-ba7b-43ce-a7f3-bc310541b50b:
     values:
 ---
 
-# DET.5.11 - \[Management von Schwachstellen\] Automatisierte Überwachung von Systemupdates
+# _d652bc78-8f87-42ef-a52a-7bdd9a43212f - \[Management von Schwachstellen\] Automatisierte Überwachung von Systemupdates
 
 ## Control Statement
 
-Detektion für IT-Systeme SOLLTE den Patchstatus durch {{ insert: param, det.5.11-prm1 }} überwachen.
+Detektion für IT-Systeme SOLLTE den Patchstatus durch {{ insert: param, _c84c4051-ba7b-43ce-a7f3-bc310541b50b }} überwachen.
 
 ## Control guidance
 

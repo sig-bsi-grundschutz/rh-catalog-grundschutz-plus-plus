@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.10.1-prm1:
+  _1117fd30-e93d-48ba-870e-db90b05fe36f:
     values:
 ---
 
-# GEB.10.1 - \[Schutz vor Elementarschäden\] Klimatisierung
+# _dfdda615-4afc-4889-b7a0-95c91240add7 - \[Schutz vor Elementarschäden\] Klimatisierung
 
 ## Control Statement
 
-Gebäudemanagement für Standorte SOLLTE eine ausreichende Klimatisierung von Räumlichkeiten anhand von {{ insert: param, geb.10.1-prm1 }} installieren.
+Gebäudemanagement für Standorte SOLLTE eine ausreichende Klimatisierung von Räumlichkeiten anhand von {{ insert: param, _1117fd30-e93d-48ba-870e-db90b05fe36f }} installieren.
 
 ## Control guidance
 

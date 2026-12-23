@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  gc.9.1.1-prm1:
+  _de45cc2e-026e-40fb-8af2-c9ecb6a6ca12:
     values:
 ---
 
-# GC.9.1.1 - \[Sicherheitsorganisation\] Festlegung von Rollen und Zuständigkeiten
+# _5cc59bb1-af0d-457f-a548-03373447fec7 - \[Sicherheitsorganisation\] Festlegung von Rollen und Zuständigkeiten
 
 ## Control Statement
 
-Governance und Compliance MUSS die {{ insert: param, gc.9.1.1-prm1 }} im Rahmen des ISMS inklusive ihrer Kompetenzen bzw. Befugnisse zuweisen.
+Governance und Compliance MUSS die {{ insert: param, _de45cc2e-026e-40fb-8af2-c9ecb6a6ca12 }} im Rahmen des ISMS inklusive ihrer Kompetenzen bzw. Befugnisse zuweisen.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.10.4.1-prm1:
+  _7520d572-8a94-41ad-8b71-f7249fc932b1:
     values:
 ---
 
-# GEB.10.4.1 - \[Schutz vor Elementarschäden\] Niederohmigkeit
+# _a70149a9-75af-4784-8011-e1433c72dcfc - \[Schutz vor Elementarschäden\] Niederohmigkeit
 
 ## Control Statement
 
-Gebäudemanagement für Standorte KANN Blitzschutzeinrichtungen {{ insert: param, geb.10.4.1-prm1 }} auf Niederohmigkeit überprüfen.
+Gebäudemanagement für Standorte KANN Blitzschutzeinrichtungen {{ insert: param, _7520d572-8a94-41ad-8b71-f7249fc932b1 }} auf Niederohmigkeit überprüfen.
 
 ## Control guidance
 

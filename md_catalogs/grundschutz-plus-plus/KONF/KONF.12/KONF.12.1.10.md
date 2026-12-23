@@ -1,4 +1,4 @@
-# KONF.12.1.10 - \[Kontrollierte Datenverarbeitung\] HTTP-Response-Header
+# _34bf7846-28cb-41db-bd7b-2e81bee980b3 - \[Kontrollierte Datenverarbeitung\] HTTP-Response-Header
 
 ## Control Statement
 

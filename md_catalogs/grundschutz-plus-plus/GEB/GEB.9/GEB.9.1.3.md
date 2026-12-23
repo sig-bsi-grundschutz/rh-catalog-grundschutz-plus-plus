@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.9.1.3-prm1:
+  _cd107099-cd41-439e-af54-922163b7a7b8:
     values:
 ---
 
-# GEB.9.1.3 - \[Versorgungseinrichtungen\] Redundante Stromversorgung
+# _eeaa8977-05e5-4eaa-a5b7-ea490eb543cd - \[Versorgungseinrichtungen\] Redundante Stromversorgung
 
 ## Control Statement
 
-Gebäudemanagement für Standorte KANN eine redundante Stromversorgung für {{ insert: param, geb.9.1.3-prm1 }} installieren.
+Gebäudemanagement für Standorte KANN eine redundante Stromversorgung für {{ insert: param, _cd107099-cd41-439e-af54-922163b7a7b8 }} installieren.
 
 ## Control guidance
 

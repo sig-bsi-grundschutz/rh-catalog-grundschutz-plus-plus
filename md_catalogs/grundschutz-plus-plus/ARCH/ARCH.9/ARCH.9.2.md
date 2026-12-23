@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.9.2-prm1:
+  _e74cbba7-063b-4dc1-952e-13621b54a9a3:
     values:
 ---
 
-# ARCH.9.2 - \[Kapazitätsmanagement\] Lastverteilung
+# _50e54872-271e-41b4-b54a-50e9ebab82bd - \[Kapazitätsmanagement\] Lastverteilung
 
 ## Control Statement
 
-Architektur für Anwendungen KANN eine {{ insert: param, arch.9.2-prm1 }} automatische Lastverteilung aktivieren.
+Architektur für Anwendungen KANN eine {{ insert: param, _e74cbba7-063b-4dc1-952e-13621b54a9a3 }} automatische Lastverteilung aktivieren.
 
 ## Control guidance
 

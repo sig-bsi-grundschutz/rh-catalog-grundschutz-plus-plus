@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  dls.3.1-prm1:
+  _074c98be-7af3-4b21-8af3-4668d9d6db1f:
     values:
 ---
 
-# DLS.3.1 - \[Kontrolle von Dienstleistern\] Einhaltung der Sicherheitsvorgaben
+# _5b17bd9b-ff38-46eb-a1ef-7b38429f128b - \[Kontrolle von Dienstleistern\] Einhaltung der Sicherheitsvorgaben
 
 ## Control Statement
 
-Dienstleistersteuerung für Dienstleistungen SOLLTE die Einhaltung der Sicherheitsvorgaben durch den Dienstleister {{ insert: param, dls.3.1-prm1 }} überprüfen.
+Dienstleistersteuerung für Dienstleistungen SOLLTE die Einhaltung der Sicherheitsvorgaben durch den Dienstleister {{ insert: param, _074c98be-7af3-4b21-8af3-4668d9d6db1f }} überprüfen.
 
 ## Control guidance
 

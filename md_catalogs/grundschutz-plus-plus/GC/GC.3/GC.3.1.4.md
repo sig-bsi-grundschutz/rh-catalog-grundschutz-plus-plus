@@ -1,8 +1,8 @@
-# GC.3.1.4 - \[Compliance-Management\] Prävention von Verstößen
+# _6874056a-4f01-497d-8ef4-0411a55671e7 - \[Compliance-Management\] Prävention von Verstößen
 
 ## Control Statement
 
-Governance und Compliance SOLLTE Verfahren zur Prävention gegen Verstöße verankern.
+Governance und Compliance MUSS Verfahren zur Prävention gegen Verstöße verankern.
 
 ## Control guidance
 

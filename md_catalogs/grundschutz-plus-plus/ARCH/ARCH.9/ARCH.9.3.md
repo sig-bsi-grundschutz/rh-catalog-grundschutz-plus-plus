@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.9.3-prm1:
+  _14bbfd3b-4739-42a9-8238-8b5ebf551381:
     values:
 ---
 
-# ARCH.9.3 - \[Kapazitätsmanagement\] Automatische Skalierung
+# _bbfa749a-99a4-4ff3-9cce-5ceeb3162596 - \[Kapazitätsmanagement\] Automatische Skalierung
 
 ## Control Statement
 
-Architektur für Anwendungen KANN eine automatische Skalierung der von der Anwendung verwendeten Computerinstanzen anhand von {{ insert: param, arch.9.3-prm1 }} aktivieren.
+Architektur für Anwendungen KANN eine automatische Skalierung der von der Anwendung verwendeten Computerinstanzen anhand von {{ insert: param, _14bbfd3b-4739-42a9-8238-8b5ebf551381 }} aktivieren.
 
 ## Control guidance
 

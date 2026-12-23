@@ -1,4 +1,4 @@
-# STM.2.1.2 - \[Anforderungspaket\] Erfassung relevanter Assets
+# _10e75c93-320b-4d4d-baaa-ed7392b274cf - \[Anforderungspaket\] Erfassung relevanter Assets
 
 ## Control Statement
 

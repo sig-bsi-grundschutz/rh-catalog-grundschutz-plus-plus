@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  gc.12.1-prm1:
+  _c1866ac1-a98a-424a-aa03-7400a04e7adf:
     values:
 ---
 
-# GC.12.1 - \[Risiko\] Methodik für das Risikomanagement
+# _0567f921-f474-4060-9a64-11e5148ebe09 - \[Risiko\] Methodik für das Risikomanagement
 
 ## Control Statement
 
-Governance und Compliance MUSS {{ insert: param, gc.12.1-prm1 }} für das Informationssicherheitsrisikomanagement unter Berücksichtigungen von Kontext, Geschäftsprozessanalyse und interessierten Parteien verankern.
+Governance und Compliance MUSS {{ insert: param, _c1866ac1-a98a-424a-aa03-7400a04e7adf }} für das Informationssicherheitsrisikomanagement unter Berücksichtigungen von Kontext, Geschäftsprozessanalyse und interessierten Parteien verankern.
 
 ## Control guidance
 

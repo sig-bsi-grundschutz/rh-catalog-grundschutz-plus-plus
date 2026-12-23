@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.3.2-prm1:
+  _8e546864-67eb-4b98-8fa4-827423afa4da:
     values:
 ---
 
-# BER.3.2 - \[Zugangskonten\] Autorisierung neuer Zugangskonten
+# _48b77493-1bc3-4296-9e77-0460841d6914 - \[Zugangskonten\] Autorisierung neuer Zugangskonten
 
 ## Control Statement
 
-Berechtigung SOLLTE die Einrichtung von Zugangskonten durch {{ insert: param, ber.3.2-prm1 }} autorisieren.
+Berechtigung SOLLTE die Einrichtung von Zugangskonten durch {{ insert: param, _8e546864-67eb-4b98-8fa4-827423afa4da }} autorisieren.
 
 ## Control guidance
 

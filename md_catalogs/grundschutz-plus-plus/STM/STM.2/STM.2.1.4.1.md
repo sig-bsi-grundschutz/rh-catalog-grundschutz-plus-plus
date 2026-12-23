@@ -1,4 +1,4 @@
-# STM.2.1.4.1 - \[Anforderungspaket\] Vererbung von Zielobjektkategorien
+# _3e96574e-7742-42c4-8ccb-4578bcc2f7b0 - \[Anforderungspaket\] Vererbung von Zielobjektkategorien
 
 ## Control Statement
 

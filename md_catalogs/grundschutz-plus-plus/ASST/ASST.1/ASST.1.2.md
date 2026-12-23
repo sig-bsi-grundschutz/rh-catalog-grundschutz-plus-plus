@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.1.2-prm1:
+  _fa32fecb-9308-4e0f-ae3a-1b99aebd3f3b:
     values:
 ---
 
-# ASST.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _28b3c126-8ba5-4fcc-8cb1-84b79f1bff4d - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Informationen und Assets MUSS die Verfahren und Regelungen {{ insert: param, asst.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Informationen und Assets MUSS die Verfahren und Regelungen {{ insert: param, _fa32fecb-9308-4e0f-ae3a-1b99aebd3f3b }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

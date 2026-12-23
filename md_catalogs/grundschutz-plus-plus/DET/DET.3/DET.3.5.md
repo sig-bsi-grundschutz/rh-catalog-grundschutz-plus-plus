@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.3.5-prm1:
+  _8f9f0eff-4d35-4d83-9e61-1493c8ec5d32:
     values:
 ---
 
-# DET.3.5 - \[Protokollierung\] Filterung nicht benötigter Inhalte
+# _fa239d57-3934-4664-bc2d-53aca634eaef - \[Protokollierung\] Filterung nicht benötigter Inhalte
 
 ## Control Statement
 
-Detektion KANN die Protokollierung nicht benötigter Inhalte anhand von {{ insert: param, det.3.5-prm1 }} einschränken.
+Detektion KANN die Protokollierung nicht benötigter Inhalte anhand von {{ insert: param, _8f9f0eff-4d35-4d83-9e61-1493c8ec5d32 }} einschränken.
 
 ## Control guidance
 

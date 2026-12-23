@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.10.5.1-prm1:
+  _82935e3b-d85e-4365-8461-dbf38fe36390:
     values:
 ---
 
-# KONF.10.5.1 - \[Konfiguration von Anwendungen\] Automatisierte Überprüfung der Konfiguration
+# _9e53c0f8-53e0-439b-a4ce-ee321f55ac52 - \[Konfiguration von Anwendungen\] Automatisierte Überprüfung der Konfiguration
 
 ## Control Statement
 
-Konfiguration für Anwendungen KANN die Überprüfung der Konfiguration durch {{ insert: param, konf.10.5.1-prm1 }} aktivieren.
+Konfiguration für Anwendungen KANN die Überprüfung der Konfiguration durch {{ insert: param, _82935e3b-d85e-4365-8461-dbf38fe36390 }} aktivieren.
 
 ## Control guidance
 

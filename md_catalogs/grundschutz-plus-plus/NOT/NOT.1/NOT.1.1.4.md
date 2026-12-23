@@ -1,17 +1,17 @@
 ---
 x-trestle-set-params:
-  not.1.1.4-prm1:
+  _dd9e6d64-a1c1-4c1f-b9ac-819dfe9ba270:
     values:
-  not.1.1.4-prm2:
+  _9563ce91-94a9-429b-b1ef-c1c00e0665b7:
     values:
       - BSI-Standard 200-4
 ---
 
-# NOT.1.1.4 - \[Grundlagen\] Business Continuity Management System
+# _9cfedbf2-6dc8-4ca5-8d93-26610884e3b7 - \[Grundlagen\] Business Continuity Management System
 
 ## Control Statement
 
-Notfallplanung KANN ein {{ insert: param, not.1.1.4-prm1 }}BCMS nach {{ insert: param, not.1.1.4-prm2 }} verankern.
+Notfallplanung KANN ein {{ insert: param, _dd9e6d64-a1c1-4c1f-b9ac-819dfe9ba270 }}BCMS nach {{ insert: param, _9563ce91-94a9-429b-b1ef-c1c00e0665b7 }} verankern.
 
 ## Control guidance
 

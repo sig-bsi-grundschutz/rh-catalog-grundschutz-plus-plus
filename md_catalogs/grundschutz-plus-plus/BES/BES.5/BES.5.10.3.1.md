@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.5.10.3.1-prm1:
+  _ec80e792-2dfe-44b7-ba58-e434e097cb6e:
     values:
 ---
 
-# BES.5.10.3.1 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Schwachstellenmeldeprozess
+# _ebc08e41-e728-4447-93fa-233fbad7f2fa - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Schwachstellenmeldeprozess
 
 ## Control Statement
 
-Beschaffungsmanagement für IT-Produkte KANN einen Schwachstellenmeldeprozess nach {{ insert: param, bes.5.10.3.1-prm1 }} vereinbaren.
+Beschaffungsmanagement für IT-Produkte KANN einen Schwachstellenmeldeprozess nach {{ insert: param, _ec80e792-2dfe-44b7-ba58-e434e097cb6e }} vereinbaren.
 
 ## Control guidance
 

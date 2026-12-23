@@ -1,4 +1,4 @@
-# DET.5.2 - \[Management von Schwachstellen\] Schwachstellenregister
+# _f7550d0a-cf51-4586-a4e8-0c3831a10a79 - \[Management von Schwachstellen\] Schwachstellenregister
 
 ## Control Statement
 

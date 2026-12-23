@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.5.6.3-prm1:
+  _07fdfde5-b683-4d11-bd15-11b7ddc7b81d:
     values:
 ---
 
-# BES.5.6.3 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Nachverfolgbarkeit der Lieferkette
+# _95512f8d-eca6-4928-a56f-1a58e5fcf3f0 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Nachverfolgbarkeit der Lieferkette
 
 ## Control Statement
 
-Beschaffungsmanagement für IT-Produkte KANN die Nachverfolgbarkeit der gesamten Lieferkette bis zum Hersteller für {{ insert: param, bes.5.6.3-prm1 }} vereinbaren.
+Beschaffungsmanagement für IT-Produkte KANN die Nachverfolgbarkeit der gesamten Lieferkette bis zum Hersteller für {{ insert: param, _07fdfde5-b683-4d11-bd15-11b7ddc7b81d }} vereinbaren.
 
 ## Control guidance
 

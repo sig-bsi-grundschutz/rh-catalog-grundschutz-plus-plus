@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.3.1.5-prm1:
+  _7c33a8e3-ca43-4240-9b9a-d78e862a0eb1:
     values:
 ---
 
-# DET.3.1.5 - \[Protokollierung\] Anwendungsspezifische Ereignisse
+# _80fa36d5-71d4-4a2e-9795-54cedffa44ae - \[Protokollierung\] Anwendungsspezifische Ereignisse
 
 ## Control Statement
 
-Detektion für Anwendungen KANN {{ insert: param, det.3.1.5-prm1 }} protokollieren.
+Detektion für Anwendungen KANN {{ insert: param, _7c33a8e3-ca43-4240-9b9a-d78e862a0eb1 }} protokollieren.
 
 ## Control guidance
 

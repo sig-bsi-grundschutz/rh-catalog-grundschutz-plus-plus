@@ -1,4 +1,4 @@
-# GEB.10.2.2 - \[Schutz vor Elementarschäden\] Brandabschnitte
+# _9bba280a-5874-46eb-bbc5-4696d3ee5ed6 - \[Schutz vor Elementarschäden\] Brandabschnitte
 
 ## Control Statement
 

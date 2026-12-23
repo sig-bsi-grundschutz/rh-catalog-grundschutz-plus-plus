@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.7.1-prm1:
+  _660a73f9-603e-4e04-9af3-19b351f310bd:
     values:
 ---
 
-# GEB.7.1 - \[Schlüsselverwaltung\] Schlüsselbeauftragte
+# _989b0846-7561-4d14-99d0-ce46a749cde0 - \[Schlüsselverwaltung\] Schlüsselbeauftragte
 
 ## Control Statement
 
-Gebäudemanagement für Standorte SOLLTE die Verwaltung von Schlüsseln {{ insert: param, geb.7.1-prm1 }} zuweisen.
+Gebäudemanagement für Standorte SOLLTE die Verwaltung von Schlüsseln {{ insert: param, _660a73f9-603e-4e04-9af3-19b351f310bd }} zuweisen.
 
 ## Control guidance
 

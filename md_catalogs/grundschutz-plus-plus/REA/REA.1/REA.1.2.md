@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  rea.1.2-prm1:
+  _5e23c3de-fc1e-4088-b0db-84ac66dcf730:
     values:
 ---
 
-# REA.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _118f25c8-37b1-413e-9223-d73f689cd181 - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Sicherheitsvorfallsbehandlung MUSS die Verfahren und Regelungen {{ insert: param, rea.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Sicherheitsvorfallsbehandlung MUSS die Verfahren und Regelungen {{ insert: param, _5e23c3de-fc1e-4088-b0db-84ac66dcf730 }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

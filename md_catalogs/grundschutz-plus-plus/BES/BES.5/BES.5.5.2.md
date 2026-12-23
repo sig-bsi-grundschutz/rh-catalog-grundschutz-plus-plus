@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.5.5.2-prm1:
+  _d5347a77-1126-4c4a-b232-328086ff6750:
     values:
 ---
 
-# BES.5.5.2 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Autorisierung der Zugriffsberechtigung
+# _adb32e38-f59a-42fa-b1a0-67abd118c585 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Autorisierung der Zugriffsberechtigung
 
 ## Control Statement
 
-Beschaffungsmanagement für Dienstleistungen SOLLTE Regelungen zur Autorisierung der Zugriffsberechtigung für Personal des Lieferanten anhand von {{ insert: param, bes.5.5.2-prm1 }} vereinbaren.
+Beschaffungsmanagement für Dienstleistungen SOLLTE Regelungen zur Autorisierung der Zugriffsberechtigung für Personal des Lieferanten anhand von {{ insert: param, _d5347a77-1126-4c4a-b232-328086ff6750 }} vereinbaren.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.5.1.10-prm1:
+  _f14407d5-788f-4301-ab0e-cebbc88e98f8:
     values:
 ---
 
-# ARCH.5.1.10 - \[Perimeterschutz\] Webfilterung
+# _327ca27d-e60f-47d1-8840-5bcb09340030 - \[Perimeterschutz\] Webfilterung
 
 ## Control Statement
 
-Architektur für Externe Netzanschlüsse SOLLTE den Zugriff auf Webinhalte anhand von {{ insert: param, arch.5.1.10-prm1 }} einschränken.
+Architektur für Externe Netzanschlüsse SOLLTE den Zugriff auf Webinhalte anhand von {{ insert: param, _f14407d5-788f-4301-ab0e-cebbc88e98f8 }} einschränken.
 
 ## Control guidance
 

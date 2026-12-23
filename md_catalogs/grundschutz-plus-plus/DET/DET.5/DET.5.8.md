@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.5.8-prm1:
+  _51fa6dfb-e157-4f5c-9d2c-49d7990d47e9:
     values:
 ---
 
-# DET.5.8 - \[Management von Schwachstellen\] Bedrohungsanalyse
+# _2134a13a-50a6-44b7-8df1-3ce041ef376a - \[Management von Schwachstellen\] Bedrohungsanalyse
 
 ## Control Statement
 
-Detektion SOLLTE verfügbare Informationen zu Bedrohungen, die für den Informationsverbund relevant sind, {{ insert: param, det.5.8-prm1 }} überprüfen.
+Detektion SOLLTE verfügbare Informationen zu Bedrohungen, die für den Informationsverbund relevant sind, {{ insert: param, _51fa6dfb-e157-4f5c-9d2c-49d7990d47e9 }} überprüfen.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.7.7-prm1:
+  _a4602448-2196-4f8e-8d5a-7a33ab5d5286:
     values:
 ---
 
-# KONF.7.7 - \[Schutz vor Schadcode\] Regelmäßiger Funktionstest
+# _3cc8cb7f-eeb1-4d12-a87b-3081587e4b93 - \[Schutz vor Schadcode\] Regelmäßiger Funktionstest
 
 ## Control Statement
 
-Konfiguration für IT-Systeme KANN die Funktionsfähigkeit des Schadcodeschutzes {{ insert: param, konf.7.7-prm1 }} überprüfen.
+Konfiguration für IT-Systeme KANN die Funktionsfähigkeit des Schadcodeschutzes {{ insert: param, _a4602448-2196-4f8e-8d5a-7a33ab5d5286 }} überprüfen.
 
 ## Control guidance
 

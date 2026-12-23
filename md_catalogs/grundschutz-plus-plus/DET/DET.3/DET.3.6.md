@@ -1,17 +1,11 @@
----
-x-trestle-set-params:
-  det.3.6-prm1:
-    values:
-  det.3.6-prm2:
-    values:
----
-
-# DET.3.6 - \[Protokollierung\] Speicherkapazität
+# _a5c394cb-2eb8-4b5d-b842-cb5ee9314cf1 - \[Protokollierung\] Gesonderte Aufbewahrung
 
 ## Control Statement
 
-Detektion SOLLTE den für die Protokollierung zur Verfügung stehenden Speicherplatz {{ insert: param, det.3.6-prm1 }} überprüfen.
+Detektion SOLLTE auditrelevanten Protokolldaten einen gesonderten, dedizierten Speicherort zuweisen.
 
 ## Control guidance
 
-Diese Vorschrift zielt darauf ab, die Verfügbarkeit der Protokolldaten sicherzustellen. Das ist essenziell, da eine unterbrochene oder lückenhafte Aufzeichnung die Früherkennung von Angriffen unmöglich machen könnte, was dazu führen könnte, dass kritische forensische Beweise für eine Untersuchung fehlen. Die Umsetzung dieser Anforderung kann auf verschiedene Arten erfolgen. Es könnte ein Skript oder ein automatisierter Dienst eingesetzt werden, der den Füllstand des Speicherplatzes in regelmäßigen Abständen, zum Beispiel alle 15 Minuten oder einmal pro Stunde, prüft. Alternativ kann eine Überprüfung bei einem definierten Schwellenwert durchgeführt werden, etwa wenn 80 % oder 90 % des zugewiesenen Speicherplatzes belegt sind. Zur Behebung könnte bei Kapazitätsengpässen eine automatische Archivierung älterer Protokolldaten auf einem separaten, kostengünstigeren Speicher gestartet werden, um den primären Speicher zu entlasten. Es kann aber auch eine Rotationsstrategie für Log-Dateien konfiguriert werden, die bei Erreichen einer bestimmten Größe oder eines Alters die ältesten Dateien löscht oder archiviert.
+Auditrelevante Protokolldaten (Audit Logs) sind alle ereignisbezogenen Aufzeichnungen, die der Überprüfung oder Nachvollziehbarkeit sicherheitsrelevanter Aktivitäten, Systemzustände und administrativer Handlungen dienen, beispielsweise Anmeldeereignisse, Berechtigungsänderungen oder Änderungen sicherheitsrelevanter Konfigurationen. Ein gesonderter, dedizierter Speicherort (Dedicated Log Storage) bezeichnet einen physisch oder logisch vom ereigniserzeugenden IT-System abgegrenzten Speicherbereich, der ausdrücklich für die Aufnahme auditrelevanter Protokolldaten vorgesehen und von sonstigen Betriebs-, Anwendungs- und Nutzdaten getrennt ist. Die Abgrenzung kann sowohl auf Ebene der Speicherinfrastruktur als auch innerhalb gemeinsam genutzter Speichersysteme erfolgen.
+
+Die gesonderte Speicherung kann die Verfügbarkeit, Integrität und gezielte Auswertbarkeit auditrelevanter Protokolldaten unterstützen und deren unabhängige Absicherung erleichtern. Eine gemeinsame Speicherung mit anderen Daten könnte hingegen zum unbeabsichtigten Verlust, zur unberechtigten Veränderung oder zur gezielten Beseitigung von Nachweisen führen, etwa bei der Bereinigung betrieblicher Protokolldaten oder der Kompromittierung eines protokollerzeugenden Systems. Als Umsetzungsvarianten kommen beispielsweise (1) selbst betriebene Protokollserver (Dedicated Log Servers) oder (2) verschlüsselte Cloud-Speicher in Frage, die nicht beim selben Cloud-Provider liegen wie die auditierten IT-Systeme.

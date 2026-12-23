@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.9.3-prm1:
+  _e318a676-c377-4058-9601-078624a26e80:
     values:
 ---
 
-# KONF.9.3 - \[Verfügbarkeit von Ressourcen\] Alternative Komponenten für kritische Funktionen
+# _bd64ca41-01df-48ba-85ea-3241017cf750 - \[Verfügbarkeit von Ressourcen\] Alternative Komponenten für kritische Funktionen
 
 ## Control Statement
 
-Konfiguration für IT-Systeme KANN alternative Komponenten für {{ insert: param, konf.9.3-prm1 }} installieren.
+Konfiguration für IT-Systeme KANN alternative Komponenten für {{ insert: param, _e318a676-c377-4058-9601-078624a26e80 }} installieren.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  test.1.1-prm1:
+  _52ad1007-3d62-4e3b-8b20-afc85554ec50:
     values:
 ---
 
-# TEST.1.1 - \[Grundlagen\] Verfahren und Regelungen
+# _90b547d2-dd84-4344-8432-5ecf460cbcb6 - \[Grundlagen\] Verfahren und Regelungen
 
 ## Control Statement
 
-Änderungen und Tests MUSS Verfahren und Regelungen zum Management von Neueinführungen, Änderungen oder der Entfernung von Komponenten {{ insert: param, test.1.1-prm1 }} verankern.
+Änderungen und Tests MUSS Verfahren und Regelungen zum Management von Neueinführungen, Änderungen oder der Entfernung von Komponenten {{ insert: param, _52ad1007-3d62-4e3b-8b20-afc85554ec50 }} verankern.
 
 ## Control guidance
 

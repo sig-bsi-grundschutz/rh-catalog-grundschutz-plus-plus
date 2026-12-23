@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.3.3.1-prm1:
+  _67cda122-f79e-4dfd-8cad-37a4a5f0a4d4:
     values:
 ---
 
-# GEB.3.3.1 - \[Physischer Zutritt\] Zugangskontrollanlage
+# _5bc938de-7123-4793-8ba4-3183c2264acf - \[Physischer Zutritt\] Zugangskontrollanlage
 
 ## Control Statement
 
-Gebäudemanagement für Standorte KANN Zutritte durch {{ insert: param, geb.3.3.1-prm1 }} im Einklang mit den Festlegungen des Identitäts- und Berechtigungsmanagements authentifizieren.
+Gebäudemanagement für Standorte KANN Zutritte durch {{ insert: param, _67cda122-f79e-4dfd-8cad-37a4a5f0a4d4 }} im Einklang mit den Festlegungen des Identitäts- und Berechtigungsmanagements authentifizieren.
 
 ## Control guidance
 

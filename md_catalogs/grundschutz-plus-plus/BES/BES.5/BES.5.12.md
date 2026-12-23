@@ -1,4 +1,4 @@
-# BES.5.12 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Informationspflichten
+# _24f08281-8abf-4a70-8502-72b86f1ca02a - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Informationspflichten
 
 ## Control Statement
 

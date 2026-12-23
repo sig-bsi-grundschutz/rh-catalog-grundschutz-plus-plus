@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.1.3.1-prm1:
+  _ba947c6c-9450-4bdf-851d-8c1956843913:
     values:
 ---
 
-# GEB.1.3.1 - \[Grundlagen\] Abnahme von Standorten
+# _127de8f4-d265-4b66-83a1-a9d2c5113a17 - \[Grundlagen\] Abnahme von Standorten
 
 ## Control Statement
 
-Gebäudemanagement für Standorte SOLLTE Standorte vor Autorisierung anhand von {{ insert: param, geb.1.3.1-prm1 }} testen.
+Gebäudemanagement für Standorte SOLLTE Standorte vor Autorisierung anhand von {{ insert: param, _ba947c6c-9450-4bdf-851d-8c1956843913 }} testen.
 
 ## Control guidance
 

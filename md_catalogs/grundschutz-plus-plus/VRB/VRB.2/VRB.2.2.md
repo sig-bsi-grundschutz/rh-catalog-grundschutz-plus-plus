@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  vrb.2.2-prm1:
+  _2ac14d52-0a0e-4be2-a746-b11c6501e86b:
     values:
 ---
 
-# VRB.2.2 - \[Umgang mit Nicht-Konformitäten\] Anpassung des ISMS
+# _b2be1d91-1744-467f-abd1-7bcde818fd65 - \[Umgang mit Nicht-Konformitäten\] Anpassung des ISMS
 
 ## Control Statement
 
-Verbesserung MUSS die Notwendigkeit zur Anpassung des ISMS hinsichtlich der Nicht-Konformitäten {{ insert: param, vrb.2.2-prm1 }} überprüfen.
+Verbesserung MUSS die Notwendigkeit zur Anpassung des ISMS hinsichtlich der Nicht-Konformitäten {{ insert: param, _2ac14d52-0a0e-4be2-a746-b11c6501e86b }} überprüfen.
 
 ## Control guidance
 

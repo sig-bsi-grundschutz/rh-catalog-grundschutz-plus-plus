@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  dls.1.1.2-prm1:
+  _8a4b9016-a15e-4c36-993b-b0819c2dc75c:
     values:
 ---
 
-# DLS.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _d630bd91-1daa-4467-865c-e3ce5b437fdb - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Dienstleistersteuerung für Dienstleistungen MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, dls.1.1.2-prm1 }} zuweisen.
+Dienstleistersteuerung für Dienstleistungen MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _8a4b9016-a15e-4c36-993b-b0819c2dc75c }} zuweisen.
 
 ## Control guidance
 

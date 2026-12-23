@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.1.1.2-prm1:
+  _d9cc2f23-3ab3-47d0-97c1-cbfbbae060b6:
     values:
 ---
 
-# DET.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _e77e84bc-da99-4a39-97da-41393c6422ac - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Detektion MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, det.1.1.2-prm1 }} zuweisen.
+Detektion MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _d9cc2f23-3ab3-47d0-97c1-cbfbbae060b6 }} zuweisen.
 
 ## Control guidance
 

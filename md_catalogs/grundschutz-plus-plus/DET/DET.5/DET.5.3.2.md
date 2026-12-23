@@ -1,4 +1,4 @@
-# DET.5.3.2 - \[Management von Schwachstellen\] Korrelation komplexer Angriffswege
+# _1221903d-e402-49b0-a7ac-763a11683a4b - \[Management von Schwachstellen\] Korrelation komplexer Angriffswege
 
 ## Control Statement
 

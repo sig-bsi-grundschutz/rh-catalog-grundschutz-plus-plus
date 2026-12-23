@@ -1,10 +1,4 @@
----
-x-trestle-set-params:
-  det.3.3-prm1:
-    values:
----
-
-# DET.3.3 - \[Protokollierung\] Datenverarbeitungen
+# _ca3be46d-c9ce-45b0-8da9-e4f83f123e6d - \[Protokollierung\] Datenverarbeitungen
 
 ## Control Statement
 

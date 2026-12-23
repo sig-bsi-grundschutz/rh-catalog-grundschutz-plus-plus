@@ -1,4 +1,4 @@
-# KONF.12.1.2 - \[Kontrollierte Datenverarbeitung\] Content Security Policy (CSP)
+# _65287ea4-9379-4088-adb0-774fb2b9ccbb - \[Kontrollierte Datenverarbeitung\] Content Security Policy (CSP)
 
 ## Control Statement
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.7.6-prm1:
+  _bde64f63-a41a-4be1-b2ec-094587909cb8:
     values:
 ---
 
-# ASST.7.6 - \[Löschen und Vernichten\] Autorisierung von Veräußerungen
+# _28fe533e-5e43-496d-abca-0a7ada987143 - \[Löschen und Vernichten\] Autorisierung von Veräußerungen
 
 ## Control Statement
 
-Informationen und Assets SOLLTE Veräußerungen von Assets durch {{ insert: param, asst.7.6-prm1 }} autorisieren.
+Informationen und Assets SOLLTE Veräußerungen von Assets durch {{ insert: param, _bde64f63-a41a-4be1-b2ec-094587909cb8 }} autorisieren.
 
 ## Control guidance
 

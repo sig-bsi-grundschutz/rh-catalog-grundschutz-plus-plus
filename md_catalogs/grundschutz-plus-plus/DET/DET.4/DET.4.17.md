@@ -1,15 +1,15 @@
 ---
 x-trestle-set-params:
-  det.4.17-prm1:
+  _bdcc005c-c114-4466-bb30-a95f30afdbbc:
     values:
 ---
 
-# DET.4.17 - \[Überwachung von Aktivitäten\] Anwendungsbasiertes Kapazitätsmanagement
+# _f094dca7-3bfb-477b-8a50-da1587033e4d - \[Überwachung von Aktivitäten\] Ressourcenauslastung der Server-Dienste
 
 ## Control Statement
 
-Detektion für Anwendungen KANN die Ressourcenauslastung systemübergreifend anhand von {{ insert: param, det.4.17-prm1 }} überwachen.
+Detektion für Anwendungen KANN die Ressourcenauslastung der für die Anwendung verwendeten Server-Dienste anhand von {{ insert: param, _bdcc005c-c114-4466-bb30-a95f30afdbbc }} überwachen.
 
 ## Control guidance
 
-Hierbei kann nicht nur die aktuelle Auslastung einzelner Server, sondern die Auslastung der Anwendung insgesamt, auch über einen längeren Zeitverlauf inklusive Lastspitzen und Durchschnittswerten, betrachtet werden.
+Hierzu zählt z.B. die Auslastung der CPU, des Arbeitsspeichers, des Festspeichers und Anzahl der verbundenen Clients. Dazu ist es sinnvoll vorab Schwellwerte zu ermitteln (KPI Baselining). Mögliche Reaktionsmaßnahmen bei zu hoher Auslastung sind z.B. die Lastverteilung auf mehrere Host-Rechner oder die Beschränkung der Ressourcennutzung pro Client.

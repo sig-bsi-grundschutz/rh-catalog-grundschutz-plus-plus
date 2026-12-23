@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.2.1.1-prm1:
+  _82e896a3-e7d0-46db-aeb8-e592c3a3ea0c:
     values:
 ---
 
-# ASST.2.1.1 - \[Inventarisierung\] Informationsverantwortung
+# _eae7145a-228e-47ca-9a09-7a4a3b74ac55 - \[Inventarisierung\] Informationsverantwortung
 
 ## Control Statement
 
-Informationen und Assets für Daten SOLLTE die Zuständigkeit für deren Verarbeitung {{ insert: param, asst.2.1.1-prm1 }} zuweisen.
+Informationen und Assets für Daten SOLLTE die Zuständigkeit für deren Verarbeitung {{ insert: param, _82e896a3-e7d0-46db-aeb8-e592c3a3ea0c }} zuweisen.
 
 ## Control guidance
 

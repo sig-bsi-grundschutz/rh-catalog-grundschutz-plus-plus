@@ -1,4 +1,4 @@
-# KONF.2.4 - \[Konfiguration von Systemen\] Deaktivierung nicht benötigter Systemfunktionen
+# _24c072af-d71b-4d57-8b8f-119194e5cb8a - \[Konfiguration von Systemen\] Deaktivierung nicht benötigter Systemfunktionen
 
 ## Control Statement
 

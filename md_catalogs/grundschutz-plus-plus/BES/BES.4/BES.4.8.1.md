@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.4.8.1-prm1:
+  _dec8b5a1-ae65-4cab-b684-148774c0555e:
     values:
 ---
 
-# BES.4.8.1 - \[Auswahl von Produkten und Dienstleistungen\] Zertifizierung
+# _6cecab39-d08d-49a1-922e-b3f9ea7d5af4 - \[Auswahl von Produkten und Dienstleistungen\] Zertifizierung
 
 ## Control Statement
 
-Beschaffungsmanagement für Einkäufe KANN ein Zertifikat oder Testat nach {{ insert: param, bes.4.8.1-prm1 }} vereinbaren.
+Beschaffungsmanagement für Einkäufe KANN ein Zertifikat oder Testat nach {{ insert: param, _dec8b5a1-ae65-4cab-b684-148774c0555e }} vereinbaren.
 
 ## Control guidance
 

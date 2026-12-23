@@ -1,4 +1,4 @@
-# ASST.2.4 - \[Inventarisierung\] Software Bill of Materials (SBOM)
+# _ddd9f433-8d27-4ed5-9061-e77fc9564dbc - \[Inventarisierung\] Software Bill of Materials (SBOM)
 
 ## Control Statement
 

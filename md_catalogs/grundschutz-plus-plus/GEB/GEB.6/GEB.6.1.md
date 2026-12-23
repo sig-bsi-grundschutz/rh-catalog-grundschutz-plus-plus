@@ -1,4 +1,4 @@
-# GEB.6.1 - \[Platzierung von Assets\] Zugang zu Ausgabesystemen
+# _9c8e26af-7fd2-4a30-ac89-232a0bc418a1 - \[Platzierung von Assets\] Zugang zu Ausgabesystemen
 
 ## Control Statement
 

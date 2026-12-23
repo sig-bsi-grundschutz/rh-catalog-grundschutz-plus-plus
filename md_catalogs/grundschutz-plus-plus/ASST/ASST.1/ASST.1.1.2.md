@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.1.1.2-prm1:
+  _064eddce-4b1b-44f8-a470-892dff152127:
     values:
 ---
 
-# ASST.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _c2e8fafc-2e0d-40ad-b3ec-c572bf70a2b7 - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Informationen und Assets MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, asst.1.1.2-prm1 }} zuweisen.
+Informationen und Assets MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _064eddce-4b1b-44f8-a470-892dff152127 }} zuweisen.
 
 ## Control guidance
 

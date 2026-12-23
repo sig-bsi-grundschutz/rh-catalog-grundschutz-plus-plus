@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.7.2-prm1:
+  _22e49c97-0299-43ee-819c-934669707d41:
     values:
 ---
 
-# ASST.7.2 - \[Löschen und Vernichten\] Aufbewahrungs- und Löschfristen
+# _2574ffa3-fa96-4eed-8a9a-e67216d499d9 - \[Löschen und Vernichten\] Aufbewahrungs- und Löschfristen
 
 ## Control Statement
 
-Informationen und Assets für Daten SOLLTE die Aufbewahrung für {{ insert: param, asst.7.2-prm1 }} verankern.
+Informationen und Assets für Daten SOLLTE die Aufbewahrung für {{ insert: param, _22e49c97-0299-43ee-819c-934669707d41 }} verankern.
 
 ## Control guidance
 

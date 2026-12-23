@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  rea.3.1-prm1:
+  _01f9c09a-8869-4f45-8ec4-fc41a3702048:
     values:
 ---
 
-# REA.3.1 - \[Nachbereitung\] Verbesserung durch Erkenntnisse
+# _eb3880e9-a0da-4372-84a7-7b0b69b8a852 - \[Nachbereitung\] Verbesserung durch Erkenntnisse
 
 ## Control Statement
 
-Sicherheitsvorfallsbehandlung SOLLTE bisherige Maßnahmen anhand von Erkenntnissen aus Informationssicherheitsvorfällen {{ insert: param, rea.3.1-prm1 }} überprüfen.
+Sicherheitsvorfallsbehandlung SOLLTE bisherige Maßnahmen anhand von Erkenntnissen aus Informationssicherheitsvorfällen {{ insert: param, _01f9c09a-8869-4f45-8ec4-fc41a3702048 }} überprüfen.
 
 ## Control guidance
 

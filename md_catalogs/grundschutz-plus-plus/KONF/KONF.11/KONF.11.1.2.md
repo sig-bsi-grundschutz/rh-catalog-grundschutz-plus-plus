@@ -1,4 +1,4 @@
-# KONF.11.1.2 - \[Vertrauensbeziehungen\] Authentifizierung von Netzverbindungen - clientseitig
+# _7bf1392f-5c43-43da-bb36-498b8a678e28 - \[Vertrauensbeziehungen\] Authentifizierung von Netzverbindungen - clientseitig
 
 ## Control Statement
 

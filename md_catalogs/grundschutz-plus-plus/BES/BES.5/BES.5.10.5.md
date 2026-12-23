@@ -1,4 +1,4 @@
-# BES.5.10.5 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Konsequenzen bei Verstößen
+# _119a13e9-ea12-41a3-a974-2d1cba295fb8 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Konsequenzen bei Verstößen
 
 ## Control Statement
 

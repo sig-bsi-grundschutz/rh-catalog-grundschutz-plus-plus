@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.1.2-prm1:
+  _6e2c09d2-6c4c-48a1-a113-de7784666783:
     values:
 ---
 
-# BES.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _5a10cf6d-51f6-48cf-8a79-98bab4565b7b - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Beschaffungsmanagement MUSS die Verfahren und Regelungen {{ insert: param, bes.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Beschaffungsmanagement MUSS die Verfahren und Regelungen {{ insert: param, _6e2c09d2-6c4c-48a1-a113-de7784666783 }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

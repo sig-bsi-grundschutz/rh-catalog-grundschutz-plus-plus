@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.10.2-prm1:
+  _a00a664e-7385-43d3-88c9-ac75b57539a3:
     values:
 ---
 
-# KONF.10.2 - \[Konfiguration von Anwendungen\] Kryptographische Verfahren in Anwendungen
+# _94aac721-fbe3-44d0-a0ce-55ebded001ab - \[Konfiguration von Anwendungen\] Kryptographische Verfahren in Anwendungen
 
 ## Control Statement
 
-Konfiguration für Anwendungen SOLLTE kryptographische Verfahren nach {{ insert: param, konf.10.2-prm1 }} im Einklang mit den zugehörigen Anforderungen zum Identitäts- und Berechtigungsmanagement aktivieren.
+Konfiguration für Anwendungen SOLLTE kryptographische Verfahren nach {{ insert: param, _a00a664e-7385-43d3-88c9-ac75b57539a3 }} im Einklang mit den zugehörigen Anforderungen zum Identitäts- und Berechtigungsmanagement aktivieren.
 
 ## Control guidance
 

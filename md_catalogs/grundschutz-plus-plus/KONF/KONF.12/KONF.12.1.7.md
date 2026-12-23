@@ -1,4 +1,4 @@
-# KONF.12.1.7 - \[Kontrollierte Datenverarbeitung\] Filtern schädlicher Webinhalte
+# _568f6977-4f5c-44a4-92c7-1e6e09cc3631 - \[Kontrollierte Datenverarbeitung\] Filtern schädlicher Webinhalte
 
 ## Control Statement
 

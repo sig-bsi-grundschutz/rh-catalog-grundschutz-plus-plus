@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.2.5-prm1:
+  _4bd1d437-9d1d-4079-838f-d0d53e709fb1:
     values:
 ---
 
-# KONF.2.5 - \[Konfiguration von Systemen\] Überprüfung der Systemkonfiguration
+# _a37d5c17-d296-4810-ac13-4a15e7b40e97 - \[Konfiguration von Systemen\] Überprüfung der Systemkonfiguration
 
 ## Control Statement
 
-Konfiguration für IT-Systeme SOLLTE die Übereinstimmung der tatsächlichen Konfiguration mit dem Referenzzustand {{ insert: param, konf.2.5-prm1 }} überprüfen.
+Konfiguration für IT-Systeme SOLLTE die Übereinstimmung der tatsächlichen Konfiguration mit dem Referenzzustand {{ insert: param, _4bd1d437-9d1d-4079-838f-d0d53e709fb1 }} überprüfen.
 
 ## Control guidance
 

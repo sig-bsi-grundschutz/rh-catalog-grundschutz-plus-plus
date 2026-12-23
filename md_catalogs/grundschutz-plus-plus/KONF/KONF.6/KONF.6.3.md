@@ -1,4 +1,4 @@
-# KONF.6.3 - \[Rollen und Berechtigungen\] Kiosk-Modus
+# _1b90a130-be97-42bf-8d30-8458a1d743ee - \[Rollen und Berechtigungen\] Kiosk-Modus
 
 ## Control Statement
 

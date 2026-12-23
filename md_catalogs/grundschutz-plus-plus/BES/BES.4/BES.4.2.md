@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.4.2-prm1:
+  _9d456eac-2df1-4c09-b525-2e1bf19f34e7:
     values:
 ---
 
-# BES.4.2 - \[Auswahl von Produkten und Dienstleistungen\] Dokumentation der Beschaffungskriterien
+# _91319f26-75c0-476c-b544-aedd4dbf6e14 - \[Auswahl von Produkten und Dienstleistungen\] Dokumentation der Beschaffungskriterien
 
 ## Control Statement
 
-Beschaffungsmanagement für Einkäufe SOLLTE {{ insert: param, bes.4.2-prm1 }} für die Beschaffung dokumentieren.
+Beschaffungsmanagement für Einkäufe SOLLTE {{ insert: param, _9d456eac-2df1-4c09-b525-2e1bf19f34e7 }} für die Beschaffung dokumentieren.
 
 ## Control guidance
 

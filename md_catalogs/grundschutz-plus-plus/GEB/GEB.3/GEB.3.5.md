@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.3.5-prm1:
+  _be2f8c40-430c-422f-81b4-2871647e21a7:
     values:
 ---
 
-# GEB.3.5 - \[Physischer Zutritt\] Einbruchhemmung
+# _02f648cd-8aec-4bfb-b751-dab8974d874c - \[Physischer Zutritt\] Einbruchhemmung
 
 ## Control Statement
 
-Gebäudemanagement für Standorte KANN einbruchhemmende Bauteile nach {{ insert: param, geb.3.5-prm1 }} installieren.
+Gebäudemanagement für Standorte KANN einbruchhemmende Bauteile nach {{ insert: param, _be2f8c40-430c-422f-81b4-2871647e21a7 }} installieren.
 
 ## Control guidance
 

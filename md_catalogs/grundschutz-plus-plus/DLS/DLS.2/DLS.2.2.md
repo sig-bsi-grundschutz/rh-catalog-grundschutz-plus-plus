@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  dls.2.2-prm1:
+  _03ad8886-c699-48c8-8ccd-b1f7b3e2ebce:
     values:
 ---
 
-# DLS.2.2 - \[Nutzung von digitalen Dienstleistungen\] Transportverschlüsselung
+# _c9cd4b7e-8f76-4884-afb7-dcfd3d228624 - \[Nutzung von digitalen Dienstleistungen\] Transportverschlüsselung
 
 ## Control Statement
 
-Dienstleistersteuerung für Daten SOLLTE den Transport bei der Übertragung zum Anbieter nach {{ insert: param, dls.2.2-prm1 }} verschlüsseln.
+Dienstleistersteuerung für Daten SOLLTE den Transport bei der Übertragung zum Anbieter nach {{ insert: param, _03ad8886-c699-48c8-8ccd-b1f7b3e2ebce }} verschlüsseln.
 
 ## Control guidance
 

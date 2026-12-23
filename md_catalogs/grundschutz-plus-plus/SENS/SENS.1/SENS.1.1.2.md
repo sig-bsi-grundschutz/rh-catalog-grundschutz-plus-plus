@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  sens.1.1.2-prm1:
+  _897eb583-a83e-49fc-8af8-31c19d261b68:
     values:
 ---
 
-# SENS.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _9293fc7a-8459-4d4a-a1f3-08b01c03786d - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Sensibilisierung MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, sens.1.1.2-prm1 }} zuweisen.
+Sensibilisierung MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _897eb583-a83e-49fc-8af8-31c19d261b68 }} zuweisen.
 
 ## Control guidance
 

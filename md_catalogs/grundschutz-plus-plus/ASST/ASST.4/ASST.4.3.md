@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.4.3-prm1:
+  _2a8547a2-e883-4311-b7c3-12839d86a3a2:
     values:
 ---
 
-# ASST.4.3 - \[Regelungen zum Transfer\] Autorisierung von Veröffentlichungen
+# _fa86f5b3-1e36-40bd-a61e-c58e7eba11c0 - \[Regelungen zum Transfer\] Autorisierung von Veröffentlichungen
 
 ## Control Statement
 
-Informationen und Assets SOLLTE Veröffentlichungen durch {{ insert: param, asst.4.3-prm1 }} autorisieren.
+Informationen und Assets SOLLTE Veröffentlichungen durch {{ insert: param, _2a8547a2-e883-4311-b7c3-12839d86a3a2 }} autorisieren.
 
 ## Control guidance
 

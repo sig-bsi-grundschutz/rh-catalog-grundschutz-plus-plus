@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  perf.4.1-prm1:
+  _ed6e6c46-c341-42ac-8d7f-f2337c4d2c0a:
     values:
 ---
 
-# PERF.4.1 - \[Managementbewertungen\] Eignungsprüfung
+# _f9cf8bd8-9a68-4294-9e33-ab7b4f28c68c - \[Managementbewertungen\] Eignungsprüfung
 
 ## Control Statement
 
-Monitoring-Evaluation MUSS Ergebnisse der Überprüfungen der Eignung, Angemessenheit und Wirksamkeit des ISMS der Institution {{ insert: param, perf.4.1-prm1 }} sowie anlassbezogen in einem Managementbericht dokumentieren.
+Monitoring-Evaluation MUSS Ergebnisse der Überprüfungen der Eignung, Angemessenheit und Wirksamkeit des ISMS der Institution {{ insert: param, _ed6e6c46-c341-42ac-8d7f-f2337c4d2c0a }} sowie anlassbezogen in einem Managementbericht dokumentieren.
 
 ## Control guidance
 

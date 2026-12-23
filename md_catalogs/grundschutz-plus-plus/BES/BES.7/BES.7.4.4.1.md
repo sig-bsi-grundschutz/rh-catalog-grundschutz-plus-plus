@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.7.4.4.1-prm1:
+  _4ded8eda-2f03-4c70-bbcd-b5553fa1c1c7:
     values:
 ---
 
-# BES.7.4.4.1 - \[Abnahme\] Software Bill of Materials (SBOM)
+# _f89b0154-ccb8-401f-b352-9135e685a4e7 - \[Abnahme\] Software Bill of Materials (SBOM)
 
 ## Control Statement
 
-Beschaffungsmanagement für IT-Produkte KANN für jede gelieferte Software die entsprechende Software Bill of Materials (SBOM) nach {{ insert: param, bes.7.4.4.1-prm1 }} dokumentieren.
+Beschaffungsmanagement für IT-Produkte KANN für jede gelieferte Software die entsprechende Software Bill of Materials (SBOM) nach {{ insert: param, _4ded8eda-2f03-4c70-bbcd-b5553fa1c1c7 }} dokumentieren.
 
 ## Control guidance
 

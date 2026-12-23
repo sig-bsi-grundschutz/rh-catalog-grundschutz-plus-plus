@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.4.2.1-prm1:
+  _976b5d1b-6f09-4e56-83d7-cf18157d716d:
     values:
 ---
 
-# KONF.4.2.1 - \[Vertrauenswürdige Basisdienste\] DNS-Verschlüsselung
+# _ccb6bfb1-1b49-4d03-9705-2d05bca018b5 - \[Vertrauenswürdige Basisdienste\] DNS-Verschlüsselung
 
 ## Control Statement
 
-Konfiguration für IT-Systeme SOLLTE DNS-Verbindungen durch {{ insert: param, konf.4.2.1-prm1 }} verschlüsseln.
+Konfiguration für IT-Systeme SOLLTE DNS-Verbindungen durch {{ insert: param, _976b5d1b-6f09-4e56-83d7-cf18157d716d }} verschlüsseln.
 
 ## Control guidance
 

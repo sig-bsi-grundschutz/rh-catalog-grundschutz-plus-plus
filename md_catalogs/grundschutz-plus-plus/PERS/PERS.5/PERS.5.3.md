@@ -1,16 +1,16 @@
 ---
 x-trestle-set-params:
-  pers.5.3-prm1:
+  _4a11fac2-9582-4291-986c-204418e5227e:
     values:
-  pers.5.3-prm2:
+  _58cfca8b-1fd6-4809-9e50-ddced7db1cd6:
     values:
 ---
 
-# PERS.5.3 - \[Personalbetreuung\] Vertrauens-Check sicherheitskritischer Rollen
+# _76a4233a-f1b4-4e5c-9c53-8c6b7d10ec88 - \[Personalbetreuung\] Vertrauens-Check sicherheitskritischer Rollen
 
 ## Control Statement
 
-Personal SOLLTE die Vertrauenswürdigkeit für {{ insert: param, pers.5.3-prm1 }} {{ insert: param, pers.5.3-prm2 }} und anlassbezogen überprüfen.
+Personal SOLLTE die Vertrauenswürdigkeit für {{ insert: param, _4a11fac2-9582-4291-986c-204418e5227e }} {{ insert: param, _58cfca8b-1fd6-4809-9e50-ddced7db1cd6 }} und anlassbezogen überprüfen.
 
 ## Control guidance
 

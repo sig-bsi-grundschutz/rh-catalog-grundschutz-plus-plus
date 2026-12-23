@@ -1,4 +1,4 @@
-# DET.5.3 - \[Management von Schwachstellen\] Schwachstellenscans
+# _7f84ed26-e585-402f-bc0e-40904319cfc8 - \[Management von Schwachstellen\] Schwachstellenscans
 
 ## Control Statement
 

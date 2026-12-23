@@ -1,4 +1,4 @@
-# KONF.12.1.4 - \[Kontrollierte Datenverarbeitung\] Subresource Integrity-Prüfung
+# _0e525ce3-95e3-4095-83f7-942eb6b09c50 - \[Kontrollierte Datenverarbeitung\] Subresource Integrity-Prüfung
 
 ## Control Statement
 

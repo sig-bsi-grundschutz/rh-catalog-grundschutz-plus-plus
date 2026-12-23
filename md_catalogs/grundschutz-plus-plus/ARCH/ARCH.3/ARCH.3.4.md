@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.3.4-prm1:
+  _2931a62b-edc4-4234-84f2-9cdae0b702d9:
     values:
 ---
 
-# ARCH.3.4 - \[Wireless LAN\] Verschlüsselte Netzanbindung
+# _45bb11ba-1018-430e-be4f-7cae54407f3c - \[Wireless LAN\] Verschlüsselte Netzanbindung
 
 ## Control Statement
 
-Architektur für WLANs SOLLTE die Netzanbindung {{ insert: param, arch.3.4-prm1 }} verschlüsseln.
+Architektur für WLANs SOLLTE die Netzanbindung {{ insert: param, _2931a62b-edc4-4234-84f2-9cdae0b702d9 }} verschlüsseln.
 
 ## Control guidance
 

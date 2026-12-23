@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  dev.1.2-prm1:
+  _9a5316fe-2906-4111-b7c5-9188a2de0263:
     values:
 ---
 
-# DEV.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _9751d813-fcc6-4511-8847-b2c6d45b4fcf - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Entwicklung MUSS die Verfahren und Regelungen {{ insert: param, dev.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Entwicklung MUSS die Verfahren und Regelungen {{ insert: param, _9a5316fe-2906-4111-b7c5-9188a2de0263 }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

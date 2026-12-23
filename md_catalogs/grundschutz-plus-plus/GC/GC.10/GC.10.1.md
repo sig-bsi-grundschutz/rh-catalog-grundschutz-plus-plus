@@ -1,4 +1,4 @@
-# GC.10.1 - \[Kommunikation\] Festlegung eines Verfahrens zum Kommunikationsmanagement
+# _b7947004-8b4e-4b64-b73f-df1e790bed19 - \[Kommunikation\] Festlegung eines Verfahrens zum Kommunikationsmanagement
 
 ## Control Statement
 

@@ -1,4 +1,4 @@
-# KONF.12.12 - \[Kontrollierte Datenverarbeitung\] Verbindungsprotokoll
+# _31191a30-d1fd-4adf-a407-35e4fc782e79 - \[Kontrollierte Datenverarbeitung\] Verbindungsprotokoll
 
 ## Control Statement
 

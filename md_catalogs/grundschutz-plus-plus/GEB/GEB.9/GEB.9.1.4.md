@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.9.1.4-prm1:
+  _9561d1fc-cc4e-43d8-bec6-28489dbe1f42:
     values:
 ---
 
-# GEB.9.1.4 - \[Versorgungseinrichtungen\] Langanhaltende Sekundärversorgung
+# _9de758ff-88f1-4350-b937-354a5e4e5fc5 - \[Versorgungseinrichtungen\] Langanhaltende Sekundärversorgung
 
 ## Control Statement
 
-Gebäudemanagement für Standorte KANN eine redundante Stromversorgung für {{ insert: param, geb.9.1.4-prm1 }} installieren.
+Gebäudemanagement für Standorte KANN eine redundante Stromversorgung für {{ insert: param, _9561d1fc-cc4e-43d8-bec6-28489dbe1f42 }} installieren.
 
 ## Control guidance
 

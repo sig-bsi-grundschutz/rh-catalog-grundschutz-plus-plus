@@ -1,4 +1,4 @@
-# BER.7.6 - \[Schlüsselmanagement\] Etablierte Algorithmen beim Transport
+# _88e6ce16-583d-40b4-a0cc-8a31bbb8c62c - \[Schlüsselmanagement\] Etablierte Algorithmen beim Transport
 
 ## Control Statement
 

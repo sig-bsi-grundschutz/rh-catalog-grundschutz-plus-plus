@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.9.2-prm1:
+  _e6ccd9c6-4c4f-4010-96cc-ca3e4a69d054:
     values:
 ---
 
-# KONF.9.2 - \[Verfügbarkeit von Ressourcen\] Begrenzung der Hostleistung
+# _3b0eb166-07b9-4b51-a1f5-75513b28015c - \[Verfügbarkeit von Ressourcen\] Begrenzung der Hostleistung
 
 ## Control Statement
 
-Konfiguration für Hostsysteme KANN die zur Verfügung stehende Rechenleistung anhand von {{ insert: param, konf.9.2-prm1 }} einschränken.
+Konfiguration für Hostsysteme KANN die zur Verfügung stehende Rechenleistung anhand von {{ insert: param, _e6ccd9c6-4c4f-4010-96cc-ca3e4a69d054 }} einschränken.
 
 ## Control guidance
 

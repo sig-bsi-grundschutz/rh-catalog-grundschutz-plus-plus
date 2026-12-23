@@ -1,9 +1,9 @@
-# NOT.4.11 - \[Datensicherung\] Datenträgerarchiv
+# _d0538604-ab92-44f7-a018-a1b32195bc22 - \[Datensicherung\] Georedundanz
 
 ## Control Statement
 
-Notfallplanung SOLLTE ein Datenträgerarchiv installieren.
+Notfallplanung KANN die georedundante Aufbewahrung mindestens einer Kopie der Datensicherung verankern.
 
 ## Control guidance
 
-Datenträgerarchive sind verschlossene Räume, die dediziert zur langfristigen Aufbewahrung von Datenträgern bestimmt sind. Die Anforderung gilt auch dann als umgesetzt, wenn zusätzlich zur Datensicherung im Datenträgerarchiv auch noch Kopien existieren, die nicht im Datenträgerarchiv aufbewahrt werden. Ein wesentlicher Mehrwert von Datenträgerarchiven ist die geschützte Aufbewahrung. Daher zählt ein Datenträgerarchiv nur dann als Mehrwert, wenn das Archiv sich auch in einem anderen Brandabschnitt befindet als die Originaldaten.
+Werden Datensicherungen in der Nähe von Originaldaten aufbewahrt, so könnten beide von Elementaren Gefährdungen wie Überflutungen betroffen sein. Georedundant bedeutet in der Regel 200km Luftlinie oder mehr von den Originaldaten entfernt. Details siehe BSI Kriterien für die Standortwahl von Rechenzentren. Die Anforderung kann auch durch die gegenseitige Aufbewahrung in georedundanten Rechenzentren erfüllt werden.

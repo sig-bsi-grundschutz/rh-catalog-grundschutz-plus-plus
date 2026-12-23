@@ -1,16 +1,16 @@
 ---
 x-trestle-set-params:
-  asst.7.3.1-prm1:
+  _360e73ee-4ee1-4048-9496-228ae486f0bf:
     values:
-  asst.7.3.1-prm2:
+  _c1d8e6bc-e8d1-4713-ba7d-c6723196fd20:
     values:
 ---
 
-# ASST.7.3.1 - \[Löschen und Vernichten\] Standardisierte Vernichtung
+# _93178616-6931-48e6-aee7-d51742868d4f - \[Löschen und Vernichten\] Standardisierte Vernichtung
 
 ## Control Statement
 
-Informationen und Assets für Daten SOLLTE ein standardisiertes Verfahren zur Vernichtung bei Veräußerung nach {{ insert: param, asst.7.3.1-prm1 }} gemäß {{ insert: param, asst.7.3.1-prm2 }} verankern.
+Informationen und Assets für Daten SOLLTE ein standardisiertes Verfahren zur Vernichtung bei Veräußerung nach {{ insert: param, _360e73ee-4ee1-4048-9496-228ae486f0bf }} gemäß {{ insert: param, _c1d8e6bc-e8d1-4713-ba7d-c6723196fd20 }} verankern.
 
 ## Control guidance
 

@@ -1,4 +1,4 @@
-# BER.7.16.5 - \[Schlüsselmanagement\] Beglaubigungsstatus
+# _3f4e22f4-f99f-46fc-91c8-d9faad3cedcc - \[Schlüsselmanagement\] Beglaubigungsstatus
 
 ## Control Statement
 

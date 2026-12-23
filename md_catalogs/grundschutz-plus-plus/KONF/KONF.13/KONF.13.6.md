@@ -1,4 +1,4 @@
-# KONF.13.6 - \[Senden und Empfangen von Nachrichten\] Publikation der Serversignatur
+# _faf3fea5-b891-4d47-a2f7-74756b02a668 - \[Senden und Empfangen von Nachrichten\] Publikation der Serversignatur
 
 ## Control Statement
 

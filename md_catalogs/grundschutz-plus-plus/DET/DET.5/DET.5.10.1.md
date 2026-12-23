@@ -1,4 +1,4 @@
-# DET.5.10.1 - \[Management von Schwachstellen\] Autorisierte Bezugsquellen
+# _681afb8d-1864-4d86-9e69-3ecd9c14fbb8 - \[Management von Schwachstellen\] Autorisierte Bezugsquellen
 
 ## Control Statement
 

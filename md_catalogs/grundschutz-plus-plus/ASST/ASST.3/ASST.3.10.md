@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.3.10-prm1:
+  _33427b2a-58b9-4cc4-a8b1-741adf0ac04d:
     values:
 ---
 
-# ASST.3.10 - \[Regelungen zum Gebrauch\] Autorisierung von Datenlokationen
+# _52eee4a3-f5cf-444d-ad0c-9c83c693481b - \[Regelungen zum Gebrauch\] Autorisierung von Datenlokationen
 
 ## Control Statement
 
-Informationen und Assets für Daten SOLLTE Datenlokationen durch {{ insert: param, asst.3.10-prm1 }} autorisieren.
+Informationen und Assets für Daten SOLLTE Datenlokationen durch {{ insert: param, _33427b2a-58b9-4cc4-a8b1-741adf0ac04d }} autorisieren.
 
 ## Control guidance
 

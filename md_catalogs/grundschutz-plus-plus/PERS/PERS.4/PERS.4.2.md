@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  pers.4.2-prm1:
+  _7971e1bd-be02-4c45-856c-a02c6c5fd7ed:
     values:
 ---
 
-# PERS.4.2 - \[Personalentwicklung\] Rollenspezifische Schulungen und Sensibilisierungen
+# _f5c0d014-bafa-4672-ad7d-fdb1fb16f3c4 - \[Personalentwicklung\] Rollenspezifische Schulungen und Sensibilisierungen
 
 ## Control Statement
 
-Personal für Nutzende SOLLTE rollenspezifische Schulungen und Sensibilisierungen im Einklang mit den Anforderungen der Praktik Sensibilisierung bei Neuzugang und {{ insert: param, pers.4.2-prm1 }} ausführen.
+Personal für Nutzende SOLLTE rollenspezifische Schulungen und Sensibilisierungen im Einklang mit den Anforderungen der Praktik Sensibilisierung bei Neuzugang und {{ insert: param, _7971e1bd-be02-4c45-856c-a02c6c5fd7ed }} ausführen.
 
 ## Control guidance
 

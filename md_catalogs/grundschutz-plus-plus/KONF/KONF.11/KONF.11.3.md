@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.11.3-prm1:
+  _0d313e24-cc77-4656-a9d4-9423ebb48c3f:
     values:
 ---
 
-# KONF.11.3 - \[Vertrauensbeziehungen\] Veröffentlichung von Domain-Infomationen
+# _24d7bd4d-9ae9-4871-b6da-4c5186351b46 - \[Vertrauensbeziehungen\] Veröffentlichung von Domain-Infomationen
 
 ## Control Statement
 
-Konfiguration für DNS-Server SOLLTE die Veröffentlichung von Domain-Infomationen anhand von {{ insert: param, konf.11.3-prm1 }} einschränken.
+Konfiguration für DNS-Server SOLLTE die Veröffentlichung von Domain-Infomationen anhand von {{ insert: param, _0d313e24-cc77-4656-a9d4-9423ebb48c3f }} einschränken.
 
 ## Control guidance
 

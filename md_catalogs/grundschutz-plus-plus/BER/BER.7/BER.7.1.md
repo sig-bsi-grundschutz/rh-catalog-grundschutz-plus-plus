@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.7.1-prm1:
+  _1f988c32-9930-4eaf-b5df-e5d6f7596a54:
     values:
 ---
 
-# BER.7.1 - \[Schlüsselmanagement\] Etablierte Algorithmen bei der Schlüsselerzeugung
+# _d9e08db0-484e-4cce-89de-2f29f1a52e4e - \[Schlüsselmanagement\] Etablierte Algorithmen bei der Schlüsselerzeugung
 
 ## Control Statement
 
-Berechtigung SOLLTE die ausschließliche Verwendung etablierter kryptografischer Algorithmen bei der Schlüsselerzeugung nach {{ insert: param, ber.7.1-prm1 }} verankern.
+Berechtigung SOLLTE die ausschließliche Verwendung etablierter kryptografischer Algorithmen bei der Schlüsselerzeugung nach {{ insert: param, _1f988c32-9930-4eaf-b5df-e5d6f7596a54 }} verankern.
 
 ## Control guidance
 

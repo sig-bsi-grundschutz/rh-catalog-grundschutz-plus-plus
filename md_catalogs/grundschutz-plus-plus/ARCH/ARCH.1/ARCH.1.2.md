@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.1.2-prm1:
+  _b5debb1e-2e67-4b90-bb56-d6824883e9b9:
     values:
 ---
 
-# ARCH.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _16e72553-fd92-4cc2-b3d6-d2c72809e6b1 - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Architektur MUSS die Verfahren und Regelungen {{ insert: param, arch.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Architektur MUSS die Verfahren und Regelungen {{ insert: param, _b5debb1e-2e67-4b90-bb56-d6824883e9b9 }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

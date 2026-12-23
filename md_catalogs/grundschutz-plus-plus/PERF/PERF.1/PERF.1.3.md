@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  perf.1.3-prm1:
+  _23b05903-b67f-40c9-97ce-9878ba141fba:
     values:
 ---
 
-# PERF.1.3 - \[Leistungsbewertung des ISMS\] Aktualität der Anforderungen
+# _1d6e2d9d-a9b9-46cb-9079-a2587c90c661 - \[Leistungsbewertung des ISMS\] Aktualität der Anforderungen
 
 ## Control Statement
 
-Monitoring-Evaluation MUSS die Aktualität der Anforderungen {{ insert: param, perf.1.3-prm1 }} überprüfen.
+Monitoring-Evaluation MUSS die Aktualität der Anforderungen {{ insert: param, _23b05903-b67f-40c9-97ce-9878ba141fba }} überprüfen.
 
 ## Control guidance
 

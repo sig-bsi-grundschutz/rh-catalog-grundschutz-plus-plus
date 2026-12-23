@@ -1,8 +1,8 @@
-# STM.2.1.6 - \[Anforderungspaket\] Aufgrund anforderungsloser Assets
+# _2806a793-8638-4b0b-9247-22252cae48f6 - \[Anforderungspaket\] Aufgrund anforderungsloser Assets
 
 ## Control Statement
 
-Strukturmodellierung MUSS für Assets, für die es noch keine passenden GS++-Anforderungen gibt, zusätzliche Anforderungen dem Anforderungspaket zuweisen.
+Strukturmodellierung MUSS für Assets, für die es noch keine passenden Anforderungen gibt, zusätzliche Anforderungen dem Anforderungspaket zuweisen.
 
 ## Control guidance
 

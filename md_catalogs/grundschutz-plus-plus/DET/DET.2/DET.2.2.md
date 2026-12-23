@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.2.2-prm1:
+  _b9415bff-8315-49bf-83a0-a8a7ebce0683:
     values:
 ---
 
-# DET.2.2 - \[Meldung von Ereignissen\] Security Operations Center
+# _1af88c3b-a13c-4d74-a099-f230c9f71f55 - \[Meldung von Ereignissen\] Security Operations Center
 
 ## Control Statement
 
-Detektion KANN die Erkennung, Beurteilung und initiale Behandlung von Vorfällen {{ insert: param, det.2.2-prm1 }} zuweisen.
+Detektion KANN die Erkennung, Beurteilung und initiale Behandlung von Vorfällen {{ insert: param, _b9415bff-8315-49bf-83a0-a8a7ebce0683 }} zuweisen.
 
 ## Control guidance
 

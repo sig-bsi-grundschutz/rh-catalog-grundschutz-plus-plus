@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.12.11-prm1:
+  _44998115-1c6f-4290-a042-086876ea375b:
     values:
 ---
 
-# KONF.12.11 - \[Kontrollierte Datenverarbeitung\] Anonyme oder Pseudonyme Kommunikation
+# _a06eca6b-f142-4808-b04d-c19adf178db4 - \[Kontrollierte Datenverarbeitung\] Anonyme oder Pseudonyme Kommunikation
 
 ## Control Statement
 
-Konfiguration für TK-Anwendungen KANN die Übermittlung {{ insert: param, konf.12.11-prm1 }} zur Gegenstelle aktivieren.
+Konfiguration für TK-Anwendungen KANN die Übermittlung {{ insert: param, _44998115-1c6f-4290-a042-086876ea375b }} zur Gegenstelle aktivieren.
 
 ## Control guidance
 

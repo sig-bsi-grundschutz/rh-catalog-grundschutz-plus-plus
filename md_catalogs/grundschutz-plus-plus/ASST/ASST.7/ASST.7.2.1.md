@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.7.2.1-prm1:
+  _38822ced-7bb8-4860-8da9-85b59507b3eb:
     values:
 ---
 
-# ASST.7.2.1 - \[Löschen und Vernichten\] Langfristige Archivierung
+# _d26539e6-62c3-469a-87f3-87ab15fd9213 - \[Löschen und Vernichten\] Langfristige Archivierung
 
 ## Control Statement
 
-Informationen und Assets für Daten KANN die langfristige Archivierung mindestens für {{ insert: param, asst.7.2.1-prm1 }} verankern.
+Informationen und Assets für Daten KANN die langfristige Archivierung mindestens für {{ insert: param, _38822ced-7bb8-4860-8da9-85b59507b3eb }} verankern.
 
 ## Control guidance
 

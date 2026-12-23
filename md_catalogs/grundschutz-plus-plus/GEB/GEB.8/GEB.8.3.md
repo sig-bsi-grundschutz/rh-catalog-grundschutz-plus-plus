@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.8.3-prm1:
+  _dea80b4b-8721-4173-90cb-cb0750b6cc9c:
     values:
 ---
 
-# GEB.8.3 - \[Verwahrung von Speichermedien\] Schutz der Datenträger vor Brandschäden
+# _7fa6a340-5f12-41a3-b9df-a44dfcc6e0be - \[Verwahrung von Speichermedien\] Schutz der Datenträger vor Brandschäden
 
 ## Control Statement
 
-Gebäudemanagement für Standorte KANN feuerfeste Behältnisse nach {{ insert: param, geb.8.3-prm1 }} installieren.
+Gebäudemanagement für Standorte KANN feuerfeste Behältnisse nach {{ insert: param, _dea80b4b-8721-4173-90cb-cb0750b6cc9c }} installieren.
 
 ## Control guidance
 

@@ -1,16 +1,16 @@
 ---
 x-trestle-set-params:
-  det.3.8-prm1:
+  _78da6ae2-7e70-4879-a6f6-943dbf3df198:
     values:
-  det.3.8-prm2:
+  _f3886dfd-a83a-47e9-89e8-5e68b7a2edc1:
     values:
 ---
 
-# DET.3.8 - \[Protokollierung\] Unbestreitbarkeit
+# _1d98ecfc-cf7a-4cf5-a108-169802a7b364 - \[Protokollierung\] Unbestreitbarkeit
 
 ## Control Statement
 
-Detektion für Daten KANN Nachweise für den Zusammenhang {{ insert: param, det.3.8-prm1 }} mit {{ insert: param, det.3.8-prm2 }} dokumentieren.
+Detektion für Daten KANN Nachweise für den Zusammenhang {{ insert: param, _78da6ae2-7e70-4879-a6f6-943dbf3df198 }} mit {{ insert: param, _f3886dfd-a83a-47e9-89e8-5e68b7a2edc1 }} dokumentieren.
 
 ## Control guidance
 

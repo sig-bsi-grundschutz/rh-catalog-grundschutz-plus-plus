@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  test.1.2-prm1:
+  _b6b2973c-15b7-4ea2-9745-aafc1c303598:
     values:
 ---
 
-# TEST.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _d7d1a4e4-2fbc-404c-a245-a82174f694d4 - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Änderungen und Tests MUSS die Verfahren und Regelungen {{ insert: param, test.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Änderungen und Tests MUSS die Verfahren und Regelungen {{ insert: param, _b6b2973c-15b7-4ea2-9745-aafc1c303598 }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

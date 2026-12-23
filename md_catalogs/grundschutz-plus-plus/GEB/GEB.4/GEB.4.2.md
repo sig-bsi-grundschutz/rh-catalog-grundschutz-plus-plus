@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.4.2-prm1:
+  _49c80ec0-613e-4e5a-9eaa-c06dd8cad216:
     values:
 ---
 
-# GEB.4.2 - \[Sicherheitsbereiche\] Gesonderte Autorisierung
+# _94d3b9c2-9040-4bb6-9153-54d5c488a085 - \[Sicherheitsbereiche\] Gesonderte Autorisierung
 
 ## Control Statement
 
-Gebäudemanagement für Standorte KANN die Zutrittsberechtigung zu diesem Sicherheitsbereich durch {{ insert: param, geb.4.2-prm1 }} autorisieren.
+Gebäudemanagement für Standorte KANN die Zutrittsberechtigung zu diesem Sicherheitsbereich durch {{ insert: param, _49c80ec0-613e-4e5a-9eaa-c06dd8cad216 }} autorisieren.
 
 ## Control guidance
 

@@ -1,10 +1,4 @@
----
-x-trestle-set-params:
-  det.5.10.3-prm1:
-    values:
----
-
-# DET.5.10.3 - \[Management von Schwachstellen\] Test gemäß Änderungsmanagement
+# _7f1d3645-70d4-4c0d-a3c6-ecb497e3f45b - \[Management von Schwachstellen\] Test gemäß Änderungsmanagement
 
 ## Control Statement
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.5.2-prm1:
+  _a4898591-785f-420e-a1ca-99400367c4ad:
     values:
 ---
 
-# BES.5.2 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Service Level Agreement
+# _31fea405-1180-4c99-b080-a90a2ee6f574 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Service Level Agreement
 
 ## Control Statement
 
-Beschaffungsmanagement für Outsourcing SOLLTE die Einhaltung einer bestimmten Dienstgüte anhand von {{ insert: param, bes.5.2-prm1 }} vereinbaren.
+Beschaffungsmanagement für Outsourcing SOLLTE die Einhaltung einer bestimmten Dienstgüte anhand von {{ insert: param, _a4898591-785f-420e-a1ca-99400367c4ad }} vereinbaren.
 
 ## Control guidance
 

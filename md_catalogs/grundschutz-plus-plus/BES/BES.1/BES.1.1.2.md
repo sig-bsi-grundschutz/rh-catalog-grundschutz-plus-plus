@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.1.1.2-prm1:
+  _17de7346-fa29-4f0f-95a2-d458d1abab2d:
     values:
 ---
 
-# BES.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _6412af95-f83a-4b0c-ba66-edcecfaafd85 - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Beschaffungsmanagement MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, bes.1.1.2-prm1 }} zuweisen.
+Beschaffungsmanagement MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _17de7346-fa29-4f0f-95a2-d458d1abab2d }} zuweisen.
 
 ## Control guidance
 

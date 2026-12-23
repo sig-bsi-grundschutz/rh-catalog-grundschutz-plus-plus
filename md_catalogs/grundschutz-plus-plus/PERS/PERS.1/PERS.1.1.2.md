@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  pers.1.1.2-prm1:
+  _0d66da3f-4396-4d26-b9e2-3fe664b389f3:
     values:
 ---
 
-# PERS.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _e72ceb25-e617-43c9-b40f-e9f908580d6b - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Personal MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, pers.1.1.2-prm1 }} zuweisen.
+Personal MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _0d66da3f-4396-4d26-b9e2-3fe664b389f3 }} zuweisen.
 
 ## Control guidance
 

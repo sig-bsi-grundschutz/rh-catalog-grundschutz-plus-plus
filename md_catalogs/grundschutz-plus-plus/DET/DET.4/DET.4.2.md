@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.4.2-prm1:
+  _fa74e343-96a7-4c86-b5d6-80e44e3a6c18:
     values:
 ---
 
-# DET.4.2 - \[Überwachung von Aktivitäten\] Automatische Angriffserkennung
+# _d1691e68-55a6-4b71-8d55-08a10eaeb4a5 - \[Überwachung von Aktivitäten\] Automatische Angriffserkennung
 
 ## Control Statement
 
-Detektion für IT-Systeme SOLLTE diese auf Anzeichen für Angriffe durch {{ insert: param, det.4.2-prm1 }} überwachen.
+Detektion für IT-Systeme SOLLTE diese auf Anzeichen für Angriffe durch {{ insert: param, _fa74e343-96a7-4c86-b5d6-80e44e3a6c18 }} überwachen.
 
 ## Control guidance
 

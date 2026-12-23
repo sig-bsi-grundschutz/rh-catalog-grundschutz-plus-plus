@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.3.11-prm1:
+  _31b58af2-c8a1-4338-9f29-a9b395507b48:
     values:
 ---
 
-# BER.3.11 - \[Zugangskonten\] Anmeldeversuchsgrenze an der Anwendung
+# _265ee5bc-059a-4bde-b480-9bc1611171bf - \[Zugangskonten\] Anmeldeversuchsgrenze an der Anwendung
 
 ## Control Statement
 
-Berechtigung für Anwendungen SOLLTE weitere Anmeldeversuche nach Erreichen von {{ insert: param, ber.3.11-prm1 }} fehlgeschlagenen Versuchen vorübergehend blockieren.
+Berechtigung für Anwendungen SOLLTE weitere Anmeldeversuche nach Erreichen von {{ insert: param, _31b58af2-c8a1-4338-9f29-a9b395507b48 }} fehlgeschlagenen Versuchen vorübergehend blockieren.
 
 ## Control guidance
 

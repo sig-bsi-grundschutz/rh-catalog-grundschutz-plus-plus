@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.5.3.1-prm1:
+  _d8d656b9-c8d2-4fea-b7bd-d6458be7dba0:
     values:
 ---
 
-# DET.5.3.1 - \[Management von Schwachstellen\] Autorisierung kritischer Scans
+# _d19ef635-5438-4b4e-b75b-479764f39069 - \[Management von Schwachstellen\] Autorisierung kritischer Scans
 
 ## Control Statement
 
-Detektion SOLLTE kritische Scans durch {{ insert: param, det.5.3.1-prm1 }} autorisieren.
+Detektion SOLLTE kritische Scans durch {{ insert: param, _d8d656b9-c8d2-4fea-b7bd-d6458be7dba0 }} autorisieren.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.6.1-prm1:
+  _cb06ffe8-bef6-4b6f-88d9-5366934003af:
     values:
 ---
 
-# ARCH.6.1 - \[Vertraulichkeit und Integrität im Weitverkehrsnetz\] Kontrollierte Verbindungsführung
+# _acd884af-7aad-470c-bfcf-216cff90e9be - \[Vertraulichkeit und Integrität im Weitverkehrsnetz\] Kontrollierte Verbindungsführung
 
 ## Control Statement
 
-Architektur für Externe Netzanschlüsse KANN eine {{ insert: param, arch.6.1-prm1 }} kontrollierte Verbindungsführung für Weitverkehrsverbindungen aktivieren.
+Architektur für Externe Netzanschlüsse KANN eine {{ insert: param, _cb06ffe8-bef6-4b6f-88d9-5366934003af }} kontrollierte Verbindungsführung für Weitverkehrsverbindungen aktivieren.
 
 ## Control guidance
 

@@ -1,4 +1,4 @@
-# BES.1.4.1 - \[Grundlagen\] Freigabe der Strategie
+# _235c1c4a-c202-4d06-8391-254cac868ec2 - \[Grundlagen\] Freigabe der Strategie
 
 ## Control Statement
 

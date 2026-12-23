@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.10.2.4-prm1:
+  _247fb45d-eb78-4f28-8423-5d3bc6df715d:
     values:
 ---
 
-# GEB.10.2.4 - \[Schutz vor Elementarschäden\] Brandwiderstandsklassen
+# _4411c989-a51f-4aa9-8d79-e0b3fd492fb9 - \[Schutz vor Elementarschäden\] Brandwiderstandsklassen
 
 ## Control Statement
 
-Gebäudemanagement für Räume KANN feuerfeste Materialen für alle raumbildenden Teile , sodass sie Feuern für {{ insert: param, geb.10.2.4-prm1 }} standhalten, installieren.
+Gebäudemanagement für Räume KANN feuerfeste Materialen für alle raumbildenden Teile , sodass sie Feuern für {{ insert: param, _247fb45d-eb78-4f28-8423-5d3bc6df715d }} standhalten, installieren.
 
 ## Control guidance
 

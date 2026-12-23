@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.4.1.2-prm1:
+  _2b6be5f3-17d1-4a0e-b684-5a120e1b6838:
     values:
 ---
 
-# BER.4.1.2 - \[Berechtigungsmanagement\] JIT‑/JEA‑Berechtigungen
+# _e549f464-b2fb-42a1-83b9-21bd3bb0f3cf - \[Berechtigungsmanagement\] JIT‑/JEA‑Berechtigungen
 
 ## Control Statement
 
-Berechtigung KANN die Berechtigung zum Zeitpunkt des Zugriffs für {{ insert: param, ber.4.1.2-prm1 }} aktivieren.
+Berechtigung KANN die Berechtigung zum Zeitpunkt des Zugriffs für {{ insert: param, _2b6be5f3-17d1-4a0e-b684-5a120e1b6838 }} aktivieren.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.10.4-prm1:
+  _c1ffb52c-93c2-4486-baa5-0842416e4801:
     values:
 ---
 
-# GEB.10.4 - \[Schutz vor Elementarschäden\] Blitzschutzeinrichtungen
+# _3a8c199a-408d-4ac6-9355-b850d4f5188a - \[Schutz vor Elementarschäden\] Blitzschutzeinrichtungen
 
 ## Control Statement
 
-Gebäudemanagement für Standorte SOLLTE Blitzschutzeinrichtungen nach {{ insert: param, geb.10.4-prm1 }} installieren.
+Gebäudemanagement für Standorte SOLLTE Blitzschutzeinrichtungen nach {{ insert: param, _c1ffb52c-93c2-4486-baa5-0842416e4801 }} installieren.
 
 ## Control guidance
 

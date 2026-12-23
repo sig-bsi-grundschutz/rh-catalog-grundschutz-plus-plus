@@ -1,4 +1,4 @@
-# KONF.13.1.2 - \[Senden und Empfangen von Nachrichten\] Interpretation aktiver Inhalte
+# _ecc5b98d-eb77-4902-a01a-a5348ecba8f0 - \[Senden und Empfangen von Nachrichten\] Interpretation aktiver Inhalte
 
 ## Control Statement
 

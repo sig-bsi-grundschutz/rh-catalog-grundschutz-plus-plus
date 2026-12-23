@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.1.1.2-prm1:
+  _7fe3105b-59c6-4a56-b62f-1b988066e8cb:
     values:
 ---
 
-# BER.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _9d1f9325-ae2e-471f-8ce1-b05def44443c - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Berechtigung MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, ber.1.1.2-prm1 }} zuweisen.
+Berechtigung MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _7fe3105b-59c6-4a56-b62f-1b988066e8cb }} zuweisen.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.3.2-prm1:
+  _d732a0da-27a9-440a-bb52-df17003b1b8f:
     values:
 ---
 
-# DET.3.2 - \[Protokollierung\] Protokollierung in IT-Systemen
+# _f6a544f6-6e82-4b64-b8a0-f95999372673 - \[Protokollierung\] Protokollierung in IT-Systemen
 
 ## Control Statement
 
-Detektion für IT-Systeme SOLLTE Sicherheitsrelevante Ereignisse mindestens für {{ insert: param, det.3.2-prm1 }} protokollieren.
+Detektion für IT-Systeme SOLLTE Sicherheitsrelevante Ereignisse mindestens für {{ insert: param, _d732a0da-27a9-440a-bb52-df17003b1b8f }} protokollieren.
 
 ## Control guidance
 

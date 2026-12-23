@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.13.8-prm1:
+  _f5ddfbba-40db-4ffb-9cd2-0af5171ee945:
     values:
 ---
 
-# KONF.13.8 - \[Senden und Empfangen von Nachrichten\] DMARC-Reports
+# _96dd928d-e5ac-47ec-a2a2-320ae0359e73 - \[Senden und Empfangen von Nachrichten\] DMARC-Reports
 
 ## Control Statement
 
-Konfiguration für E-Mail KANN DMARC-Reports {{ insert: param, konf.13.8-prm1 }} überprüfen.
+Konfiguration für E-Mail KANN DMARC-Reports {{ insert: param, _f5ddfbba-40db-4ffb-9cd2-0af5171ee945 }} überprüfen.
 
 ## Control guidance
 

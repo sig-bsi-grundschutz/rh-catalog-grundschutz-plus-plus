@@ -1,4 +1,4 @@
-# KONF.2.9 - \[Konfiguration von Systemen\] Abgesicherter und authentisierter Bootprozess
+# _8d460d82-f7db-42c5-b213-625df4381ff3 - \[Konfiguration von Systemen\] Abgesicherter und authentisierter Bootprozess
 
 ## Control Statement
 

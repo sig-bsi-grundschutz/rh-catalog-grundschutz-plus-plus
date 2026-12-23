@@ -1,4 +1,4 @@
-# KONF.3.7 - \[Physischer Schutz\] Einschränkung angeschlossener Peripherie
+# _e699dfd7-ecc7-4ca6-bce8-3cd1ba44804d - \[Physischer Schutz\] Einschränkung angeschlossener Peripherie
 
 ## Control Statement
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.1.5-prm1:
+  _33863550-4070-433d-9ea5-3bb8af2ee49d:
     values:
 ---
 
-# BES.1.5 - \[Grundlagen\] Autorisierung des Bereitstellungsmodells
+# _6d50b322-84b8-4c9b-bd2a-0b48d6b61847 - \[Grundlagen\] Autorisierung des Bereitstellungsmodells
 
 ## Control Statement
 
-Beschaffungsmanagement für Cloud-Dienste SOLLTE für jeden Cloud-Dienst das Bereitstellungsmodell durch {{ insert: param, bes.1.5-prm1 }} autorisieren.
+Beschaffungsmanagement für Cloud-Dienste SOLLTE für jeden Cloud-Dienst das Bereitstellungsmodell durch {{ insert: param, _33863550-4070-433d-9ea5-3bb8af2ee49d }} autorisieren.
 
 ## Control guidance
 

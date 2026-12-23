@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.9.2-prm1:
+  _d0ae2ca0-3892-44fc-a84e-dd37081d2c09:
     values:
 ---
 
-# GEB.9.2 - \[Versorgungseinrichtungen\] Lasttest
+# _56b79b13-09ed-4d7a-adea-bc8cb2cf97dd - \[Versorgungseinrichtungen\] Lasttest
 
 ## Control Statement
 
-Gebäudemanagement für Standorte KANN die Belastbarkeit der Stromversorgung {{ insert: param, geb.9.2-prm1 }} überprüfen.
+Gebäudemanagement für Standorte KANN die Belastbarkeit der Stromversorgung {{ insert: param, _d0ae2ca0-3892-44fc-a84e-dd37081d2c09 }} überprüfen.
 
 ## Control guidance
 

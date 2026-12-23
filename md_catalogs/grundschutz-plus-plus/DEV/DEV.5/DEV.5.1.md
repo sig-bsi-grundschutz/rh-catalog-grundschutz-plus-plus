@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  dev.5.1-prm1:
+  _1749185a-b947-492e-9418-59fc542f7681:
     values:
 ---
 
-# DEV.5.1 - \[Softwareentwicklung - Updates\] Verankerung des Zeitraums für Updates
+# _649b5b3b-fd58-4bec-84bb-71c93b264f94 - \[Softwareentwicklung - Updates\] Verankerung des Zeitraums für Updates
 
 ## Control Statement
 
-Entwicklung für Anwendungen SOLLTE die Bereitstellung von Sicherheitsupdates mindestens für {{ insert: param, dev.5.1-prm1 }} verankern.
+Entwicklung für Anwendungen SOLLTE die Bereitstellung von Sicherheitsupdates mindestens für {{ insert: param, _1749185a-b947-492e-9418-59fc542f7681 }} verankern.
 
 ## Control guidance
 

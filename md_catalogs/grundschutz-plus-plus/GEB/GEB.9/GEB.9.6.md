@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.9.6-prm1:
+  _010d5697-acfb-4859-a31d-3e8f2bd7a5a3:
     values:
 ---
 
-# GEB.9.6 - \[Versorgungseinrichtungen\] Zugang zu Räumen für technische Infrastruktur
+# _7260f1aa-7b3b-42aa-a4f2-c85bd8047a4b - \[Versorgungseinrichtungen\] Zugang zu Räumen für technische Infrastruktur
 
 ## Control Statement
 
-Gebäudemanagement für Räume für technische Infrastruktur SOLLTE den Zugang zu Räumen für technische Infrastruktur auf {{ insert: param, geb.9.6-prm1 }} einschränken.
+Gebäudemanagement für Räume für technische Infrastruktur SOLLTE den Zugang zu Räumen für technische Infrastruktur auf {{ insert: param, _010d5697-acfb-4859-a31d-3e8f2bd7a5a3 }} einschränken.
 
 ## Control guidance
 

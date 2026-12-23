@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.1.2-prm1:
+  _fcb83b07-767a-4154-83d0-1dcd90d83b18:
     values:
 ---
 
-# BER.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _7ff251bd-78a1-40af-ba57-56f970c0664b - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Berechtigung MUSS die Verfahren und Regelungen {{ insert: param, ber.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Berechtigung MUSS die Verfahren und Regelungen {{ insert: param, _fcb83b07-767a-4154-83d0-1dcd90d83b18 }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

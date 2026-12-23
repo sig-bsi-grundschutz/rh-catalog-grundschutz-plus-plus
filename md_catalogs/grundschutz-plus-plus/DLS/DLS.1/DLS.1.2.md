@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  dls.1.2-prm1:
+  _b5c5db3f-0313-4f5d-ad25-c992ec408dee:
     values:
 ---
 
-# DLS.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _79e6ddcd-767f-4cf3-85a7-4928198c0318 - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Dienstleistersteuerung für Dienstleistungen MUSS die Verfahren und Regelungen {{ insert: param, dls.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Dienstleistersteuerung für Dienstleistungen MUSS die Verfahren und Regelungen {{ insert: param, _b5c5db3f-0313-4f5d-ad25-c992ec408dee }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

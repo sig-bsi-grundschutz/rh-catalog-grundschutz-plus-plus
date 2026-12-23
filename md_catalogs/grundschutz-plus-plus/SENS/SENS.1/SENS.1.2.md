@@ -1,16 +1,16 @@
 ---
 x-trestle-set-params:
-  sens.1.2-prm1:
+  _3387f68e-35e1-4d10-afb1-3fb7facb2bdb:
     values:
-  sens.1.2-prm2:
+  _55aa9322-b3eb-4d44-a30f-bc28c6b60cd7:
     values:
 ---
 
-# SENS.1.2 - \[Grundlagen\] Erfolgsmessung
+# _9d6cd1f9-6aa0-4042-a9dd-9d696a75a6de - \[Grundlagen\] Erfolgsmessung
 
 ## Control Statement
 
-Sensibilisierung SOLLTE den Erfolg der Sensibilisierung anhand {{ insert: param, sens.1.2-prm1 }} {{ insert: param, sens.1.2-prm2 }} überprüfen.
+Sensibilisierung SOLLTE den Erfolg der Sensibilisierung anhand {{ insert: param, _3387f68e-35e1-4d10-afb1-3fb7facb2bdb }} {{ insert: param, _55aa9322-b3eb-4d44-a30f-bc28c6b60cd7 }} überprüfen.
 
 ## Control guidance
 

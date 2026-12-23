@@ -1,4 +1,4 @@
-# BER.1.1.3 - \[Grundlagen\] Bekanntgabe
+# _1eb287af-27f5-4cec-b181-1ef3a8135224 - \[Grundlagen\] Bekanntgabe
 
 ## Control Statement
 

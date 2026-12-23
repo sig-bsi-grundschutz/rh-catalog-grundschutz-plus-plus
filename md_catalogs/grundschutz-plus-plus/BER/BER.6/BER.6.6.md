@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.6.6-prm1:
+  _137ac61d-6488-4194-b7ca-3a1efe35820b:
     values:
 ---
 
-# BER.6.6 - \[Passwortgebrauch\] Monitoring von Zugangsdaten
+# _4785649d-561d-4757-9421-4d0db14ee4df - \[Passwortgebrauch\] Monitoring von Zugangsdaten
 
 ## Control Statement
 
-Berechtigung SOLLTE Zugangsdaten auf Kompromittierung durch {{ insert: param, ber.6.6-prm1 }} überwachen.
+Berechtigung SOLLTE Zugangsdaten auf Kompromittierung durch {{ insert: param, _137ac61d-6488-4194-b7ca-3a1efe35820b }} überwachen.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.13.7-prm1:
+  _e857a8c3-61cb-48df-9f5c-10981dbcd81c:
     values:
 ---
 
-# KONF.13.7 - \[Senden und Empfangen von Nachrichten\] TLS-Reports
+# _becbeefc-417d-42e4-b2a0-7a296c23fa9c - \[Senden und Empfangen von Nachrichten\] TLS-Reports
 
 ## Control Statement
 
-Konfiguration für E-Mail KANN TLS-Reports {{ insert: param, konf.13.7-prm1 }} überprüfen.
+Konfiguration für E-Mail KANN TLS-Reports {{ insert: param, _e857a8c3-61cb-48df-9f5c-10981dbcd81c }} überprüfen.
 
 ## Control guidance
 

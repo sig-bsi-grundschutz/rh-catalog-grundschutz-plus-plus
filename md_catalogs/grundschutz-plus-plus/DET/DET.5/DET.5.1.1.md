@@ -1,16 +1,16 @@
 ---
 x-trestle-set-params:
-  det.5.1.1-prm1:
+  _66260286-dc22-45fc-9591-c06a3eabf998:
     values:
-  det.5.1.1-prm2:
+  _20dfc48a-6246-4884-bfec-dcffa22afab4:
     values:
 ---
 
-# DET.5.1.1 - \[Management von Schwachstellen\] Risikobasierte Priorisierung
+# _a9af82d7-44b8-412c-b8a0-becbda9b1da9 - \[Management von Schwachstellen\] Risikobasierte Priorisierung
 
 ## Control Statement
 
-Detektion KANN erkannte Schwachstellen anhand von {{ insert: param, det.5.1.1-prm1 }} innerhalb {{ insert: param, det.5.1.1-prm2 }} überprüfen.
+Detektion KANN erkannte Schwachstellen anhand von {{ insert: param, _66260286-dc22-45fc-9591-c06a3eabf998 }} innerhalb {{ insert: param, _20dfc48a-6246-4884-bfec-dcffa22afab4 }} überprüfen.
 
 ## Control guidance
 

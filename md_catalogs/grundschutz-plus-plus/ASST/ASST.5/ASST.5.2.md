@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.5.2-prm1:
+  _d64ac2bd-34c0-4bef-8d16-ce59d4626072:
     values:
 ---
 
-# ASST.5.2 - \[Wartung\] Geregelte Wartungen
+# _f4508940-fad1-49ff-b7f7-d6612790f145 - \[Wartung\] Geregelte Wartungen
 
 ## Control Statement
 
-Informationen und Assets für IT-Systeme SOLLTE die Wartung {{ insert: param, asst.5.2-prm1 }} ausführen.
+Informationen und Assets für IT-Systeme SOLLTE die Wartung {{ insert: param, _d64ac2bd-34c0-4bef-8d16-ce59d4626072 }} ausführen.
 
 ## Control guidance
 

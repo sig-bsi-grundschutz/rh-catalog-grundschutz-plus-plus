@@ -1,8 +1,8 @@
-# STM.4.1 - \[Risiko\] Durchführung der Risikobetrachtung
+# _42cc5d6f-e4f8-4247-a8fa-f90988af02cb - \[Risiko\] Durchführung der Risikobetrachtung
 
 ## Control Statement
 
-Strukturmodellierung MUSS eine Risikobetrachtung bei durch die GS++-Methodik festgeleger Notwendigkeit ausführen.
+Strukturmodellierung MUSS eine Risikobetrachtung bei durch die Methodik festgelegter Notwendigkeit ausführen.
 
 ## Control guidance
 

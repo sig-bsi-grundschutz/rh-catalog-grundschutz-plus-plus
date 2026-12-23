@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.2.3-prm1:
+  _b62bee75-5330-4f16-ae56-d695e2f0478d:
     values:
 ---
 
-# BER.2.3 - \[Identitätsmanagement\] Stammdatenprüfung
+# _ee2514d4-b2ce-4e97-85e7-a82cdb937e82 - \[Identitätsmanagement\] Stammdatenprüfung
 
 ## Control Statement
 
-Berechtigung SOLLTE Stammdaten einer Identität anhand allgemeiner Stammdaten {{ insert: param, ber.2.3-prm1 }} überprüfen.
+Berechtigung SOLLTE Stammdaten einer Identität anhand allgemeiner Stammdaten {{ insert: param, _b62bee75-5330-4f16-ae56-d695e2f0478d }} überprüfen.
 
 ## Control guidance
 

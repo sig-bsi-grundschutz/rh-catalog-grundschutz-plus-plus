@@ -1,4 +1,4 @@
-# KONF.12.7 - \[Kontrollierte Datenverarbeitung\] Erweiterte Attribute
+# _7ec374a6-4efc-45a4-b596-4e8fc1402daf - \[Kontrollierte Datenverarbeitung\] Erweiterte Attribute
 
 ## Control Statement
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.7.3-prm1:
+  _0c48286f-5d57-49c8-80b1-3ba24b60afce:
     values:
 ---
 
-# GEB.7.3 - \[Schlüsselverwaltung\] Schlüsselaudit
+# _97d89e25-dbe3-4da7-bcfb-07537a05d6bf - \[Schlüsselverwaltung\] Schlüsselaudit
 
 ## Control Statement
 
-Gebäudemanagement für Standorte SOLLTE die vorhandenen Schlüssel {{ insert: param, geb.7.3-prm1 }} überprüfen.
+Gebäudemanagement für Standorte SOLLTE die vorhandenen Schlüssel {{ insert: param, _0c48286f-5d57-49c8-80b1-3ba24b60afce }} überprüfen.
 
 ## Control guidance
 

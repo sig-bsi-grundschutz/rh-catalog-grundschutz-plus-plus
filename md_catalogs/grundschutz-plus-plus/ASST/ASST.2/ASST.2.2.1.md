@@ -1,4 +1,4 @@
-# ASST.2.2.1 - \[Inventarisierung\] Aufdecken unautorisierter IT-Systeme
+# _02a49908-868b-45de-9ce5-56cb230ab8ee - \[Inventarisierung\] Aufdecken unautorisierter IT-Systeme
 
 ## Control Statement
 

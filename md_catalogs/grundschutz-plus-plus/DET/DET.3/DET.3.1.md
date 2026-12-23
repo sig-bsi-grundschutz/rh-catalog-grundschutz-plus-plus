@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.3.1-prm1:
+  _63740a90-e185-4640-85d6-b511d49b1add:
     values:
 ---
 
-# DET.3.1 - \[Protokollierung\] Protokollierung in Anwendungen
+# _dc58d353-86e1-4070-9f86-b7f0e0f93305 - \[Protokollierung\] Protokollierung in Anwendungen
 
 ## Control Statement
 
-Detektion für Anwendungen SOLLTE Sicherheitsrelevante Ereignisse mindestens für {{ insert: param, det.3.1-prm1 }} protokollieren.
+Detektion für Anwendungen SOLLTE Sicherheitsrelevante Ereignisse mindestens für {{ insert: param, _63740a90-e185-4640-85d6-b511d49b1add }} protokollieren.
 
 ## Control guidance
 

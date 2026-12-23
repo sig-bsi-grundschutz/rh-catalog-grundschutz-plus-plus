@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.2.6-prm1:
+  _fd48a3ba-a6c9-4d3d-ac00-78bb0edc82e9:
     values:
 ---
 
-# ARCH.2.6 - \[Netzdesign\] Topologieüberwachung
+# _f97736f7-f2c7-4366-a996-7e28512972de - \[Netzdesign\] Topologieüberwachung
 
 ## Control Statement
 
-Architektur für Netze SOLLTE die Einhaltung der Netzarchitektur {{ insert: param, arch.2.6-prm1 }} überprüfen.
+Architektur für Netze SOLLTE die Einhaltung der Netzarchitektur {{ insert: param, _fd48a3ba-a6c9-4d3d-ac00-78bb0edc82e9 }} überprüfen.
 
 ## Control guidance
 

@@ -1,4 +1,4 @@
-# BES.6.6 - \[Auswahl von Produkten und Dienstleistungen - Kündigung\] Rückgewähr von Assets
+# _005f0ce7-9372-49b6-b78b-c09a5e2f56f0 - \[Auswahl von Produkten und Dienstleistungen - Kündigung\] Rückgewähr von Assets
 
 ## Control Statement
 

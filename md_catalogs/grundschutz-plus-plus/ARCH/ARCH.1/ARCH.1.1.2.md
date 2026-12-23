@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.1.1.2-prm1:
+  _9f37aab3-abd4-45a1-b35b-637ae96d5172:
     values:
 ---
 
-# ARCH.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _d3792075-d03a-414c-b28c-43d78dbaded9 - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Architektur MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, arch.1.1.2-prm1 }} zuweisen.
+Architektur MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _9f37aab3-abd4-45a1-b35b-637ae96d5172 }} zuweisen.
 
 ## Control guidance
 

@@ -1,4 +1,4 @@
-# GC.5.1.2 - \[Informationssicherheitsleitlinie\] Verpflichtung der Institutionsleitung
+# _8b3ae6fa-4bd0-4d81-babe-7792c63b9989 - \[Informationssicherheitsleitlinie\] Verpflichtung der Institutionsleitung
 
 ## Control Statement
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  dev.1.1.2-prm1:
+  _fdbdec11-5812-4364-9501-57e59632ce34:
     values:
 ---
 
-# DEV.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _a2cc6c12-cf80-4284-896c-5a12482c452a - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Entwicklung MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, dev.1.1.2-prm1 }} zuweisen.
+Entwicklung MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _fdbdec11-5812-4364-9501-57e59632ce34 }} zuweisen.
 
 ## Control guidance
 

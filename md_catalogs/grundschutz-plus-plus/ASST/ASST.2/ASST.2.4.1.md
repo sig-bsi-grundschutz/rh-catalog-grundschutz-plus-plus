@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.2.4.1-prm1:
+  _5564e91d-b9a2-474d-8d0e-d5923b0fb3bc:
     values:
 ---
 
-# ASST.2.4.1 - \[Inventarisierung\] Software Discovery
+# _be8d7b56-9709-4d1b-aeaa-cb5fa1b0cca1 - \[Inventarisierung\] Software Discovery
 
 ## Control Statement
 
-Informationen und Assets KANN die Aktualität des Inventars der Anwendungen durch ein automatisiertes Verfahren {{ insert: param, asst.2.4.1-prm1 }} überprüfen.
+Informationen und Assets KANN die Aktualität des Inventars der Anwendungen durch ein automatisiertes Verfahren {{ insert: param, _5564e91d-b9a2-474d-8d0e-d5923b0fb3bc }} überprüfen.
 
 ## Control guidance
 

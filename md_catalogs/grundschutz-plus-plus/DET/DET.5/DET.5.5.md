@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.5.5-prm1:
+  _7851471a-8455-432e-b81a-ef736536c23f:
     values:
 ---
 
-# DET.5.5 - \[Management von Schwachstellen\] Red Teaming
+# _ea34243d-adc3-4208-ab4e-25247aa8c009 - \[Management von Schwachstellen\] Red Teaming
 
 ## Control Statement
 
-Detektion für IT-Systeme KANN die tatsächliche Abwehrfähigkeit {{ insert: param, det.5.5-prm1 }} durch unabhängig agierende Sicherheitsexperten überprüfen.
+Detektion für IT-Systeme KANN die tatsächliche Abwehrfähigkeit {{ insert: param, _7851471a-8455-432e-b81a-ef736536c23f }} durch unabhängig agierende Sicherheitsexperten überprüfen.
 
 ## Control guidance
 

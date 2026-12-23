@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.4.4.1-prm1:
+  _986d080d-a359-4a93-b0b2-70a6262270e1:
     values:
 ---
 
-# BER.4.4.1 - \[Berechtigungsmanagement\] Überprüfung tatsächlicher Berechtigungen
+# _4e815b01-7a59-4e8c-bbcc-e4998f342e68 - \[Berechtigungsmanagement\] Überprüfung tatsächlicher Berechtigungen
 
 ## Control Statement
 
-Berechtigung SOLLTE dokumentierte und tatsächlich vergebene Berechtigungen {{ insert: param, ber.4.4.1-prm1 }} auf Übereinstimmung überprüfen.
+Berechtigung SOLLTE dokumentierte und tatsächlich vergebene Berechtigungen {{ insert: param, _986d080d-a359-4a93-b0b2-70a6262270e1 }} auf Übereinstimmung überprüfen.
 
 ## Control guidance
 

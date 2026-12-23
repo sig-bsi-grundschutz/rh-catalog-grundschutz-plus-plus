@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  rea.2.5.3-prm1:
+  _34176f7c-1671-44e9-8d1d-9a6085c1f4a0:
     values:
 ---
 
-# REA.2.5.3 - \[Reaktion\] Forensik-Dienstleister
+# _ef31b4b8-5e5d-46fc-9baa-237808678a6d - \[Reaktion\] Forensik-Dienstleister
 
 ## Control Statement
 
-Sicherheitsvorfallsbehandlung KANN die Bereitschaft eines Forensik-Dienstleisters binnen {{ insert: param, rea.2.5.3-prm1 }} vereinbaren.
+Sicherheitsvorfallsbehandlung KANN die Bereitschaft eines Forensik-Dienstleisters binnen {{ insert: param, _34176f7c-1671-44e9-8d1d-9a6085c1f4a0 }} vereinbaren.
 
 ## Control guidance
 

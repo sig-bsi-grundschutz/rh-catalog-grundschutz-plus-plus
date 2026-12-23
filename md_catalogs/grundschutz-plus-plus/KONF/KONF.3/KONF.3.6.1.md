@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.3.6.1-prm1:
+  _f8392461-44d9-4325-aa7c-b93ddfabef82:
     values:
 ---
 
-# KONF.3.6.1 - \[Physischer Schutz\] Automatische Fernlöschung oder -sperre
+# _ffc45c05-597f-4be9-9358-124b4a008e50 - \[Physischer Schutz\] Automatische Fernlöschung oder -sperre
 
 ## Control Statement
 
-Konfiguration für Mobile Endgeräte KANN eine automatische Fernlöschung oder -sperre bei Inaktivität nach {{ insert: param, konf.3.6.1-prm1 }} aktivieren.
+Konfiguration für Mobile Endgeräte KANN eine automatische Fernlöschung oder -sperre bei Inaktivität nach {{ insert: param, _f8392461-44d9-4325-aa7c-b93ddfabef82 }} aktivieren.
 
 ## Control guidance
 

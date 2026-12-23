@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  test.3.2-prm1:
+  _b2958d7e-496f-42e6-a4dd-6d24a47e5be2:
     values:
 ---
 
-# TEST.3.2 - \[Tests\] Testabdeckung
+# _15a34e7f-067f-4f27-92a8-4d32cce4dee6 - \[Tests\] Testabdeckung
 
 ## Control Statement
 
-Änderungen und Tests SOLLTE die Testabdeckung {{ insert: param, test.3.2-prm1 }} überprüfen.
+Änderungen und Tests SOLLTE die Testabdeckung {{ insert: param, _b2958d7e-496f-42e6-a4dd-6d24a47e5be2 }} überprüfen.
 
 ## Control guidance
 

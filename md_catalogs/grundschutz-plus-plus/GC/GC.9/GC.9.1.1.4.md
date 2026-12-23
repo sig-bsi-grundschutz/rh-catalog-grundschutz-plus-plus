@@ -1,8 +1,8 @@
-# GC.9.1.1.4 - \[Sicherheitsorganisation\] Sicherstellung der Qualifikation
+# _09da6b52-1efc-4c44-98b3-4d9b094fd107 - \[Sicherheitsorganisation\] Sicherstellung der Qualifikation
 
 ## Control Statement
 
-Governance und Compliance MUSS für jeden Rollen- und Verantwortungsträger die erforderlichen Anforderungen und Fähigkeiten festlegen.
+Governance und Compliance MUSS für informationssicherheitsrelevante Rollen die erforderlichen Qualifikationsanforderungen festlegen.
 
 ## Control guidance
 

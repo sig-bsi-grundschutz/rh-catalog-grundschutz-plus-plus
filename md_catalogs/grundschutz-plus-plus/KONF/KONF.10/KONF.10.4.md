@@ -1,4 +1,4 @@
-# KONF.10.4 - \[Konfiguration von Anwendungen\] Deaktivierung nicht benötigter Anwendungsfunktionen
+# _990f4798-6926-41be-b09d-ee0162c530a0 - \[Konfiguration von Anwendungen\] Deaktivierung nicht benötigter Anwendungsfunktionen
 
 ## Control Statement
 

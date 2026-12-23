@@ -1,10 +1,4 @@
----
-x-trestle-set-params:
-  det.3.4-prm1:
-    values:
----
-
-# DET.3.4 - \[Protokollierung\] Integration von Cloud-Diensten
+# _681494bd-8d1d-4b34-84f6-abab2f4ea751 - \[Protokollierung\] Integration von Cloud-Diensten
 
 ## Control Statement
 

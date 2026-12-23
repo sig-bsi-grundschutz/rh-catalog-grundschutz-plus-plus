@@ -1,4 +1,4 @@
-# BES.4.7 - \[Auswahl von Produkten und Dienstleistungen\] ISMS beim Dienstleister
+# _b70e7569-2d18-482b-8f7f-720cd0b1fcb7 - \[Auswahl von Produkten und Dienstleistungen\] ISMS beim Dienstleister
 
 ## Control Statement
 

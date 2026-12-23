@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.12.1-prm1:
+  _483fee57-77a8-4cf7-86c8-53afd4558ee3:
     values:
 ---
 
-# KONF.12.1 - \[Kontrollierte Datenverarbeitung\] Eingabevalidierung
+# _4cf4ca7f-0b09-4777-83dc-5569c8e08f63 - \[Kontrollierte Datenverarbeitung\] Eingabevalidierung
 
 ## Control Statement
 
-Konfiguration für Anwendungen SOLLTE die Validierung von Eingabedaten durch {{ insert: param, konf.12.1-prm1 }} aktivieren.
+Konfiguration für Anwendungen SOLLTE die Validierung von Eingabedaten durch {{ insert: param, _483fee57-77a8-4cf7-86c8-53afd4558ee3 }} aktivieren.
 
 ## Control guidance
 

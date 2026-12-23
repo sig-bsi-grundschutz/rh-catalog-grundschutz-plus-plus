@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.6.1.2-prm1:
+  _e599991e-6f9f-409d-a770-b12a6e078fd9:
     values:
 ---
 
-# KONF.6.1.2 - \[Rollen und Berechtigungen\] Isolierung von Anwendungen
+# _d380c6d8-1ab0-4e4b-bcca-2e620b40d934 - \[Rollen und Berechtigungen\] Isolierung von Anwendungen
 
 ## Control Statement
 
-Konfiguration für IT-Systeme KANN die Isolierung von {{ insert: param, konf.6.1.2-prm1 }} aktivieren.
+Konfiguration für IT-Systeme KANN die Isolierung von {{ insert: param, _e599991e-6f9f-409d-a770-b12a6e078fd9 }} aktivieren.
 
 ## Control guidance
 

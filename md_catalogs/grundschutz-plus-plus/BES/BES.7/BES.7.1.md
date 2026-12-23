@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  bes.7.1-prm1:
+  _c967d323-8669-4e20-85a1-e75a467fc2a6:
     values:
 ---
 
-# BES.7.1 - \[Abnahme\] Eingangskontrolle
+# _abea6f59-f58b-47c3-b908-7ae68410fde3 - \[Abnahme\] Eingangskontrolle
 
 ## Control Statement
 
-Beschaffungsmanagement für Einkäufe SOLLTE erbrachte oder gelieferte Leistungen anhand von {{ insert: param, bes.7.1-prm1 }} vor der ersten Verwendung testen.
+Beschaffungsmanagement für Einkäufe SOLLTE erbrachte oder gelieferte Leistungen anhand von {{ insert: param, _c967d323-8669-4e20-85a1-e75a467fc2a6 }} vor der ersten Verwendung testen.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  gc.10.1.2-prm1:
+  _9b7f8f35-5488-449b-a86f-2a64c266d8d0:
     values:
 ---
 
-# GC.10.1.2 - \[Kommunikation\] Kommunikation im Projektmanagement
+# _6ccbc3f1-0984-4b12-86f2-708d40e9b635 - \[Kommunikation\] Kommunikation im Projektmanagement
 
 ## Control Statement
 
-Governance und Compliance MUSS bei sicherheitsrelevanten Projekten die Beteiligung {{ insert: param, gc.10.1.2-prm1 }} zu festgelegten Zeitpunkten im Projektverlauf verankern.
+Governance und Compliance MUSS bei sicherheitsrelevanten Projekten die Beteiligung {{ insert: param, _9b7f8f35-5488-449b-a86f-2a64c266d8d0 }} zu festgelegten Zeitpunkten im Projektverlauf verankern.
 
 ## Control guidance
 

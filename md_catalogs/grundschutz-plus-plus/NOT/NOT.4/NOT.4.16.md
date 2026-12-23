@@ -1,15 +1,15 @@
 ---
 x-trestle-set-params:
-  not.4.16-prm1:
+  _e9c7da9f-0377-4df6-9f9c-409530522efe:
     values:
 ---
 
-# NOT.4.16 - \[Datensicherung\] Test der Datensicherung
+# _97025637-17d4-48fc-ace6-67f20e7ccee6 - \[Datensicherung\] Anwendungstest
 
 ## Control Statement
 
-Notfallplanung für Daten SOLLTE den Erfolg der Datensicherung {{ insert: param, not.4.16-prm1 }} überprüfen.
+Notfallplanung für Anwendungen KANN deren Funktionsfähigkeit nach Wiederherstellung {{ insert: param, _e9c7da9f-0377-4df6-9f9c-409530522efe }} überprüfen.
 
 ## Control guidance
 
-Die Überprüfung der Vollständigkeit kann durch Statistiken des Datenumfangs plus Stichproben der Daten durchgeführt werden. Ein Integritätstest prüft, ob die gesicherten Daten ohne Änderungen im Vergleich zum Original vorliegen. Hierzu können je nach Daten auch Berechtigungen und Metadaten gehören, wenn diese für die Rücksicherung erforderlich sind (z.B. Wiederherstellung eines Laufwerks mit Ordnern die verschiedene Zugriffsberechtigungen haben).
+Diese Anforderung zielt darauf ab, die Disaster-Recovery-Fähigkeiten einer Anwendung insgesamt zu gewährleisten. Durch regelmäßige Tests der Wiederherstellung aus Backups wird sichergestellt, dass im Ernstfall (Systemausfall, Datenverlust, Cyberangriff) eine funktionierende Wiederherstellung möglich ist. Dabei wird nicht nur die bloße Wiederherstellung getestet, sondern auch die Funktionalität der wiederhergestellten Anwendung verifiziert – inklusive Datenintegrität und korrekte Übernahme der Konfiguration.

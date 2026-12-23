@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.9.1.1-prm1:
+  _3bbe0496-c39e-4d93-9555-32d1349d1206:
     values:
 ---
 
-# GEB.9.1.1 - \[Versorgungseinrichtungen\] Vorausschauende Lastanalyse
+# _a73bc9c8-bd58-4816-9e18-d41e94c20341 - \[Versorgungseinrichtungen\] Vorausschauende Lastanalyse
 
 ## Control Statement
 
-Gebäudemanagement für Standorte KANN die bedarfsgerechte Stromversorgung {{ insert: param, geb.9.1.1-prm1 }} vorausschauend überprüfen.
+Gebäudemanagement für Standorte KANN die bedarfsgerechte Stromversorgung {{ insert: param, _3bbe0496-c39e-4d93-9555-32d1349d1206 }} vorausschauend überprüfen.
 
 ## Control guidance
 

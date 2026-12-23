@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.4.1-prm1:
+  _1951a125-d4b1-4bc7-9721-6e06cb297335:
     values:
 ---
 
-# ASST.4.1 - \[Regelungen zum Transfer\] Autorisierung von Schnittstellen
+# _ddfc1b03-9014-4317-a7bb-09980b234457 - \[Regelungen zum Transfer\] Autorisierung von Schnittstellen
 
 ## Control Statement
 
-Informationen und Assets für Daten KANN Schnittstellen, über die Informationen ausgetauscht werden, durch {{ insert: param, asst.4.1-prm1 }} autorisieren.
+Informationen und Assets für Daten KANN Schnittstellen, über die Informationen ausgetauscht werden, durch {{ insert: param, _1951a125-d4b1-4bc7-9721-6e06cb297335 }} autorisieren.
 
 ## Control guidance
 

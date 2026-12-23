@@ -1,4 +1,4 @@
-# KONF.13.5 - \[Senden und Empfangen von Nachrichten\] Publikation der Sendeberechtigung
+# _4eedf96c-42cf-4d3e-902f-f3efce1f533a - \[Senden und Empfangen von Nachrichten\] Publikation der Sendeberechtigung
 
 ## Control Statement
 

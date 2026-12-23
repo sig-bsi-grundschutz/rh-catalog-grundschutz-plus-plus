@@ -1,4 +1,4 @@
-# BES.5.6.1 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Weitergabe der Beschaffungskriterien
+# _58f15c9a-d587-4971-8239-d99a01478dca - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Weitergabe der Beschaffungskriterien
 
 ## Control Statement
 

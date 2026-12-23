@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.4.1.1-prm1:
+  _a5f2c7c8-b2f5-49da-bcee-96ce8ab14ce3:
     values:
 ---
 
-# ARCH.4.1.1 - \[Zugangsbeschränkungen\] Dynamische Netzzugangskontrolle
+# _fec4fcdf-13e7-4a32-a3e1-52dce90ea1d7 - \[Zugangsbeschränkungen\] Dynamische Netzzugangskontrolle
 
 ## Control Statement
 
-Architektur für Interne Netzsegmente SOLLTE den Zugriff von IT-Systemen auf das Netzsegment anhand {{ insert: param, arch.4.1.1-prm1 }} im Einklang mit den zugehörigen Anforderungen des Identitäts- und Berechtigungsmanagements authentifizieren.
+Architektur für Interne Netzsegmente SOLLTE den Zugriff von IT-Systemen auf das Netzsegment anhand {{ insert: param, _a5f2c7c8-b2f5-49da-bcee-96ce8ab14ce3 }} im Einklang mit den zugehörigen Anforderungen des Identitäts- und Berechtigungsmanagements authentifizieren.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.6.4-prm1:
+  _d871bbb0-2eba-409e-bb42-2990c65fa497:
     values:
 ---
 
-# GEB.6.4 - \[Platzierung von Assets\] Normgerechte Rechenzentren
+# _280b1dd1-f839-473f-8e71-3cd871fc55b1 - \[Platzierung von Assets\] Normgerechte Rechenzentren
 
 ## Control Statement
 
-Gebäudemanagement für Serverräume KANN diese ausschließlich in Rechenzentren nach {{ insert: param, geb.6.4-prm1 }} platzieren.
+Gebäudemanagement für Serverräume KANN diese ausschließlich in Rechenzentren nach {{ insert: param, _d871bbb0-2eba-409e-bb42-2990c65fa497 }} platzieren.
 
 ## Control guidance
 

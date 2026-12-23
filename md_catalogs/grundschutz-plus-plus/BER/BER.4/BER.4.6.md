@@ -1,4 +1,4 @@
-# BER.4.6 - \[Berechtigungsmanagement\] Anwendungsfunktionen ohne Authentifizierung
+# _383f3a5e-d627-46aa-960f-4e8c5c9c9592 - \[Berechtigungsmanagement\] Anwendungsfunktionen ohne Authentifizierung
 
 ## Control Statement
 

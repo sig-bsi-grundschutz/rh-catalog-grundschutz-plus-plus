@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.12.4-prm1:
+  _761a5d8f-473b-4f3f-b88a-ade5e06af39c:
     values:
 ---
 
-# KONF.12.4 - \[Kontrollierte Datenverarbeitung\] Speicherung von Zugangsdaten
+# _93d5129d-c905-439f-b7cf-2ddcd92fac5a - \[Kontrollierte Datenverarbeitung\] Speicherung von Zugangsdaten
 
 ## Control Statement
 
-Konfiguration für Webbrowser SOLLTE die Speicherung von Zugangsdaten {{ insert: param, konf.12.4-prm1 }} aktivieren.
+Konfiguration für Webbrowser SOLLTE die Speicherung von Zugangsdaten {{ insert: param, _761a5d8f-473b-4f3f-b88a-ade5e06af39c }} aktivieren.
 
 ## Control guidance
 

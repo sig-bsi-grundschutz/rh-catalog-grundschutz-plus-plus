@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.3.2.6-prm1:
+  _412d751d-879a-461f-8f6f-8e0a7b9ec746:
     values:
 ---
 
-# DET.3.2.6 - \[Protokollierung\] Systemspezifische Ereignisse
+# _42287f3d-c1ce-4109-bda1-87d1fd892993 - \[Protokollierung\] Systemspezifische Ereignisse
 
 ## Control Statement
 
-Detektion für IT-Systeme KANN {{ insert: param, det.3.2.6-prm1 }} protokollieren.
+Detektion für IT-Systeme KANN {{ insert: param, _412d751d-879a-461f-8f6f-8e0a7b9ec746 }} protokollieren.
 
 ## Control guidance
 

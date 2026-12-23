@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  arch.2.2-prm1:
+  _58e2ba82-485d-410d-b8eb-ef5a73f62017:
     values:
 ---
 
-# ARCH.2.2 - \[Netzdesign\] Einschränkung von Verbindungen zwischen Segmenten
+# _6ff2de76-4a01-42cc-a794-1a6ec9313f46 - \[Netzdesign\] Einschränkung von Verbindungen zwischen Segmenten
 
 ## Control Statement
 
-Architektur für Netze SOLLTE Verbindungen zwischen Netzsegmenten anhand von {{ insert: param, arch.2.2-prm1 }} einschränken.
+Architektur für Netze SOLLTE Verbindungen zwischen Netzsegmenten anhand von {{ insert: param, _58e2ba82-485d-410d-b8eb-ef5a73f62017 }} einschränken.
 
 ## Control guidance
 

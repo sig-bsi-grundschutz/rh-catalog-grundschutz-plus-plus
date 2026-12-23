@@ -1,4 +1,4 @@
-# BES.5.10.4 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Konfliktlösungsprozesse
+# _3535784d-dd78-4fd2-be25-4a2e183087b2 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Konfliktlösungsprozesse
 
 ## Control Statement
 

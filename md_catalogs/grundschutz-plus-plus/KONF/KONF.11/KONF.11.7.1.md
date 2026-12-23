@@ -1,4 +1,4 @@
-# KONF.11.7.1 - \[Vertrauensbeziehungen\] Einschränkung von Zonentransfers
+# _cf0655b0-3c6a-48a5-8f29-4445c26c3659 - \[Vertrauensbeziehungen\] Einschränkung von Zonentransfers
 
 ## Control Statement
 

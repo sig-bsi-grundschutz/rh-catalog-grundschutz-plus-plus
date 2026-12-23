@@ -1,9 +1,15 @@
-# NOT.4.15 - \[Datensicherung\] Vorgehen zur Wiederherstellung
+---
+x-trestle-set-params:
+  _88e0aa75-0b6d-4c76-b4ed-64c1872c68c5:
+    values:
+---
+
+# _09fe99af-64b5-478f-80c0-c4ea6f6d4561 - \[Datensicherung\] Test der Datensicherung
 
 ## Control Statement
 
-Notfallplanung SOLLTE die Vorgehensweise zur Wiederherstellung dokumentieren.
+Notfallplanung für Daten SOLLTE den Erfolg der Datensicherung {{ insert: param, _88e0aa75-0b6d-4c76-b4ed-64c1872c68c5 }} überprüfen.
 
 ## Control guidance
 
-Die Dokumentation der Vorgehensweise zur Wiederherstellung dient dazu, im Notfall eine schnelle und geordnete Wiederinbetriebnahme von IT-Systemen und Daten zu ermöglichen. Ohne eine klare Beschreibung der Abläufe kann es zu Verzögerungen, Fehlern oder widersprüchlichen Handlungen kommen, was die Wiederherstellung erheblich erschwert. In einer solchen Dokumentation werden beispielsweise die Reihenfolge der Wiederherstellung kritischer Systeme, die benötigten Datensicherungen und Speicherorte, die erforderlichen Werkzeuge sowie die zuständigen Rollen und Kontaktwege beschrieben. Ergänzend kann auch festgehalten werden, wie die Funktionsfähigkeit nach der Wiederherstellung überprüft wird. Einfache Beispiele sind Schritt-für-Schritt-Anleitungen für die Rücksicherung bestimmter Anwendungen oder Checklisten, die während des Wiederherstellungsprozesses abgearbeitet werden.
+Die Überprüfung der Vollständigkeit kann durch Statistiken des Datenumfangs plus Stichproben der Daten durchgeführt werden. Ein Integritätstest prüft, ob die gesicherten Daten ohne Änderungen im Vergleich zum Original vorliegen. Hierzu können je nach Daten auch Berechtigungen und Metadaten gehören, wenn diese für die Rücksicherung erforderlich sind (z.B. Wiederherstellung eines Laufwerks mit Ordnern die verschiedene Zugriffsberechtigungen haben).

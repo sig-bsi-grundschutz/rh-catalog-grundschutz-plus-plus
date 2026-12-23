@@ -1,4 +1,4 @@
-# PERS.6.1.1 - \[Weggang von Mitarbeitenden\] Entzug von Berechtigungen gemäß BER
+# _4954a1d6-d1b5-4e95-9d74-a697e6030a14 - \[Weggang von Mitarbeitenden\] Entzug von Berechtigungen gemäß BER
 
 ## Control Statement
 

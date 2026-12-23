@@ -1,4 +1,4 @@
-# KONF.13.10 - \[Senden und Empfangen von Nachrichten\] Authentifizierung der Server-Zertifikate über DNS
+# _ee341e2a-290d-4d5f-bf24-c95a265395f6 - \[Senden und Empfangen von Nachrichten\] Authentifizierung der Server-Zertifikate über DNS
 
 ## Control Statement
 

@@ -1,4 +1,4 @@
-# SENS.7.12 - \[Umgang mit spezifischen Zielobjekten\] Öffentliche WLANs
+# _172adca9-01ae-4e68-815d-eff8157dab27 - \[Umgang mit spezifischen Zielobjekten\] Öffentliche WLANs
 
 ## Control Statement
 

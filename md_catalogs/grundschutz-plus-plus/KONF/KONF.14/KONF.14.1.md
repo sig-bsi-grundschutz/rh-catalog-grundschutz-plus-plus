@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.14.1-prm1:
+  _f309eb76-209c-4f90-a381-e1e375ba41b8:
     values:
 ---
 
-# KONF.14.1 - \[Verteilte Anwendungen\] Verschlüsselung beim Transport
+# _99806244-514d-43e2-be34-4ac7ab0517ad - \[Verteilte Anwendungen\] Verschlüsselung beim Transport
 
 ## Control Statement
 
-Konfiguration für Anwendungen SOLLTE Kommunikation beim Transport über Netze nach {{ insert: param, konf.14.1-prm1 }} verschlüsseln.
+Konfiguration für Anwendungen SOLLTE Kommunikation beim Transport über Netze nach {{ insert: param, _f309eb76-209c-4f90-a381-e1e375ba41b8 }} verschlüsseln.
 
 ## Control guidance
 

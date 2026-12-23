@@ -1,4 +1,4 @@
-# BES.7.4.6 - \[Abnahme\] Shared Responsibility
+# _e7afc3eb-feac-4cad-8ad4-a46a867f45d8 - \[Abnahme\] Shared Responsibility
 
 ## Control Statement
 

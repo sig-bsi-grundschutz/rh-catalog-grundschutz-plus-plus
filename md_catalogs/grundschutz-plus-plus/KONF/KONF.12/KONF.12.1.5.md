@@ -1,4 +1,4 @@
-# KONF.12.1.5 - \[Kontrollierte Datenverarbeitung\] HTTP Strict Transport Security (HSTS)
+# _275e3b2d-5008-48ba-8d4f-72830bc8c730 - \[Kontrollierte Datenverarbeitung\] HTTP Strict Transport Security (HSTS)
 
 ## Control Statement
 

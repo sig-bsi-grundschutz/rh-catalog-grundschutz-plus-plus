@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  test.1.1.2-prm1:
+  _8cd8f11f-dfaa-4460-aa0a-08876147316f:
     values:
 ---
 
-# TEST.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _c6cf1fc0-2c5f-473d-858a-ca7c417f272a - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Änderungen und Tests MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, test.1.1.2-prm1 }} zuweisen.
+Änderungen und Tests MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _8cd8f11f-dfaa-4460-aa0a-08876147316f }} zuweisen.
 
 ## Control guidance
 

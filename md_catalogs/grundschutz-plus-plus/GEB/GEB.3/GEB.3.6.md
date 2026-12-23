@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.3.6-prm1:
+  _948afb4d-36b1-4cc5-8726-98b78f1f95ae:
     values:
 ---
 
-# GEB.3.6 - \[Physischer Zutritt\] Einbruchmeldeanlagen
+# _01193c74-a4fc-4669-816c-651fcdca362e - \[Physischer Zutritt\] Einbruchmeldeanlagen
 
 ## Control Statement
 
-Gebäudemanagement für Standorte KANN Einbrüche nach {{ insert: param, geb.3.6-prm1 }} überwachen.
+Gebäudemanagement für Standorte KANN Einbrüche nach {{ insert: param, _948afb4d-36b1-4cc5-8726-98b78f1f95ae }} überwachen.
 
 ## Control guidance
 

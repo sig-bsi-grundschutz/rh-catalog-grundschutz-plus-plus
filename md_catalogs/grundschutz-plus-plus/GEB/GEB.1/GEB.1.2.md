@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.1.2-prm1:
+  _3af951d1-db3c-429f-83bc-0e3fc4367388:
     values:
 ---
 
-# GEB.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _01900ff7-5532-4e7d-a8d3-999e46bf3d29 - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Gebäudemanagement für Standorte MUSS die Verfahren und Regelungen {{ insert: param, geb.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Gebäudemanagement für Standorte MUSS die Verfahren und Regelungen {{ insert: param, _3af951d1-db3c-429f-83bc-0e3fc4367388 }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

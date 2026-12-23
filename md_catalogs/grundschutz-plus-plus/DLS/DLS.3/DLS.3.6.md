@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  dls.3.6-prm1:
+  _767da398-aab7-4f5e-9ea3-41dcda2ceaa0:
     values:
 ---
 
-# DLS.3.6 - \[Kontrolle von Dienstleistern\] Portabilität
+# _2563b59c-b3da-4bdd-99cd-3eedb94c0abb - \[Kontrolle von Dienstleistern\] Portabilität
 
 ## Control Statement
 
-Dienstleistersteuerung für Outsourcing KANN die Portabilität des ausgelagerten Prozesses {{ insert: param, dls.3.6-prm1 }} überprüfen.
+Dienstleistersteuerung für Outsourcing KANN die Portabilität des ausgelagerten Prozesses {{ insert: param, _767da398-aab7-4f5e-9ea3-41dcda2ceaa0 }} überprüfen.
 
 ## Control guidance
 

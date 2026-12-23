@@ -1,16 +1,16 @@
 ---
 x-trestle-set-params:
-  konf.15.1-prm1:
+  _d14cc518-a0fc-440d-91dd-cfa47a3ea91e:
     values:
-  konf.15.1-prm2:
+  _1f7f37bf-1db9-4700-bb68-366d8ad8f388:
     values:
 ---
 
-# KONF.15.1 - \[Ressourcenauslastung\] Begrenzung des Speicherplatzes
+# _15596e08-6978-4e61-bf6c-63e24575788f - \[Ressourcenauslastung\] Begrenzung des Speicherplatzes
 
 ## Control Statement
 
-Konfiguration für Anwendungen von Hostsystemen KANN in der Anwendung zur Verfügung stehenden Speicherplatz pro {{ insert: param, konf.15.1-prm1 }} anhand von {{ insert: param, konf.15.1-prm2 }} einschränken.
+Konfiguration für Anwendungen von Hostsystemen KANN in der Anwendung zur Verfügung stehenden Speicherplatz pro {{ insert: param, _d14cc518-a0fc-440d-91dd-cfa47a3ea91e }} anhand von {{ insert: param, _1f7f37bf-1db9-4700-bb68-366d8ad8f388 }} einschränken.
 
 ## Control guidance
 

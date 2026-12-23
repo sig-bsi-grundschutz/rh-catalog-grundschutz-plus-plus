@@ -1,4 +1,4 @@
-# KONF.11.1.1 - \[Vertrauensbeziehungen\] Authentifizierung von geplanten Konversationen
+# _07493cf7-5071-4749-b58a-586016679f1e - \[Vertrauensbeziehungen\] Authentifizierung von geplanten Konversationen
 
 ## Control Statement
 

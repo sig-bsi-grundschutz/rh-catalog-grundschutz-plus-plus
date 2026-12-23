@@ -1,4 +1,4 @@
-# KONF.11.7 - \[Vertrauensbeziehungen\] Einschränkung von Schnittstellen
+# _e9c7f783-cc8f-499c-b556-8748f9420459 - \[Vertrauensbeziehungen\] Einschränkung von Schnittstellen
 
 ## Control Statement
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.5.7-prm1:
+  _c692695f-79d5-4ea9-ba33-1acac1466110:
     values:
 ---
 
-# DET.5.7 - \[Management von Schwachstellen\] Analyse verdeckter Kanäle
+# _8f64e735-9870-4a8d-8b7b-220b93baddba - \[Management von Schwachstellen\] Analyse verdeckter Kanäle
 
 ## Control Statement
 
-Detektion KANN den Informationsverbund auf verdeckte Kommunikationskanäle {{ insert: param, det.5.7-prm1 }} überprüfen.
+Detektion KANN den Informationsverbund auf verdeckte Kommunikationskanäle {{ insert: param, _c692695f-79d5-4ea9-ba33-1acac1466110 }} überprüfen.
 
 ## Control guidance
 

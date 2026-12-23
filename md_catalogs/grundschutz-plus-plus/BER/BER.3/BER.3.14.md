@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.3.14-prm1:
+  _0c414e50-07fe-49bb-b46e-3aa443bb76c6:
     values:
 ---
 
-# BER.3.14 - \[Zugangskonten\] Kein Recycling von Zugängen
+# _8c097985-0fae-43eb-9f2e-2d36b5091dfb - \[Zugangskonten\] Kein Recycling von Zugängen
 
 ## Control Statement
 
-Berechtigung SOLLTE die Wiederverwendung von Zugangskonten für {{ insert: param, ber.3.14-prm1 }} blockieren.
+Berechtigung SOLLTE die Wiederverwendung von Zugangskonten für {{ insert: param, _0c414e50-07fe-49bb-b46e-3aa443bb76c6 }} blockieren.
 
 ## Control guidance
 

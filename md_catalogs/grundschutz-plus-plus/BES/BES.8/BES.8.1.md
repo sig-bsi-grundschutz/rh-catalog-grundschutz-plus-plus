@@ -1,4 +1,4 @@
-# BES.8.1 - \[Kompensierende Kontrollmechanismen\] Bereithaltung alternativer Lieferanten
+# _7a7af54d-83c0-4a32-900f-e4ff9ac02450 - \[Kompensierende Kontrollmechanismen\] Bereithaltung alternativer Lieferanten
 
 ## Control Statement
 

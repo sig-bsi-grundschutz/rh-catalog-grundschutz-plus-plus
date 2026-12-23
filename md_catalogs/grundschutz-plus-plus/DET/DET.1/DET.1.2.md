@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.1.2-prm1:
+  _95b2686e-9947-4c39-b082-b31d4fb60803:
     values:
 ---
 
-# DET.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _9801627a-0646-41fe-81d8-945e7b58da50 - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Detektion MUSS die Verfahren und Regelungen {{ insert: param, det.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Detektion MUSS die Verfahren und Regelungen {{ insert: param, _95b2686e-9947-4c39-b082-b31d4fb60803 }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

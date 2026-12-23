@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.1.1.2-prm1:
+  _3ba4b36d-0de9-4d99-aa3c-e23fe5b830d1:
     values:
 ---
 
-# GEB.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _3a95d0e2-6727-4b21-bf13-24d08781e26b - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Gebäudemanagement für Standorte MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, geb.1.1.2-prm1 }} zuweisen.
+Gebäudemanagement für Standorte MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _3ba4b36d-0de9-4d99-aa3c-e23fe5b830d1 }} zuweisen.
 
 ## Control guidance
 

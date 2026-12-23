@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  rea.1.1.2-prm1:
+  _cd415ec2-8dbb-4b96-a781-ef6085350511:
     values:
 ---
 
-# REA.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _faee003e-0688-4625-b1df-859ee523d39e - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Sicherheitsvorfallsbehandlung MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, rea.1.1.2-prm1 }} zuweisen.
+Sicherheitsvorfallsbehandlung MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _cd415ec2-8dbb-4b96-a781-ef6085350511 }} zuweisen.
 
 ## Control guidance
 

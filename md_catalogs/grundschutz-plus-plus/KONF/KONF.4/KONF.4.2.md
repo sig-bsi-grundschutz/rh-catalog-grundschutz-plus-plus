@@ -1,4 +1,4 @@
-# KONF.4.2 - \[Vertrauenswürdige Basisdienste\] DNS-Anbindung
+# _490400dc-4769-4127-9869-720a3ce1585c - \[Vertrauenswürdige Basisdienste\] DNS-Anbindung
 
 ## Control Statement
 

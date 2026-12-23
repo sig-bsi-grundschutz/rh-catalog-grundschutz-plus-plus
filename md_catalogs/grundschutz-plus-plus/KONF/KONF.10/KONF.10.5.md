@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.10.5-prm1:
+  _1820f641-6802-4c6c-8937-7b46fa8a159b:
     values:
 ---
 
-# KONF.10.5 - \[Konfiguration von Anwendungen\] Überprüfung der Konfiguration
+# _7f01dfb0-75b6-4248-a852-16ebca5f1c45 - \[Konfiguration von Anwendungen\] Überprüfung der Konfiguration
 
 ## Control Statement
 
-Konfiguration für Anwendungen SOLLTE die Übereinstimmung der tatsächlichen Konfiguration mit dem Referenzzustand {{ insert: param, konf.10.5-prm1 }} überprüfen.
+Konfiguration für Anwendungen SOLLTE die Übereinstimmung der tatsächlichen Konfiguration mit dem Referenzzustand {{ insert: param, _1820f641-6802-4c6c-8937-7b46fa8a159b }} überprüfen.
 
 ## Control guidance
 

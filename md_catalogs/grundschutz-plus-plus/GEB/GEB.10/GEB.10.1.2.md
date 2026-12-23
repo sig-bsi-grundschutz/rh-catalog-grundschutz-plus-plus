@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.10.1.2-prm1:
+  _49f04e92-33d6-403d-a63f-2e195f83168a:
     values:
 ---
 
-# GEB.10.1.2 - \[Schutz vor Elementarschäden\] Klimamessung
+# _338031dd-f3c6-4245-b411-7c46852edfcb - \[Schutz vor Elementarschäden\] Klimamessung
 
 ## Control Statement
 
-Gebäudemanagement für Serverräume SOLLTE Lufttemperatur und Luftfeuchtigkeit anhand von {{ insert: param, geb.10.1.2-prm1 }} überwachen.
+Gebäudemanagement für Serverräume SOLLTE Lufttemperatur und Luftfeuchtigkeit anhand von {{ insert: param, _49f04e92-33d6-403d-a63f-2e195f83168a }} überwachen.
 
 ## Control guidance
 

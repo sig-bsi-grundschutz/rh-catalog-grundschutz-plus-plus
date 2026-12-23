@@ -1,4 +1,4 @@
-# BES.5.1 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Kompetenzen
+# _b06b3614-ed43-4d03-a3af-700d7416f550 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Kompetenzen
 
 ## Control Statement
 

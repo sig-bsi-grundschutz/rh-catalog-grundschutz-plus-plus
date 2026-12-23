@@ -1,4 +1,4 @@
-# KONF.11.7.2.1 - \[Vertrauensbeziehungen\] Einschränkung der TK-Gegenstellen
+# _756c0796-be3d-492d-a64e-3314f6d83805 - \[Vertrauensbeziehungen\] Einschränkung der TK-Gegenstellen
 
 ## Control Statement
 

@@ -1,4 +1,4 @@
-# BER.4.1 - \[Berechtigungsmanagement\] Prinzip der geringsten Berechtigungen
+# _0e1f4190-44ad-48f0-9504-781aef585ba0 - \[Berechtigungsmanagement\] Prinzip der geringsten Berechtigungen
 
 ## Control Statement
 

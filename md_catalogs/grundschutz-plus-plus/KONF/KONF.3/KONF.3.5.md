@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.3.5-prm1:
+  _d09f9dcb-5c2f-439c-bf79-07b8eb2d1d2a:
     values:
 ---
 
-# KONF.3.5 - \[Physischer Schutz\] Standortbestimmung
+# _4a18939a-0972-4ac7-9584-18fffde38db6 - \[Physischer Schutz\] Standortbestimmung
 
 ## Control Statement
 
-Konfiguration für IT-Systeme KANN eine Funktion zur Bestimmung des Standortes aus der Ferne {{ insert: param, konf.3.5-prm1 }} aktivieren.
+Konfiguration für IT-Systeme KANN eine Funktion zur Bestimmung des Standortes aus der Ferne {{ insert: param, _d09f9dcb-5c2f-439c-bf79-07b8eb2d1d2a }} aktivieren.
 
 ## Control guidance
 

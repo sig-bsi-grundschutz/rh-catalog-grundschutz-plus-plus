@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  dls.3.2-prm1:
+  _0aa433d2-cfd6-470b-8bc3-d8563f4fbfd9:
     values:
 ---
 
-# DLS.3.2 - \[Kontrolle von Dienstleistern\] Checkup
+# _ca07f3db-7a2f-4156-b1de-4fa648393557 - \[Kontrolle von Dienstleistern\] Checkup
 
 ## Control Statement
 
-Dienstleistersteuerung für Outsourcing KANN die risikoorientierte Entscheidung über Outsourcing auf Grundlage der Geschäftsprozessprofile auf Änderungen der Gefährdungslage oder Prozessinhalte {{ insert: param, dls.3.2-prm1 }} überprüfen.
+Dienstleistersteuerung für Outsourcing KANN die risikoorientierte Entscheidung über Outsourcing auf Grundlage der Geschäftsprozessprofile auf Änderungen der Gefährdungslage oder Prozessinhalte {{ insert: param, _0aa433d2-cfd6-470b-8bc3-d8563f4fbfd9 }} überprüfen.
 
 ## Control guidance
 

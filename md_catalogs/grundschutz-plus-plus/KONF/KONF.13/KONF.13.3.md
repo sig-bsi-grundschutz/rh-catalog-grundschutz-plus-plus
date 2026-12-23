@@ -1,4 +1,4 @@
-# KONF.13.3 - \[Senden und Empfangen von Nachrichten\] Kryptographische Signatur des Mailservers
+# _0588d640-bda0-46d7-978e-6c742f098327 - \[Senden und Empfangen von Nachrichten\] Kryptographische Signatur des Mailservers
 
 ## Control Statement
 

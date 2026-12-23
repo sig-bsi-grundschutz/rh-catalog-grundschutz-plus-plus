@@ -1,4 +1,4 @@
-# DET.5.1 - \[Management von Schwachstellen\] Zeitnahes Schwachstellenmanagement
+# _43918e89-a15c-490e-9cb5-94444c7e9299 - \[Management von Schwachstellen\] Zeitnahes Schwachstellenmanagement
 
 ## Control Statement
 

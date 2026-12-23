@@ -1,4 +1,4 @@
-# ASST.6.4 - \[Rücknahme von Assets\] Zurücksetzen auf Ausgangszustand
+# _0ca16c9c-e998-420b-9006-417e155d30d6 - \[Rücknahme von Assets\] Zurücksetzen auf Ausgangszustand
 
 ## Control Statement
 

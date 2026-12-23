@@ -1,4 +1,4 @@
-# BES.7.4.1 - \[Abnahme\] Beschreibung der Sicherheitsarchitektur
+# _fca365f8-601e-4e9f-8b8a-1cc54c2936fb - \[Abnahme\] Beschreibung der Sicherheitsarchitektur
 
 ## Control Statement
 

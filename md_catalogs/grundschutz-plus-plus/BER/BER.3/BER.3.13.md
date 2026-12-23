@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.3.13-prm1:
+  _dda9ee5e-05d9-4b49-9bed-3b384eec70b6:
     values:
 ---
 
-# BER.3.13 - \[Zugangskonten\] Sperre der Anwendung bei Inaktivität
+# _5c8bb88d-6692-4904-908a-ed3f7a81b34e - \[Zugangskonten\] Sperre der Anwendung bei Inaktivität
 
 ## Control Statement
 
-Berechtigung für Anwendungen SOLLTE eine Sperre bei Inaktivität nach {{ insert: param, ber.3.13-prm1 }} aktivieren.
+Berechtigung für Anwendungen SOLLTE eine Sperre bei Inaktivität nach {{ insert: param, _dda9ee5e-05d9-4b49-9bed-3b384eec70b6 }} aktivieren.
 
 ## Control guidance
 

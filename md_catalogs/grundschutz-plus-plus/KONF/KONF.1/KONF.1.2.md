@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.1.2-prm1:
+  _57c5b035-edfb-49da-b0fb-5eddd775373b:
     values:
 ---
 
-# KONF.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
+# _2cd0c200-73ef-4fb3-a7e9-244dcb477c1c - \[Grundlagen\] Regelmäßige Überprüfung
 
 ## Control Statement
 
-Konfiguration MUSS die Verfahren und Regelungen {{ insert: param, konf.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
+Konfiguration MUSS die Verfahren und Regelungen {{ insert: param, _57c5b035-edfb-49da-b0fb-5eddd775373b }} und anlassbezogen auf Aktualität überprüfen.
 
 ## Control guidance
 

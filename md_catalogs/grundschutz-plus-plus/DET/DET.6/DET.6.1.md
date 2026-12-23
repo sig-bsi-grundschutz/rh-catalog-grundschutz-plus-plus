@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  det.6.1-prm1:
+  _345ab962-945d-4492-a655-425708976c20:
     values:
 ---
 
-# DET.6.1 - \[Vorfallserkennung\] Beurteilung von Ereignissen
+# _a8c7d445-54b4-40e2-aab5-b46e30549ec5 - \[Vorfallserkennung\] Beurteilung von Ereignissen
 
 ## Control Statement
 
-Detektion SOLLTE ein Verfahren zur Beurteilung von sicherheitsrelevanten Ereignissen anhand von {{ insert: param, det.6.1-prm1 }} verankern.
+Detektion SOLLTE ein Verfahren zur Beurteilung von sicherheitsrelevanten Ereignissen anhand von {{ insert: param, _345ab962-945d-4492-a655-425708976c20 }} verankern.
 
 ## Control guidance
 

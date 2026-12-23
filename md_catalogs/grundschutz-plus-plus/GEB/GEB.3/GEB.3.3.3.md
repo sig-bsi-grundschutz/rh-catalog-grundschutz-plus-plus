@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.3.3.3-prm1:
+  _1e4b22ae-940b-4670-953f-d153c2f95479:
     values:
 ---
 
-# GEB.3.3.3 - \[Physischer Zutritt\] Besucheranmeldung
+# _ce537201-8949-41a6-855b-c7671d226853 - \[Physischer Zutritt\] Besucheranmeldung
 
 ## Control Statement
 
-Gebäudemanagement für Standorte SOLLTE Besuche durch {{ insert: param, geb.3.3.3-prm1 }} autorisieren.
+Gebäudemanagement für Standorte SOLLTE Besuche durch {{ insert: param, _1e4b22ae-940b-4670-953f-d153c2f95479 }} autorisieren.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  ber.7.5-prm1:
+  _63becbb2-b938-4b14-854b-9e70c382db10:
     values:
 ---
 
-# BER.7.5 - \[Schlüsselmanagement\] Kriterien für die Qualität von Zufallszahlen
+# _426ad852-4455-43a4-b4ff-795ee2caa47b - \[Schlüsselmanagement\] Kriterien für die Qualität von Zufallszahlen
 
 ## Control Statement
 
-Berechtigung SOLLTE {{ insert: param, ber.7.5-prm1 }} für die Qualität von Zufallszahlen bei der Schlüsselerzeugung verankern.
+Berechtigung SOLLTE {{ insert: param, _63becbb2-b938-4b14-854b-9e70c382db10 }} für die Qualität von Zufallszahlen bei der Schlüsselerzeugung verankern.
 
 ## Control guidance
 

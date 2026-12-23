@@ -1,4 +1,4 @@
-# BES.8.4 - \[Kompensierende Kontrollmechanismen\] Individuelle Implementierung kritischer Komponenten
+# _c3ef1d10-5c10-4411-9a02-bb352211bc88 - \[Kompensierende Kontrollmechanismen\] Individuelle Implementierung kritischer Komponenten
 
 ## Control Statement
 

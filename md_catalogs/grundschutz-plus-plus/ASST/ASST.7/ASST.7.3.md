@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.7.3-prm1:
+  _69a80944-c7be-4c3c-a740-16aa8d49910c:
     values:
 ---
 
-# ASST.7.3 - \[Löschen und Vernichten\] Geregeltes Löschen oder Vernichten
+# _7dc77e01-b62b-4e7f-bb4c-d9c67551d8fa - \[Löschen und Vernichten\] Geregeltes Löschen oder Vernichten
 
 ## Control Statement
 
-Informationen und Assets für Daten SOLLTE diese bei Erreichen der Aufbewahrungs- und Löschfrist durch {{ insert: param, asst.7.3-prm1 }} löschen.
+Informationen und Assets für Daten SOLLTE diese bei Erreichen der Aufbewahrungs- und Löschfrist durch {{ insert: param, _69a80944-c7be-4c3c-a740-16aa8d49910c }} löschen.
 
 ## Control guidance
 

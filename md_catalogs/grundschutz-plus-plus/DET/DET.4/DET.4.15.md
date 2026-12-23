@@ -1,15 +1,15 @@
 ---
 x-trestle-set-params:
-  det.4.15-prm1:
+  _e199b7cc-209b-4515-98b5-b0ab8a4d54b3:
     values:
 ---
 
-# DET.4.15 - \[Überwachung von Aktivitäten\] Ressourcenauslastung von Hostsystemen
+# _170aaef0-d7a1-49be-a219-7ef13c8be738 - \[Überwachung von Aktivitäten\] Verfügbarkeit der Anwendung
 
 ## Control Statement
 
-Detektion für Hostsysteme SOLLTE die Ressourcenauslastung anhand von {{ insert: param, det.4.15-prm1 }} überwachen.
+Detektion für Anwendungen SOLLTE die Netzerreichbarkeit anhand von {{ insert: param, _e199b7cc-209b-4515-98b5-b0ab8a4d54b3 }} überwachen.
 
 ## Control guidance
 
-Hierzu zählt z.B. die Auslastung der CPU, des Arbeitsspeichers, des Festspeichers. Dazu ist es sinnvoll vorab Schwellwerte zu ermitteln (KPI Baselining). Mögliche Reaktionsmaßnahmen bei zu hoher Auslastung sind z.B. die Lastverteilung auf mehrere Host-Rechner oder die Beschränkung der Ressourcennutzung pro Client.
+Dabei wird die Erreichbarkeit des Dienstes der Anwendung selbst, z.B. auf den bereitstellenden Servern, nicht nur die Erreichbarkeit des Systems überwacht.

@@ -1,4 +1,4 @@
-# KONF.13.2.2 - \[Senden und Empfangen von Nachrichten\] Verifikation der Serversignatur
+# _2e782128-57ea-4573-a44e-5538d0dd1240 - \[Senden und Empfangen von Nachrichten\] Verifikation der Serversignatur
 
 ## Control Statement
 

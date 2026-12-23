@@ -1,0 +1,1 @@
+../../../../grundschutz-plus-plus/KONF/KONF.10/KONF.10.2.md

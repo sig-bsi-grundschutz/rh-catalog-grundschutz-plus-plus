@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.1.1.2-prm1:
+  _1abf99cd-3113-411e-987d-28f219c921a2:
     values:
 ---
 
-# KONF.1.1.2 - \[Grundlagen\] Zuweisung der Aufgaben
+# _38cab308-1e4a-4b41-a544-ed8ad0e9aed6 - \[Grundlagen\] Zuweisung der Aufgaben
 
 ## Control Statement
 
-Konfiguration MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, konf.1.1.2-prm1 }} zuweisen.
+Konfiguration MUSS die mit den Verfahren und Regelungen verbundenen Aufgaben {{ insert: param, _1abf99cd-3113-411e-987d-28f219c921a2 }} zuweisen.
 
 ## Control guidance
 

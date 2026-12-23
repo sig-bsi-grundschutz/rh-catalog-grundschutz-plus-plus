@@ -1,10 +1,4 @@
----
-x-trestle-set-params:
-  det.5.10.2-prm1:
-    values:
----
-
-# DET.5.10.2 - \[Management von Schwachstellen\] Integritätsprüfung von Patches
+# _8eb6cebe-6ea5-4f78-a9b3-ce5a29f3bcc7 - \[Management von Schwachstellen\] Integritätsprüfung von Patches
 
 ## Control Statement
 

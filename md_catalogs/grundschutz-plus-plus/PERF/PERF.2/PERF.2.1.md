@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  perf.2.1-prm1:
+  _1aefe6a8-956b-42b8-b47c-bf31fbb521de:
     values:
 ---
 
-# PERF.2.1 - \[Compliance-Management\] Überprüfung der Einhaltung von Verpflichtungen
+# _9bb16672-4394-4ce9-bd14-12a080233f7a - \[Compliance-Management\] Überprüfung der Einhaltung von Verpflichtungen
 
 ## Control Statement
 
-Monitoring-Evaluation SOLLTE die Einhaltung von Verpflichtungen {{ insert: param, perf.2.1-prm1 }} sowie anlassbezogen überprüfen.
+Monitoring-Evaluation SOLLTE die Einhaltung von Verpflichtungen {{ insert: param, _1aefe6a8-956b-42b8-b47c-bf31fbb521de }} sowie anlassbezogen überprüfen.
 
 ## Control guidance
 

@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  asst.3.11-prm1:
+  _9469cd2f-b938-4e7b-bca0-d11ed92dd993:
     values:
 ---
 
-# ASST.3.11 - \[Regelungen zum Gebrauch\] Autorisierung von Systemen
+# _65e6f130-1000-47a4-a551-386d23f6f188 - \[Regelungen zum Gebrauch\] Autorisierung von Systemen
 
 ## Control Statement
 
-Informationen und Assets für Daten SOLLTE für die Informationsverarbeitung verwendete Systeme durch {{ insert: param, asst.3.11-prm1 }} autorisieren.
+Informationen und Assets für Daten SOLLTE für die Informationsverarbeitung verwendete Systeme durch {{ insert: param, _9469cd2f-b938-4e7b-bca0-d11ed92dd993 }} autorisieren.
 
 ## Control guidance
 

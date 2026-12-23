@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  geb.10.1.1-prm1:
+  _113cd709-01b7-40fa-8458-707c38d67221:
     values:
 ---
 
-# GEB.10.1.1 - \[Schutz vor Elementarschäden\] Luftstrom-Analyse
+# _0abf44e0-ee1c-46fc-a106-fa58b1f5f245 - \[Schutz vor Elementarschäden\] Luftstrom-Analyse
 
 ## Control Statement
 
-Gebäudemanagement für Serverräume KANN den Klimatisierungsbedarf anhand einer Luftstrom-Analyse {{ insert: param, geb.10.1.1-prm1 }} überprüfen.
+Gebäudemanagement für Serverräume KANN den Klimatisierungsbedarf anhand einer Luftstrom-Analyse {{ insert: param, _113cd709-01b7-40fa-8458-707c38d67221 }} überprüfen.
 
 ## Control guidance
 

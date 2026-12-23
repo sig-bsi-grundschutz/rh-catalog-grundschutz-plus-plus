@@ -1,4 +1,4 @@
-# DET.3.2.3 - \[Protokollierung\] Anbindung von Peripheriegeräten
+# _b0d1ef63-3c21-4d01-a5ad-82c23f113994 - \[Protokollierung\] Anbindung von Peripheriegeräten
 
 ## Control Statement
 

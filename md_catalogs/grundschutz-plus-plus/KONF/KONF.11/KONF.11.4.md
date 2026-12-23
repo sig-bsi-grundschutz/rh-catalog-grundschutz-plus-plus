@@ -1,14 +1,14 @@
 ---
 x-trestle-set-params:
-  konf.11.4-prm1:
+  _8a588cf0-4adb-4b3e-825d-0e79086e84b9:
     values:
 ---
 
-# KONF.11.4 - \[Vertrauensbeziehungen\] Erraten von Zugriffslinks
+# _951aea5d-e4c2-47c8-9a21-b1d00e3d499f - \[Vertrauensbeziehungen\] Erraten von Zugriffslinks
 
 ## Control Statement
 
-Konfiguration für Webanwendungen SOLLTE das Durchprobieren von Zugriffslinks durch {{ insert: param, konf.11.4-prm1 }} blockieren.
+Konfiguration für Webanwendungen SOLLTE das Durchprobieren von Zugriffslinks durch {{ insert: param, _8a588cf0-4adb-4b3e-825d-0e79086e84b9 }} blockieren.
 
 ## Control guidance
 

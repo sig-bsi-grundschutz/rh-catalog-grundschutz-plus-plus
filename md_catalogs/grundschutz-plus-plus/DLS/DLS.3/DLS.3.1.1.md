@@ -1,16 +1,16 @@
 ---
 x-trestle-set-params:
-  dls.3.1.1-prm1:
+  _a36c5475-bc35-4cfd-9439-17e00688a018:
     values:
-  dls.3.1.1-prm2:
+  _0049f05e-1320-403a-87b7-15ea5b0c3843:
     values:
 ---
 
-# DLS.3.1.1 - \[Kontrolle von Dienstleistern\] Audit oder Zertifikat
+# _12c2c250-86b8-46a0-bccd-d0b2f59b6bae - \[Kontrolle von Dienstleistern\] Audit oder Zertifikat
 
 ## Control Statement
 
-Dienstleistersteuerung für Outsourcing SOLLTE die Einhaltung der Sicherheitsvorgaben anhand eines {{ insert: param, dls.3.1.1-prm1 }} {{ insert: param, dls.3.1.1-prm2 }} überprüfen.
+Dienstleistersteuerung für Outsourcing SOLLTE die Einhaltung der Sicherheitsvorgaben anhand eines {{ insert: param, _a36c5475-bc35-4cfd-9439-17e00688a018 }} {{ insert: param, _0049f05e-1320-403a-87b7-15ea5b0c3843 }} überprüfen.
 
 ## Control guidance
 
