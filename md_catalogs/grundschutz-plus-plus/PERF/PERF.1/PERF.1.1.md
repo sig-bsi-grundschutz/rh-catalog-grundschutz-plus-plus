@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_929c7c4f-efe1-4092-907e-ba1e767a1ac3/_68fb2d83-b361-4806-88dc-67455b24f87d/_02e914c1-69b6-4baa-a194-3c3c10a417de.md
+# _02e914c1-69b6-4baa-a194-3c3c10a417de - \[Leistungsbewertung des ISMS\] Verfahren und Regelungen
+
+## Control Statement
+
+Monitoring-Evaluation MUSS Verfahren und Regelungen zur Messung und Bewertung der Leistung des ISMS verankern.
+
+## Control guidance
+
+Die bei der Festlegung des Verfahrens und der Regelungen im Einzelnen zu berücksichtigenden Inhalte ergeben sich aus den Anforderungen dieser Praktik. Die Ergebnisse müssen strukturiert dokumentiert und an die relevanten Stakeholder kommuniziert werden.

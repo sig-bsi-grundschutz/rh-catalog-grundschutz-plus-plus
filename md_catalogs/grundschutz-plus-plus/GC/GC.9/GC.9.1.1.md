@@ -1,1 +1,15 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_c04122d4-3c02-4c27-bd26-e63f0534d0bd/_5cc59bb1-af0d-457f-a548-03373447fec7.md
+---
+x-trestle-set-params:
+  _de45cc2e-026e-40fb-8af2-c9ecb6a6ca12:
+    values:
+---
+
+# _5cc59bb1-af0d-457f-a548-03373447fec7 - \[Sicherheitsorganisation\] Festlegung von Rollen und Zuständigkeiten
+
+## Control Statement
+
+Governance und Compliance MUSS die {{ insert: param, _de45cc2e-026e-40fb-8af2-c9ecb6a6ca12 }} im Rahmen des ISMS inklusive ihrer Kompetenzen bzw. Befugnisse zuweisen.
+
+## Control guidance
+
+Im Rahmen des ISMS werden die Rollen hinsichtlich der Aufgaben, der dafür notwendigen Qualifikation und der notwendigen Befugnisse festgelegt. Eine zentrale Rolle wäre beispielsweise der "Informationssicherheitsbeauftragte" (ISB).

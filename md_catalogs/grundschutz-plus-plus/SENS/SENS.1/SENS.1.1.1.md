@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_63746a4e-6b94-5a84-9391-4853c411263b/_8f4b78c1-44fa-4fc1-86d9-c56cee673a8f.md
+# _8f4b78c1-44fa-4fc1-86d9-c56cee673a8f - \[Grundlagen\] Dokumentation
+
+## Control Statement
+
+Sensibilisierung MUSS die Verfahren und Regelungen dokumentieren.
+
+## Control guidance
+
+Ohne eine Dokumentation könnte die Einhaltung der Verfahren und Regelungen von der Tagesform oder dem individuellen Wissen einzelner Mitarbeiter abhängen, was zu inkonsistenten Entscheidungen und Fehlern führen könnte; insbesondere beim Ausscheiden eines langjährigen Administrators könnte wertvolles prozessuales Wissen verloren gehen. Eine klare Dokumentation sichert die Verbindlichkeit und Wiederholbarkeit und dient als unverzichtbare Grundlage für die Einarbeitung neuer Kollegen, für die Durchführung von Audits und zur einheitlichen Anwendung der Regeln in der gesamten Institution. Die Dokumentation kann in einem eigenständigen Dokument als Richtlinie erfolgen, aber auch als Abschnitt in einem bereits bestehenden Dokument oder über die digital strukturiere Erfassung von Maßnahmen zur Umsetzung der Anforderungen, etwa über eine Software zum Management der Informationssicherheit. Sinnvoll ist es Ort und Struktur der Dokumentation an der jeweiligen Zielgruppe, d.h. den für das Management und die Umsetzung verantwortlichen Personen oder Rollen, auszurichten.

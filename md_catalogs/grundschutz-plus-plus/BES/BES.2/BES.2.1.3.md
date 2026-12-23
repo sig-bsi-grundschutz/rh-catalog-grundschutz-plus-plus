@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_47a13147-f7c8-47cf-ab97-1ba09b52a759/_84f323b8-6090-4c5c-9ca4-48869567d624.md
+# _84f323b8-6090-4c5c-9ca4-48869567d624 - \[Bedarfserfassung\] Systemvoraussetzungen
+
+## Control Statement
+
+Beschaffungsmanagement für IT-Produkte SOLLTE Systemvoraussetzungen dokumentieren.
+
+## Control guidance
+
+Hierzu können sowohl Hardwareparameter gehören (z.B. 8 GB RAM, TPM 2.0), als auch Voraussetzungen an Betriebssysteme (z.B. Lauffähigkeit nur auf bestimmten Betriebssystemen oder bei Unterstützung bestimmter Funktionen), auf denen der Einsatz geplant ist.

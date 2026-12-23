@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_47a13147-f7c8-47cf-ab97-1ba09b52a759/_0c2aa136-750b-4213-aa8a-1911537934e6.md
+# _0c2aa136-750b-4213-aa8a-1911537934e6 - \[Bedarfserfassung\] Erfassung des Bedarfes
+
+## Control Statement
+
+Beschaffungsmanagement für Einkäufe SOLLTE den Bedarf anhand einer Leistungsbeschreibung oder einer Umsetzungsstrategie dokumentieren.
+
+## Control guidance
+
+Dies umfasst sowohl Bedürfnisse für eine sichere Funktionalität als auch nicht-funktionalen Bedarf wie Datensicherung und Einbindung in das Monitoring.

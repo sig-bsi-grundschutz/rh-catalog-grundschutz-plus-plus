@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_3513cfea-e7b5-5100-b95b-42dceb2f3893/_e51b3488-c9ce-4709-b2d1-c995eee3336a.md
+# _e51b3488-c9ce-4709-b2d1-c995eee3336a - \[Grundlagen\] Strukturpläne
+
+## Control Statement
+
+Gebäudemanagement für Standorte SOLLTE Strukturpläne dokumentieren.
+
+## Control guidance
+
+Strukturpläne enthalten Grundrisse und Verlaufswege für physische Perimeter oder Versorgungseinrichtungen. Beispielsweise enthalten Gebäudepläne üblicherweise Zeichnungen der einzelnen Etagen und der Gebäudestrukturen darin. Diese Pläne sind hilfreich um Schwachstellen oder Störquellen aufzudecken und zielgerichtet zu behandeln. Dazu gehören Versorgungsleitungen, Netzanschlüsse, sowie Aus- und Zugänge für den regulären Betrieb und für Notfälle.

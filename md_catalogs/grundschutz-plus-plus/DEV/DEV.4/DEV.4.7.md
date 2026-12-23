@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_108b65aa-5964-49d7-b9eb-dc8946a923ca/_788c2014-fff2-45f3-97c4-46f56ece2a1b/_973bc793-3acb-4d77-9b7e-9599090c3779.md
+# _973bc793-3acb-4d77-9b7e-9599090c3779 - \[Softwareentwicklung - Code\] Deterministischer Binärcode
+
+## Control Statement
+
+Entwicklung für Anwendungen KANN eine reproduzierbare Vorgehensweise zur Erstellung eines bestimmten Binärcodes aus dem Quellcode dokumentieren.
+
+## Control guidance
+
+Ein bestimmter Binärcode meint hier eine reproduzierbare Anwendung (Reproducible builds). Das bedeutet, dass jeder, der denselben Quellcode und dieselbe Build-Umgebung verwendet, bitweise identische Binärdateien erstellt, was die Integrität der Software gegen Manipulationen oder Malware sichert. Dies geschieht durch die genaue Beschreibung der Build-Umgebung und die Vermeidung von zufälligen Faktoren wie Zeitstempeln, die sich auf die erzeugten Artefakte auswirken könnten.

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_554ba2da-7317-4792-8548-141250039260/_04395293-6d5e-46e8-bc4b-d1ce49d08c7d/_e3dfaa37-9789-4b95-8cbb-32e70addab94.md
+# _e3dfaa37-9789-4b95-8cbb-32e70addab94 - \[Vorbereitung\] Dokumentation der Abhängigkeiten
+
+## Control Statement
+
+Änderungen und Tests SOLLTE von der Änderung betroffene Abhängigkeiten dokumentieren.
+
+## Control guidance
+
+Betroffene Abhängigkeiten sind sowohl alle Systeme und Anwendungen, die durch die geplanten Änderungen beeinflusst werden könnten, als auch die Abhängigkeiten der zu ändernden Systeme oder Anwendungen selbst (Up- and Downstream Dependency Management). Hierzu können z.B. Programmquellbibliotheken, angebundene Systeme, Netzanbindungen oder Anwendungen zählen.

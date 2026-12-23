@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_723219b0-d58a-432d-bce2-2bf16c5874ae/_731579c3-e8bb-4b11-b40a-74303d8bbb6e/_35391782-f6dc-4eee-b673-bf893500d8b2.md
+# _35391782-f6dc-4eee-b673-bf893500d8b2 - \[Besondere Aufbauorganisation\] Stabsraum
+
+## Control Statement
+
+Notfallplanung KANN einen Stabsraum für den Stab installieren.
+
+## Control guidance
+
+Damit der Stab der BAO im Schadensereignis handlungsfähig ist, benötigt er einen Stabsraum. Der Stabsraum kann ein Raum vor Ort oder eine virtuelle Arbeitsumgebung sein. Nähere Informationen können dem BSI-Standard 200-4 Kapitel 5.6.3 Festlegung eines Stabsraums (R+AS) entnommen werden.

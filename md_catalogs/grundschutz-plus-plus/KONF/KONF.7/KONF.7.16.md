@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_cf654423-ecec-43a5-98aa-b1af0a023e17/_6056a588-6f3c-402e-a0ac-f1f169030659.md
+# _6056a588-6f3c-402e-a0ac-f1f169030659 - \[Schutz vor Schadcode\] Anti-Exploit
+
+## Control Statement
+
+Konfiguration für IT-Systeme SOLLTE Systemfunktionen zum Schutz des Systems vor der Ausnutzung bekannter Sicherheitslücken aktivieren.
+
+## Control guidance
+
+Angreifer versuchen häufig, bekannte Sicherheitslücken oder offene Systemfunktionen zur Verbreitung oder Einnistung von Schadcode zu missbrauchen. Funktionen zum Schutz vor der Ausnutzung von Sicherheitslücken (Anti-Exploit) können helfen dies zu verhindern. Beispiele sind Data Execution Prevention (DEP), Defender Exploit Guard (WDEG) oder System Integrity Protection (SIP).

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_0588c1f1-d57a-4356-a14d-36bdf2f90b53/_c9194ad7-5382-4810-a5b9-d4013a28f5a5.md
+# _c9194ad7-5382-4810-a5b9-d4013a28f5a5 - \[Kontrollierte Datenverarbeitung\] Duplikate im Verzeichnisbaum
+
+## Control Statement
+
+Konfiguration für Verzeichnisdienste SOLLTE Duplikate im Verzeichnisbaum blockieren.
+
+## Control guidance
+
+Da jedes Zugangskonto nur einmal benötigt wird können Duplikate von Attributen wie Name oder Organisationseinheit nur als Fehler oder Angriff vorkommen. In OpenLDAP kann dies beispielsweise durch Overlays realisiert werden. Dies gilt ausschließlich für Daten von Nutzenden.

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_c04122d4-3c02-4c27-bd26-e63f0534d0bd/_b04f2734-0b3f-400f-92cb-08a49fb2960f.md
+# _b04f2734-0b3f-400f-92cb-08a49fb2960f - \[Sicherheitsorganisation\] Ressourcen für den Informationssicherheitsbeauftragten
+
+## Control Statement
+
+Governance und Compliance MUSS dem Informationssicherheitsbeauftragten hinreichende Ressourcen zuweisen.
+
+## Control guidance
+
+Ohne ausreichende Ressourcen können diese Aufgaben nicht wirksam und nachhaltig wahrgenommen werden, was zu Sicherheitsrisiken führen kann. In kleinen Institutionen kann die Funktion des ISB auch von einem qualifizierten Mitarbeiter neben anderen Aufgaben wahrgenommen werden. Maßgeblich ist, dass dem ISB ausreichend Zeit für seine Aufgaben zugebilligt wird und er in keinem Interessenskonflikt mit anderen Aufgaben steht. In größeren Institutionen kann ein höherer Bedarf an Personal- und Sachkosten erforderlich sein.

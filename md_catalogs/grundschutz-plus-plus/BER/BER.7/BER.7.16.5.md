@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a0e4d959-6ed7-4c83-acf8-29901ad3ddf9/_3f4e22f4-f99f-46fc-91c8-d9faad3cedcc.md
+# _3f4e22f4-f99f-46fc-91c8-d9faad3cedcc - \[Schlüsselmanagement\] Beglaubigungsstatus
+
+## Control Statement
+
+Berechtigung SOLLTE den Beglaubigungsstatus des Schlüssels im Verzeichnis öffentlicher Schlüssel dokumentieren.
+
+## Control guidance
+
+Der Beglaubigungsstatus erfasst, ob der Schlüssel von der Beglaubigungs- oder Zertifizierungsstelle der Institution beglaubigt wurde.

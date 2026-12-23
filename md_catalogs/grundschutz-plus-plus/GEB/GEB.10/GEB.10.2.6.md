@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_cbe8a318-2d67-4edc-a3d6-b892498b111b/_7520aa89-9296-4ae3-a60d-5c781dd06732.md
+# _7520aa89-9296-4ae3-a60d-5c781dd06732 - \[Schutz vor Elementarschäden\] Brandunterdrückung
+
+## Control Statement
+
+Gebäudemanagement für Serverräume KANN Brandunterdrückungssysteme installieren.
+
+## Control guidance
+
+Kann z.B. durch eine Anlage zur Sauerstoffreduktion unter 15 Volumenprozent umgesetzt werden, da Feuer sich so kaum entzünden kann. Siehe ISO 20338. Denken Sie dabei auch an den Schutz des Personals, siehe Arbeitstättenverordnung (ArbStättV).

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_44f9534d-e992-4c9c-8170-6e32f350cbd7/_4ee04b8f-c620-4fe0-aa8d-928407cbbd2d.md
+# _4ee04b8f-c620-4fe0-aa8d-928407cbbd2d - \[Authentisierung\] Mehrfachnutzung von Zugängen
+
+## Control Statement
+
+Sensibilisierung für Nutzende SOLLTE gegen die Nutzung eines Zugangskontos durch mehrere Personen sensibilisieren.
+
+## Control guidance
+
+Insbesondere ist die Nutzung eines Benutzerkontos auf einem Endgerät durch mehrere natürliche Personen problematisch.

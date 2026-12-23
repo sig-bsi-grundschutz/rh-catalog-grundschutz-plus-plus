@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_4b35f8c9-b6f8-490d-859a-056d56c8c538/_491ec81c-443b-4792-83f3-c9f4363c64ce.md
+# _491ec81c-443b-4792-83f3-c9f4363c64ce - \[Stakeholder\] Analyse der internen interessierten Parteien
+
+## Control Statement
+
+Governance und Compliance MUSS alle internen interessierten Parteien sowie ihre Bedürfnisse und Erwartungen an das Informationssicherheitsmanagement der Institution analysieren.
+
+## Control guidance
+
+Alle relevanten internen interessierten Parteien werden ermittelt. Die internen interessierten Parteien umfassen beispielsweise: Geschäftsführung, ISB, DSB, Mitarbeiter, Führungskräfte, Betriebsrat/Personalrat.

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_108b65aa-5964-49d7-b9eb-dc8946a923ca/_dad9060e-baa4-4044-9ec0-796714c4fbd5/_2b3f6962-b23f-4698-984e-f5b942ab2fdd.md
+# _2b3f6962-b23f-4698-984e-f5b942ab2fdd - \[Softwareentwicklung - Härtung\] Deaktivierung der Ausgabe schützenswerter Daten durch Fehlermeldungen
+
+## Control Statement
+
+Entwicklung für Anwendungen SOLLTE die Ausgabe schützenswerter Daten durch Fehlermeldungen deaktivieren.
+
+## Control guidance
+
+Werden sensible Daten in Fehlermeldungen oder Log-Einträgen verwendet, kommt es leicht zur Offenlegung dieser Informationen gegenüber Unbefugten. Hierzu gehören auch Hinweise auf das Vorhandensein oder Nicht-Vorhandensein eines Nutzendenkontos.

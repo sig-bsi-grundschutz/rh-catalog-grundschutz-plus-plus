@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_44f9534d-e992-4c9c-8170-6e32f350cbd7/_b25f3f5e-0738-4794-b130-cc9a1e29084f.md
+# _b25f3f5e-0738-4794-b130-cc9a1e29084f - \[Authentisierung\] Keine Weitergabe personengebundener Authentisierungsmittel
+
+## Control Statement
+
+Sensibilisierung für Nutzende SOLLTE die Weitergabe von personengebundenen Authentisierungsmitteln untersagen.
+
+## Control guidance
+
+Personengebundene Authentisierungsmittel sind z.B. Passwörter, Private PKI-Schlüssel oder Mehr-Faktor-Authentifizierungstoken wie Smartcards. Zur Definition von Authentisierungsmitteln siehe Glossar/Namensräume.

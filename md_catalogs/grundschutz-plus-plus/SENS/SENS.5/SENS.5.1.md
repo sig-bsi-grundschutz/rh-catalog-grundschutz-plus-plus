@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_0ff0f2da-afe5-49eb-825b-59c101cb39c0/_283ea65f-9ace-452c-a2be-38a5c58d3fb3.md
+# _283ea65f-9ace-452c-a2be-38a5c58d3fb3 - \[Umgang mit Informationen\] Datenablage
+
+## Control Statement
+
+Sensibilisierung für Nutzende SOLLTE zum Einhalten einer strukturierten Datenablage sensibilisieren.
+
+## Control guidance
+
+Eine strukturierte Datenablage ist eine systematische Organisation von Daten in einer definierten Struktur, z.B. Aktenbestandverzeichnis, Content-Management-System. Dies ist wichtig für eine zentrale Zugriffssteuerung, Datensicherung und effiziente Suche.

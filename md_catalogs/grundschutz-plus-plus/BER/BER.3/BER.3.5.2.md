@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_2d8f7753-5bd5-42d3-8e26-1ef4582da9ea/_d59c4b33-c1d6-446a-bb0f-047fe832974d.md
+# _d59c4b33-c1d6-446a-bb0f-047fe832974d - \[Zugangskonten\] Gruppenkonten - MFA
+
+## Control Statement
+
+Berechtigung SOLLTE für Gruppenkonten die Mehr-Faktor-Authentisierung verankern.
+
+## Control guidance
+
+Werden trotz des damit verbundenen Risikos Gruppenkonten genutzt, so kann mit Mehr-Faktor-Authentifizierung der Mißbrauch von Zugangsdaten erschwert werden. Kann zum Beispiel durch mehrere dem Zugangskonto zugewiesene Hardwaretoken oder durch OTP-Apps umgesetzt werden. Falls keine Gruppenkonten verwendet werden, so ist die Anforderung entbehrlich.

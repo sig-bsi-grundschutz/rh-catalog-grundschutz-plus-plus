@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_af61e9e7-80ee-4630-b603-c615c6a966ec/_74cae0df-8555-4d1d-9199-12e97ce0cf91/_3c10793d-1a2d-490c-9c7d-479f8f2c102b.md
+# _3c10793d-1a2d-490c-9c7d-479f8f2c102b - \[Umsetzungsfristen\] Festlegung von Umsetzungsfristen
+
+## Control Statement
+
+Umsetzung MUSS ein realistisches Zieldatum für die Umsetzung der bisher nicht umgesetzten Anforderungen festlegen.
+
+## Control guidance
+
+Für jede umzusetzende Maßnahme muss ein realistisches Zieldatum festgelegt werden, das den Umfang, die verfügbaren Ressourcen und mögliche Abhängigkeiten berücksichtigt. Die Einhaltung dieser Fristen muss nachgehalten werden. Bei Überschreitung der Fristen sind geeignete Maßnahmen einzuleiten.

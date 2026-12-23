@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_28b2c88b-1a2a-4f9f-81c0-5d46b50c8f04/_f98c5a2d-3214-5a82-aed6-3f3aaddf64d2/_eb369c39-cde2-4572-b4cb-f8cbe6636691.md
+# _eb369c39-cde2-4572-b4cb-f8cbe6636691 - \[Grundlagen\] Dokumentation
+
+## Control Statement
+
+Sicherheitsvorfallsbehandlung MUSS die Verfahren und Regelungen dokumentieren.
+
+## Control guidance
+
+Ohne eine Dokumentation könnte die Einhaltung der Verfahren und Regelungen von der Tagesform oder dem individuellen Wissen einzelner Mitarbeiter abhängen, was zu inkonsistenten Entscheidungen und Fehlern führen könnte; insbesondere beim Ausscheiden eines langjährigen Administrators könnte wertvolles prozessuales Wissen verloren gehen. Eine klare Dokumentation sichert die Verbindlichkeit und Wiederholbarkeit und dient als unverzichtbare Grundlage für die Einarbeitung neuer Kollegen, für die Durchführung von Audits und zur einheitlichen Anwendung der Regeln in der gesamten Institution. Die Dokumentation kann in einem eigenständigen Dokument als Richtlinie erfolgen, aber auch als Abschnitt in einem bereits bestehenden Dokument oder über die digital strukturiere Erfassung von Maßnahmen zur Umsetzung der Anforderungen, etwa über eine Software zum Management der Informationssicherheit. Sinnvoll ist es Ort und Struktur der Dokumentation an der jeweiligen Zielgruppe, d.h. den für das Management und die Umsetzung verantwortlichen Personen oder Rollen, auszurichten.

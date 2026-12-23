@@ -1,1 +1,15 @@
-../../../.by-id/grundschutz-plus-plus/_662fb453-caf1-4e01-8152-b88027b71438/_7c07b3bb-c479-4b66-a527-365850d2f694/_b2be1d91-1744-467f-abd1-7bcde818fd65.md
+---
+x-trestle-set-params:
+  _2ac14d52-0a0e-4be2-a746-b11c6501e86b:
+    values:
+---
+
+# _b2be1d91-1744-467f-abd1-7bcde818fd65 - \[Umgang mit Nicht-Konformitäten\] Anpassung des ISMS
+
+## Control Statement
+
+Verbesserung MUSS die Notwendigkeit zur Anpassung des ISMS hinsichtlich der Nicht-Konformitäten {{ insert: param, _2ac14d52-0a0e-4be2-a746-b11c6501e86b }} überprüfen.
+
+## Control guidance
+
+Hier erfolgt eine Bewertung der Wahrscheinlichkeit des Wiederauftretens von Nicht-Konformitäten und der potenziellen Auswirkungen bei erneutem Auftreten, eine Überprüfung, ob ähnliche Nicht-Konformitäten in anderen Bereichen der Institution bestehen oder auftreten könnten und eine Analyse, inwieweit die Nicht-Konformität auf systemische Schwächen im ISMS hinweist und ob grundlegende Anpassungen des ISMS erforderlich sind. Bei wiederholten oder systematischen Nicht-Konformitäten werden jedoch die zugrundeliegenden Prozesse, Richtlinien oder Verantwortlichkeiten überprüft und bei Bedarf angepasst.

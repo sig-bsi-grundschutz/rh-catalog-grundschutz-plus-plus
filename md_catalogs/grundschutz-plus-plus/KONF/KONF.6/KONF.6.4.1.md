@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_2bad4a78-2487-4d7d-838b-8a47addae235/_b20ab43c-96f3-4bc4-8a4c-1dca837bb41f.md
+# _b20ab43c-96f3-4bc4-8a4c-1dca837bb41f - \[Rollen und Berechtigungen\] Rollenbasierte Privilegierung
+
+## Control Statement
+
+Konfiguration für IT-Systeme KANN rollenbasiertes Berechtigungsmanagement aktivieren.
+
+## Control guidance
+
+Rollenbasierte Administration schränkt die Berechtigungen administrativer Zugangskonten anhand von Rollen so ein, dass nur die jeweils erforderlichen Funktionen freigeschaltet sind. Dies kann z.B. mit Windows PowerShell Just Enough Administration (JEA) oder SELinux, AppArmor oder Sudoers umgesetzt werden.

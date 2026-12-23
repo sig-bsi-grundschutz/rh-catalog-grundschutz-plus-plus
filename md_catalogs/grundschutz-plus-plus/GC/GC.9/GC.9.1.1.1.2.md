@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_c04122d4-3c02-4c27-bd26-e63f0534d0bd/_2daf1f95-862a-4b5e-9d63-90723384a0df.md
+# _2daf1f95-862a-4b5e-9d63-90723384a0df - \[Sicherheitsorganisation\] Verantwortung und Vorspracherecht des Informationssicherheitsbeauftragten
+
+## Control Statement
+
+Governance und Compliance MUSS das direkte Vorspracherecht des Informationssicherheitsbeauftragten bei der Institutionsleitung verankern.
+
+## Control guidance
+
+Das Vorspracherecht trägt dazu bei, dass die Institutionsleitung ein vollständiges und unverfälschtes Bild über den Stand der Informationssicherheit erhält. Ohne dieses direkte Vorspracherecht kann es passieren, dass andere Organisationseinheiten sicherheitsrelevante Informationen in der Weitergabe beeinflussen. Der ISB ist deshalb unmittelbar der Institutionsleitung zu unterstellen.

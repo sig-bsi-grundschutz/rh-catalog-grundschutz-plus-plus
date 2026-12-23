@@ -1,1 +1,15 @@
-../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_9a76360d-4c4c-4dd5-b783-ca4dc610de34/_ee2514d4-b2ce-4e97-85e7-a82cdb937e82.md
+---
+x-trestle-set-params:
+  _b62bee75-5330-4f16-ae56-d695e2f0478d:
+    values:
+---
+
+# _ee2514d4-b2ce-4e97-85e7-a82cdb937e82 - \[Identitätsmanagement\] Stammdatenprüfung
+
+## Control Statement
+
+Berechtigung SOLLTE Stammdaten einer Identität anhand allgemeiner Stammdaten {{ insert: param, _b62bee75-5330-4f16-ae56-d695e2f0478d }} überprüfen.
+
+## Control guidance
+
+Allgemeine Stammdaten können z.B. sein: Unterlagen der Personalabteilung, Ergebnisse von Netzwerkscans für IT-Systeme, CMDB. Der Abgleich kann auch automatisiert vorgenommen werden.

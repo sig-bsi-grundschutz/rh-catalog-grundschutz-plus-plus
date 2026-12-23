@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_f89a51b5-45ec-43ba-8ebd-c079b7780802/_bcc48221-ad2b-4989-a754-23a167a08176.md
+# _bcc48221-ad2b-4989-a754-23a167a08176 - \[Protokollierung\] Nutzungsstatistik
+
+## Control Statement
+
+Detektion für Anwendungen KANN eine Nutzungsstatistik protokollieren.
+
+## Control guidance
+
+Bei der statistischen Protokollierung werden z.B. Anzahl oder Durchschnittswerte gespeichert, nicht jedoch die genaue Herkunft oder der Zeitstempel bestimmter Ereignisse. Nutzungsstatistiken wahren die Privatsphäre der einzelnen Nutzenden, ermöglichen jedoch eine Erkennung von Fehlern oder Anomalien in der Nutzung. Beispiele sind die Anzahl von Anfragen für eine bestimmte Ressource (etwa Webserver-URL oder DNS-Name), Anzahl der Anfragen einer bestimmten Anfrageart, Geräte- oder Anwendungskategorien (etwa pro Browseragent oder Betriebssystemversion), Anzahl bestimmter Antworttypen (z.B. Webserver-Fehlercodes), sowie Zugriffsversuche. Hierdurch können Betriebsprobleme wie Caching Fehler oder DoS-Angriffe erkannt werden.

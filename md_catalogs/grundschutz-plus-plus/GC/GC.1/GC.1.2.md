@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_94bfadab-43f6-48d7-ac5e-49b8fbcf2794/_d6d44aa6-9010-40f0-9c3b-cc568b951410.md
+# _d6d44aa6-9010-40f0-9c3b-cc568b951410 - \[Grundlagen\] Freigabe des ISMS
+
+## Control Statement
+
+Governance und Compliance MUSS alle festgelegten Verfahren für das ISMS durch die Institutionsleitung autorisieren.
+
+## Control guidance
+
+Die Freigabe des Prozesses der ISMS-Verfahren erfolgt durch die Institutionsleitung. Diese Freigabe sollte dokumentiert werden, um Verbindlichkeit und Nachvollziehbarkeit sicherzustellen. Beispielsweise kann diese Freigabe durch die Vorlage eines Managementberichts eingeholt werden.

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_723219b0-d58a-432d-bce2-2bf16c5874ae/_08f29ac1-3394-435b-8e19-2af18b6cbdfa/_f0645a33-62db-46f5-9153-1ee8833eba34.md
+# _f0645a33-62db-46f5-9153-1ee8833eba34 - \[Notfallvorsorge\] Sicherheitsmechanismen
+
+## Control Statement
+
+Notfallplanung SOLLTE alternative Sicherheitsmechanismen , die in Notfällen greifen, verankern.
+
+## Control guidance
+
+In Notfällen besteht das Risiko, dass manche Sicherheitsvorkehrungen nicht zur Verfügung stehen. Alternative oder ergänzende Sicherheitsvorkehrungen können in Notfällen helfen die Balance zwischen Vertraulichkeit, Integrität und Verfügbarkeit aufrechtzuerhalten (z.B. Einmalpasswörter, die in einem Safe hinterlegt werden). Hierbei ist insbesondere daran zu denken, dass alternative Sicherheitsvorkehrungen nicht die im Normalbetrieb verwendeten Sicherheitsvorkehrungen untergraben.

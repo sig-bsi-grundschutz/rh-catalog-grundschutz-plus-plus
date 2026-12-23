@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_108b65aa-5964-49d7-b9eb-dc8946a923ca/_f8889047-eb08-58b3-9123-a3032c492bde/_b36d2214-c54e-4921-a0ec-2d98e2dfb047.md
+# _b36d2214-c54e-4921-a0ec-2d98e2dfb047 - \[Grundlagen\] Bekanntgabe
+
+## Control Statement
+
+Entwicklung MUSS die zuständigen Personen oder Rollen über die Verfahren und Regelungen informieren.
+
+## Control guidance
+
+Wenn die Zuständigen die etablierten Verfahren nicht kennen, besteht die Gefahr, dass diese – sei es aus Unwissenheit oder Bequemlichkeit – umgangen werden, was die Schutzwirkung des gesamten Managementsystems untergräbt. So könnte ein neuer Systemadministrator eine weitreichende Konfigurationsänderung vornehmen, ohne den vorgeschriebenen Genehmigungsprozess zu durchlaufen, was zu einem unbemerkten Sicherheitsrisiko führen könnte. Eine gezielte Information kann hingegen die Akzeptanz der Regelungen fördern und sicherstellen, dass alle Beteiligten ihre Rolle im Prozess verstehen und die Abläufe korrekt anwenden. Zur Umsetzung ist es sinnvoll die Dokumentation im Rahmen eines Onboarding-Prozesses bekanntzugeben und bei allen Änderungen eine automtatische Benachrichtigung aller zuständigen Personen oder Rollen anzustoßen.

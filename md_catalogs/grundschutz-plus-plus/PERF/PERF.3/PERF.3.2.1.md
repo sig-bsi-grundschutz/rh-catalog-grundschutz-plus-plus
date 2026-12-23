@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_929c7c4f-efe1-4092-907e-ba1e767a1ac3/_fcc79624-9fa4-4e70-9ad8-89af7dfdc777/_cbd3ce59-8979-4ae0-a6ee-f0779d9a2598.md
+# _cbd3ce59-8979-4ae0-a6ee-f0779d9a2598 - \[Audits\] Einheitliches Bewertungsschema
+
+## Control Statement
+
+Monitoring-Evaluation SOLLTE für Feststellungen in Audits ein einheitliches Bewertungsschema festlegen.
+
+## Control guidance
+
+Das Bewertungsschema soll die einheitliche Bewertung, die Wirksamkeit der Auditprozesse und die Vergleichbarkeit von Auditergebnissen sicherstellen.

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_0ff0f2da-afe5-49eb-825b-59c101cb39c0/_72ed03a1-0f7d-49af-ab2b-39a1b73e9b49.md
+# _72ed03a1-0f7d-49af-ab2b-39a1b73e9b49 - \[Umgang mit Informationen\] Papiervernichtung
+
+## Control Statement
+
+Sensibilisierung für Nutzende SOLLTE zum Vernichten vertraulicher Dokumente nach Ablauf der Löschfrist sensibilisieren.
+
+## Control guidance
+
+Gemäß ISO/IEC 21964-2 existieren unterschiedliche Sicherheitsstufen für Vernichtung. Die Granularität der Vernichtung richtet sich dabei nach dem Schutzbedarf der Daten. Sinnvoll ist es daher, das Vorgehen zur Vernichtung an der Einstufung der Daten auszurichten.

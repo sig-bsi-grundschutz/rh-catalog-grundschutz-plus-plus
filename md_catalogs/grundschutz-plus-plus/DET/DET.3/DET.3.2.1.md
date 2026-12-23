@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_f89a51b5-45ec-43ba-8ebd-c079b7780802/_c25354d3-ed8f-4bac-ad0c-f0641d1b7f84.md
+# _c25354d3-ed8f-4bac-ad0c-f0641d1b7f84 - \[Protokollierung\] Authentifizierungen
+
+## Control Statement
+
+Detektion für IT-Systeme SOLLTE Authentifizierungen bei Erfolg und Fehlschlag protokollieren.
+
+## Control guidance
+
+Relevant sind dabei z.B. die lokale Anmeldung, Anmeldung und Zugriffe auf Schnittstellen des Systems über das Netz, oder auch die physische Authentifizierung an einem Zutrittskontrollsystem.

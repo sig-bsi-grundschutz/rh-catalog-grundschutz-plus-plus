@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_1e7fd1c1-d45f-48c1-a3db-8ad9c9e9cf52/_223cfe79-7b19-4c57-9535-b36c486f810f.md
+# _223cfe79-7b19-4c57-9535-b36c486f810f - \[Abnahme\] Beschreibung von Sicherheitsmechanismen
+
+## Control Statement
+
+Beschaffungsmanagement für IT-Produkte SOLLTE eine Beschreibung der gelieferten Sicherheitsmechanismen dokumentieren.
+
+## Control guidance
+
+Hierzu zählt z.B. eine Information des Herstellers, dass die Verschlüsselung nach BSI TR-02102 erfolgt.

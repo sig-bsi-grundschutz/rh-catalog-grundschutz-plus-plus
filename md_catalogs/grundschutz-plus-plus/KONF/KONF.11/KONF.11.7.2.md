@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_29f77df2-4ae6-4bdf-8d1a-41c7a6ca2710/_0467042c-2497-4f56-9514-404a36a90fd0.md
+# _0467042c-2497-4f56-9514-404a36a90fd0 - \[Vertrauensbeziehungen\] Einschränkung von TK-Verbindungen
+
+## Control Statement
+
+Konfiguration für TK-Anwendungen SOLLTE unerwünschte TK-Verbindungen einschränken.
+
+## Control guidance
+
+Kann durch Session Border Controller (SBC) oder Filterung innerhalb von Anwendungen umgesetzt werden. SBC filtern die Signalisierung und Mediastreams auf dem Kommunikationsweg, insbesondere beim Verbindungsaufbau mittels SIP, H.323 oder MGCP.

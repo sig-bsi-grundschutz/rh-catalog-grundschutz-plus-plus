@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_d1295ff6-7958-42f2-9e5e-987b0ed117dc/_c31c5572-5982-4840-8dc3-ada7052bbb6a.md
+# _c31c5572-5982-4840-8dc3-ada7052bbb6a - \[Überwachung von Aktivitäten\] Überwachung der Angriffserkennung
+
+## Control Statement
+
+Detektion SOLLTE die Funktionsfähigkeit der automatisierten Angriffserkennung überwachen.
+
+## Control guidance
+
+Hierzu gehört insbesondere die Aktivierung oder Deaktivierung der Angriffserkennung, oder das Stoppen zugehöriger Dienste.

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_cbe8a318-2d67-4edc-a3d6-b892498b111b/_1cccb05d-47e6-431e-8668-c70be6ec17c6.md
+# _1cccb05d-47e6-431e-8668-c70be6ec17c6 - \[Schutz vor Elementarschäden\] Rauchdichtheit
+
+## Control Statement
+
+Gebäudemanagement für Räume KANN alle raumbildende Teile rauchdicht installieren.
+
+## Control guidance
+
+Hierunter ist zu verstehen, dass alle raumbildenden Teile (Wände, Türen und falls benötigt Fenster) rauchdicht sind.
