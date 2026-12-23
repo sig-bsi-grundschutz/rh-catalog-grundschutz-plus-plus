@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_7b79ab25-2173-4657-8ed3-c4b17a664931/_857f189a-5ede-47d6-89d5-faff63d736d2.md
+# _857f189a-5ede-47d6-89d5-faff63d736d2 - \[Physische Sicherheit\] Rückgabe nicht mehr benötigter Assets
+
+## Control Statement
+
+Sensibilisierung für Nutzende SOLLTE zur Rückgabe nicht mehr benötigter Assets anweisen.
+
+## Control guidance
+
+Dies gilt z.B. bei einem Wechsel der Aufgaben oder der Beendigung des Vertragsverhältnisses zwischen Nutzenden und der Institution.

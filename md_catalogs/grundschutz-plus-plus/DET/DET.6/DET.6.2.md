@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_2bad125b-a136-415f-b72f-47c999fe16e8/_0ec29d00-cea9-4337-8f83-b680453b21b2.md
+# _0ec29d00-cea9-4337-8f83-b680453b21b2 - \[Vorfallserkennung\] Beurteilung von Eingängen
+
+## Control Statement
+
+Detektion SOLLTE ein Verfahren zur Beurteilung von Datei-Eingängen verankern.
+
+## Control guidance
+
+Kann beispielsweise ein Virenscanner eine Datei nicht überprüfen, weil sie mit einem Passwort geschützt ist, erhalten Nutzende die Datei erst, wenn sie durch das für Detektion zuständige Personal freigegeben wurde. Dazu muss die Datei aus einer vertrauenswürdigen Quelle stammen und keine Anzeichen für einen Angriff vorliegen.

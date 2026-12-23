@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_77993322-eb6f-4099-a1aa-f3c03a3ac7a1/_f154f8a8-8abb-4c9c-a3d8-f2d20d6fd339.md
+# _f154f8a8-8abb-4c9c-a3d8-f2d20d6fd339 - \[Konfiguration von Anwendungen\] Default-Zugangsdaten in Anwendungen
+
+## Control Statement
+
+Konfiguration für Anwendungen SOLLTE die Änderung von Default-Zugangsdaten ausführen.
+
+## Control guidance
+
+Hiermit sind Default-Passwörter, als auch vertrauenswürdige Authentisierungs-Schlüssel oder Zertifikate fallen, die per Default zur Anmeldung akzeptiert werden, gemeint.

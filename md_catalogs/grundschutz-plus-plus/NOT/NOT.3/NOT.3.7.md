@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_723219b0-d58a-432d-bce2-2bf16c5874ae/_08f29ac1-3394-435b-8e19-2af18b6cbdfa/_eaee617b-d2db-48b3-8042-67098ad56bc5.md
+# _eaee617b-d2db-48b3-8042-67098ad56bc5 - \[Notfallvorsorge\] Sensibilisierung zum Vorgehen im Notfall
+
+## Control Statement
+
+Notfallplanung für Nutzende SOLLTE zur Vorgehensweise in Notfällen und Krisen sensibilisieren.
+
+## Control guidance
+
+Eine Sensibilisierung für die Vorgehensweise in Notfällen und Krisen (Contingency Training) stellt sicher, dass alle zuständigen Stellen ihre Aufgaben bei einem Schadensereignis kennen. Zweckmäßig ist es, die Detailtiefe der Sensibilisierung auf die unterschiedlichen Aufgaben bei einem Schadensereignis zuzuschneiden. Beispielsweise genügt es für manche Mitarbeitenden zu wissen, welche Erreichbarkeit bei einem Schadensereignis von ihnen erwartet wird.

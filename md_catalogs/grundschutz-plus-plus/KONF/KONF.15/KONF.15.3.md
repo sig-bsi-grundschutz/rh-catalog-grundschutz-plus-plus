@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_baa36654-e2f4-4556-ad26-d235be35c5b4/_51947077-3600-48fc-83b0-5d5ff343d706.md
+# _51947077-3600-48fc-83b0-5d5ff343d706 - \[Ressourcenauslastung\] Schutz gegen Denial of Service
+
+## Control Statement
+
+Konfiguration für Anwendungen von Hostsystemen KANN Schutzmaßnahmen gegen Denial of Service aktivieren.
+
+## Control guidance
+
+Denial-of-Service-Angriffe zielen darauf ab, die Webanwendung für legitime Nutzende nicht mehr erreichbar zu machen. Webanwendungen im öffentlichen Interesse sind häufig Ziel derartiger Angriffe. Mechanismen wie Content Delivery Network und Load Balancer können die Lastfähigkeit der Anwendung erhöhen, während Filterfunktionen Angriffsmuster erkennen und aus den Anfragen herausfiltern können.

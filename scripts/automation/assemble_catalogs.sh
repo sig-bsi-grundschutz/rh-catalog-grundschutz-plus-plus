@@ -3,8 +3,8 @@ set -eo pipefail
 
 source config.env
 
-# Assemble from UUID tree only. Label symlinks under md_catalogs/${CATALOG}
-# are browse-only; assembling them would invent groups named GC/REA/... .
+# Assemble from UUID tree only (.by-id symlinks into label files). Assembling
+# md_catalogs/${CATALOG} would invent groups named GC/REA/... .
 BY_ID="md_catalogs/.by-id/${CATALOG}"
 
 version_tag=$1

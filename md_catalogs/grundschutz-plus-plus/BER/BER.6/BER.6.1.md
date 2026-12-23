@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_b2a0a857-7c7a-4a32-8abb-bf238de1f19c/_c1cfa733-340c-497d-a3b6-8480d78e1278.md
+# _c1cfa733-340c-497d-a3b6-8480d78e1278 - \[Passwortgebrauch\] Passwortmanager
+
+## Control Statement
+
+Berechtigung für Nutzende SOLLTE einen Passwortmanager installieren.
+
+## Control guidance
+
+Der Einsatz eines Passwortmanagers, der von der Institution den Nutzenden zur Verfügung gestellt wird, erleichtert die Generierung von sicheren Passwörtern und deren sicherer Verwahrung, indem eine verschlüsselte Datenbank genutzt wird und der Zugang zu dem Passwortmanager mit einem Masterpasswort oder Multi-Faktor Authentisierung geschützt ist.

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_2889d7fd-4859-4352-9037-3d6a9ace7aa4/_02747a0f-cd38-4815-9eec-351ae89dbdfe.md
+# _02747a0f-cd38-4815-9eec-351ae89dbdfe - \[Compliance-Management\] Gesetzliche Verpflichtungen
+
+## Control Statement
+
+Governance und Compliance MUSS gesetzliche Verpflichtungen, welche die Verarbeitung von Informationen durch die Institution betreffen, analysieren.
+
+## Control guidance
+
+Gesetzliche Verpflichtungen, welche die Verarbeitung von Informationen durch die Institution betreffen, sind umzusetzen und zu dokumentieren. Gesetzliche Verpflichtungen meint alle Pflichten, die sich unmittelbar aus dem Recht ergeben, inklusive des Verfassungsrechts, Europarechts und Verordnungen. Relevante gesetzliche Verpflichtungen können sich je nach Institution z. B. aus Grundrechten, Cyber Resilience Act, Data Act, Digital Markets Act, NIS, DSGVO, BDSG, TKG, TDDDG oder GeschGehG ergeben. Hierbei werden Verpflichtungen, die sich mittelbar auswirken wie die Arbeitsstättenverordnung oder allgemeine Regelungen zur Fürsorgepflicht, auch beachtet.

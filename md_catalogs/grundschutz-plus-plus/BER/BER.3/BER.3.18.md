@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_2d8f7753-5bd5-42d3-8e26-1ef4582da9ea/_abdd8f32-ec02-491a-a39b-7b0b25a597ca.md
+# _abdd8f32-ec02-491a-a39b-7b0b25a597ca - \[Zugangskonten\] Notfallzugang
+
+## Control Statement
+
+Berechtigung KANN Notfallzugangskonten installieren.
+
+## Control guidance
+
+Ein Notfallzugangskonto (sog. Break Glass Account) ist ein Zugang mit privilegierten Berechtigungen, der bei Notfällen als letztes Mittel zum Zugang zu wichtigen Systemen verwendet werden kann, z.B. Verzeichnisdienste, Cloud-Infrastrukturen. Es empfiehlt sich für diese Konten die Verwendung langer Passwörter und die Aufbewahrung dieser z.B. in einem Safe oder aufgeteilt auf mehrere Administrierende.

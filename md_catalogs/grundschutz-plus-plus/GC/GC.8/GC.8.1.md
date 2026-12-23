@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_19f91345-0425-413a-a4e5-d047ce89bc26/_4378f5ac-3387-408e-974a-b04e5079c372.md
+# _4378f5ac-3387-408e-974a-b04e5079c372 - \[Ressourcen\] Verfahren zur Ressourcenplanung
+
+## Control Statement
+
+Governance und Compliance MUSS ein Verfahren zur kontinuierlichen, wirtschaftlichen Planung von Ressourcen für das ISMS verankern.
+
+## Control guidance
+
+Die Ressourcenplanung berücksichtigt die personellen, finanziellen und materiellen bzw. technischen Ressourcen. Die Institutionsleitung trägt die Verantwortung, die für das ISMS erforderlichen Ressourcen bereitzustellen.

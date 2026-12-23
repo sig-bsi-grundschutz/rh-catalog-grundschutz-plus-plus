@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_2d8f7753-5bd5-42d3-8e26-1ef4582da9ea/_610f7bda-9051-44a0-bc6e-c8cbbac35af0.md
+# _610f7bda-9051-44a0-bc6e-c8cbbac35af0 - \[Zugangskonten\] Ereignisgesteuerte Deaktivierung
+
+## Control Statement
+
+Berechtigung SOLLTE Zugangskonten ereignisgesteuert deaktivieren.
+
+## Control guidance
+
+Ungenutzte Zugangskonten stellen ein unnötiges Risiko für unberechtigte Zugriffe dar. Werden sie z.B. bei längerer Inaktivität, bei Personalweggang oder bei Verletzung von Richtlinien unverzüglich deaktiviert, so vermindert sich das Risiko eines Missbrauchs erheblich.

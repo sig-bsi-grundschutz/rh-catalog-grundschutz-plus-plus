@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_cbe8a318-2d67-4edc-a3d6-b892498b111b/_ab66de05-230a-46cf-9beb-29368a3768e2.md
+# _ab66de05-230a-46cf-9beb-29368a3768e2 - \[Schutz vor Elementarschäden\] Redundante Klimatisierung
+
+## Control Statement
+
+Gebäudemanagement für Standorte KANN redundante Klimasysteme installieren.
+
+## Control guidance
+
+Redundant ist eine Klimatisierung, wenn alle zu ihrer Funktionsfähigkeit erforderlichen Komponenten und Anbindungen redundant sind, d.h. kein einzelner Fehlerpunkt zu einem Ausfall führen würde (Single Point of Failure).

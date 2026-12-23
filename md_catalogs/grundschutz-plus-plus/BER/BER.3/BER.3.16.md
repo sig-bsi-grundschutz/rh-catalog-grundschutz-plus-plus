@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_2d8f7753-5bd5-42d3-8e26-1ef4582da9ea/_13d83a70-bce9-4027-8d4b-d16ee051cfd5.md
+# _13d83a70-bce9-4027-8d4b-d16ee051cfd5 - \[Zugangskonten\] Zwischenspeicherung von Zugangsdaten
+
+## Control Statement
+
+Berechtigung für IT-Systeme SOLLTE die Zwischenspeicherung der Zugangsdaten von Nutzern deaktivieren.
+
+## Control guidance
+
+Wird die Zwischenspeicherung von Zugangsdaten auf IT-Systemen deaktiviert, so wird Angreifern deren Diebstahl erschwert. Kann unter Windows ab Server 2012 R2 durch Zuweisung aller Zugangskonten zur Gruppe "Geschützte Benutzer" (Protected Users) umgesetzt werden. Konten für Dienste und Computer brauchen nicht Mitglied von „Geschützte Nutzer“ sein.

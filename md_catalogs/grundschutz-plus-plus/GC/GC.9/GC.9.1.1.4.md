@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_c04122d4-3c02-4c27-bd26-e63f0534d0bd/_09da6b52-1efc-4c44-98b3-4d9b094fd107.md
+# _09da6b52-1efc-4c44-98b3-4d9b094fd107 - \[Sicherheitsorganisation\] Sicherstellung der Qualifikation
+
+## Control Statement
+
+Governance und Compliance MUSS für informationssicherheitsrelevante Rollen die erforderlichen Qualifikationsanforderungen festlegen.
+
+## Control guidance
+
+Für jeden Rollen- und Verantwortungsträger werden die Anforderungen und Fähigkeiten festgelegt.

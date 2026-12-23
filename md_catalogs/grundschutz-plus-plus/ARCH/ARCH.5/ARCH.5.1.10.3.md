@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_8180b8ce-d57d-4a68-be79-76c647fc96f9/_205d7828-80e7-4f02-963c-582a8a38eb4d.md
+# _205d7828-80e7-4f02-963c-582a8a38eb4d - \[Perimeterschutz\] Speicherdienste
+
+## Control Statement
+
+Architektur für Externe Netzanschlüsse SOLLTE Speicherdienste einschränken.
+
+## Control guidance
+
+Ausnahmen können sinnvoll sein, wenn es nach den Geschäftsprozessen erforderlich ist, die Daten öffentlich zur Verfügung zu stellen oder diese mit anderen Institutionen über den Speicherdienst auszutauschen.

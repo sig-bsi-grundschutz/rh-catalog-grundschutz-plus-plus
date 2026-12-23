@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_1291637b-aa0e-4b80-a309-5aca40e1c01b/_79ec9403-2fb2-4bae-bb5c-eac9e5d8d607/_3449b68e-a78f-4090-9092-6e1a65dd7c2a.md
+# _3449b68e-a78f-4090-9092-6e1a65dd7c2a - \[Dekommissionierung von Dienstleistern\] Berechtigungen deaktivieren
+
+## Control Statement
+
+Dienstleistersteuerung für Dienstleistungen SOLLTE für den Vertrag benötigte Berechtigungen bei Vertragsende unverzüglich deaktivieren.
+
+## Control guidance
+
+Berechtigungen sind hier alle Zugangs-, Zutritts- und Zugriffsrechte, die von der Institution für Mitarbeitende, Organisationseinheiten oder Subunternehmer des Dienstleisters eingerichtet oder geändert wurden. Hierzu können diese Rechte gelöscht, deaktiviert oder reduziert werden, soweit sie nicht mehr (z.B. für andere Verträge) benötigt werden.

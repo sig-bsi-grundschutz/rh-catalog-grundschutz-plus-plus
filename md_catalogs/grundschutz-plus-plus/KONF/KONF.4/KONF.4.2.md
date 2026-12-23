@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_9d2b99f4-e2fd-4586-9389-5b8d47a5602a/_490400dc-4769-4127-9869-720a3ce1585c.md
+# _490400dc-4769-4127-9869-720a3ce1585c - \[Vertrauenswürdige Basisdienste\] DNS-Anbindung
+
+## Control Statement
+
+Konfiguration für IT-Systeme SOLLTE die vom System verwendeten DNS-Server autorisieren.
+
+## Control guidance
+
+Autorisierte DNS-Server sind hier Resolving-Server, die von der Institution autorisiert wurden. Dies können entweder DNS-Server der Institution selbst oder externe DNS-Server zuverlässiger Anbieter sein.

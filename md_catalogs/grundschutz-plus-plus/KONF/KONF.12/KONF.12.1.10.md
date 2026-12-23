@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_0588c1f1-d57a-4356-a14d-36bdf2f90b53/_34bf7846-28cb-41db-bd7b-2e81bee980b3.md
+# _34bf7846-28cb-41db-bd7b-2e81bee980b3 - \[Kontrollierte Datenverarbeitung\] HTTP-Response-Header
+
+## Control Statement
+
+Konfiguration für Webanwendungen SOLLTE HTTP-Response-Header aktivieren.
+
+## Control guidance
+
+Hierzu können z.B. Content-Security-Policy (CSP), X-Frame-Options, X-XSS-Protection, Referrer-Policy, Permissions-Policy, HSTS und X-Content-Type-Optionen gehören.

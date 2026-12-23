@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_929c7c4f-efe1-4092-907e-ba1e767a1ac3/_b285951e-ef2e-4a4c-987b-a68d08c5ca46/_917cda33-b472-4526-bdee-db022ffa506c.md
+# _917cda33-b472-4526-bdee-db022ffa506c - \[Managementbewertungen\] Ergebnisse von Folgemaßnahmen
+
+## Control Statement
+
+Monitoring-Evaluation SOLLTE den Status von Folgemaßnahmen vorangegangener Managementbewertungen als Ergebnis der Überprüfung in einem Managementbericht dokumentieren.
+
+## Control guidance
+
+Die Evaluierung von Folgemaßnahmen früherer Managementbewertungen dient der Prüfung, ob geplante Maßnahmen umgesetzt und ihre Ziele erreicht wurden. Dabei müssen Status, Wirksamkeit und mögliche Abweichungen nachvollziehbar dokumentiert und in die aktuelle Managementbewertung eingebunden werden. Die Ergebnisse dieser Überprüfungen basieren auf den vorab erstellten Auditberichten sowie der geforderten Eignungsprüfung.

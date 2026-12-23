@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_f89a51b5-45ec-43ba-8ebd-c079b7780802/_39faab52-c5ca-4971-8f00-6eb34319cb55.md
+# _39faab52-c5ca-4971-8f00-6eb34319cb55 - \[Protokollierung\] Störungen der Netzerreichbarkeit
+
+## Control Statement
+
+Detektion für IT-Systeme KANN Störungen der Netzerreichbarkeit protokollieren.
+
+## Control guidance
+
+Eine Störung der Netzerreichbarkeit kann ein Indiz für Überlastungen, Fehler oder Angriffe im Netz sein. Wann eine Störung vorliegt, kann anhand von Schwellwerten, z.B. durch das Ausbleiben eines regelmäßigen Heartbeat-Paketes, getestet werden.

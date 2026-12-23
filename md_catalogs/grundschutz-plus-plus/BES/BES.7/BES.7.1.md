@@ -1,1 +1,15 @@
-../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_1e7fd1c1-d45f-48c1-a3db-8ad9c9e9cf52/_abea6f59-f58b-47c3-b908-7ae68410fde3.md
+---
+x-trestle-set-params:
+  _c967d323-8669-4e20-85a1-e75a467fc2a6:
+    values:
+---
+
+# _abea6f59-f58b-47c3-b908-7ae68410fde3 - \[Abnahme\] Eingangskontrolle
+
+## Control Statement
+
+Beschaffungsmanagement für Einkäufe SOLLTE erbrachte oder gelieferte Leistungen anhand von {{ insert: param, _c967d323-8669-4e20-85a1-e75a467fc2a6 }} vor der ersten Verwendung testen.
+
+## Control guidance
+
+Durch eine Prüfung anhand von Akzeptanzkriterien wird sichergestellt, dass die erbrachten Dienstleistungen oder IT-Produkte den geforderten Beschaffungskriterien entsprechen. Die Akzeptanzkriterien können also den Beschaffungskriterien entsprechen oder deren Prüfung konkretisieren. Hierzu können verschiedene Methoden eingesetzt werden, etwa Stichproben, Sicherheitstests oder die Nachverfolgung der Lieferkette anhand von Seriennummern. Dabei besteht ein enger Zusammenhang zu den Praktiken Dienstleistersteuerung, sowie Änderungen und Tests.

@@ -1,1 +1,15 @@
-../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_d1295ff6-7958-42f2-9e5e-987b0ed117dc/_c17dd877-0922-4ca8-a38b-1d2f9ae04f0d.md
+---
+x-trestle-set-params:
+  _928df611-ed8f-4486-aa06-65aca532f99a:
+    values:
+---
+
+# _c17dd877-0922-4ca8-a38b-1d2f9ae04f0d - \[Überwachung von Aktivitäten\] Auslastung des Netzes
+
+## Control Statement
+
+Detektion für Netze SOLLTE die Auslastung des Netzes anhand von {{ insert: param, _928df611-ed8f-4486-aa06-65aca532f99a }} überwachen.
+
+## Control guidance
+
+Die Überwachung der Netzauslastung ermöglicht eine schnelle Reaktion bei Verfügbarkeitsproblemen. Wichtige Indikatoren sind Auslastung der verfügbaren Bandbreite, Netzlatenz und Packverluste. Unerwartet hoher Datenverkehr kann auch ein Indiz für einen unautorisierten Zugriff auf große Datenmengen sein. Zur Umsetzung ist es zweckmäßig zunächst Normwerte zu ermitteln (Baselining).

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_32e31c52-6cef-4f86-95e0-84cb877f558a/_90d55cb8-c0ff-4805-8b45-77aac247c786.md
+# _90d55cb8-c0ff-4805-8b45-77aac247c786 - \[Auswahl von Produkten und Dienstleistungen - Kündigung\] Löschung von Daten
+
+## Control Statement
+
+Beschaffungsmanagement für Dienstleistungen SOLLTE die Löschung aller beim Dienstleister vorhandenen Daten für den Fall einer Kündigung vereinbaren.
+
+## Control guidance
+
+Kündigung meint hier sowohl ordentliche als auch außerordentliche Kündigungen. Hierzu können z.B. die Rückgabe von Authentifizierungstoken oder Löschung aller Auftraggeberdaten nach Ablauf der gesetzlichen Aufbewahrungsfristen gehören. Relevant sind dabei neben Inhaltsdaten auch Metadaten, Lizenzen und weitere Zugriffsrechte.

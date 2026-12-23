@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_af61e9e7-80ee-4630-b603-c615c6a966ec/_86b2b22e-b2db-412b-947e-6c1a6132e656/_df054b8b-955d-42fa-9f35-111b4ac72e98.md
+# _df054b8b-955d-42fa-9f35-111b4ac72e98 - \[Ausnahmemanagement\] Dokumentation von Ausnahmen
+
+## Control Statement
+
+Umsetzung MUSS Ausnahmegenehmigungen mit Begründung dokumentieren.
+
+## Control guidance
+
+Um rechtlich bedeutsame Entscheidungen zur Informationsverarbeitung später nachvollziehen und ggf. anpassen zu können, ist eine Dokumentation dieser Entscheidungen wichtig. Die Dokumentation muss nicht separat von Geschäftsprozessen vorgenommen werden. Vielmehr ist es sogar empfehlenswert, Geschäftsprozesse und Entscheidungsdokumentation zu integrieren, z. B. in CMDBs, Aktenverzeichnissen, Commit-Messages oder Ticketsystemen. Hierbei sind auch die Anforderungen zur "Aufgabenzuweisung" und "Anweisung zur Einhaltung" zu berücksichtigen.

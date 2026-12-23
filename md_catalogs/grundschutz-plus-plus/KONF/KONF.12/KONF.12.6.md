@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_0588c1f1-d57a-4356-a14d-36bdf2f90b53/_1eb77ea1-1c97-4027-9098-a874951b0f47.md
+# _1eb77ea1-1c97-4027-9098-a874951b0f47 - \[Kontrollierte Datenverarbeitung\] Browser-Historie
+
+## Control Statement
+
+Konfiguration für Webbrowser KANN die dauerhafte Browser-Historie deaktivieren.
+
+## Control guidance
+
+Kann durch das Löschen der Historie beim Beenden oder durch Deaktivierung der Historie umgesetzt werden.

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_554ba2da-7317-4792-8548-141250039260/_04395293-6d5e-46e8-bc4b-d1ce49d08c7d/_fcba1d19-78ec-4d60-8760-f34c081c2386.md
+# _fcba1d19-78ec-4d60-8760-f34c081c2386 - \[Vorbereitung\] Folgenabschätzung
+
+## Control Statement
+
+Änderungen und Tests für Administrierende SOLLTE zu einer strukturierten Folgenabschätzung vor wesentlichen Änderungen anweisen.
+
+## Control guidance
+
+Sinnvoll ist es die Ausführlichkeit der Folgenabschätzung an Umfang und Reichweite der Änderungen, sowie dem Risikoprofil betroffener Assets zu orientieren: Empfehlenswert ist es die Änderungen je nach Abschätzung der Folgen in Klassen einzusortieren (z.B. Geringe Auswirkungen, Mittlere Auswirkungen, Hohe Auswirkungen) und die weitere Prüftiefe nach dieser Einstufung auszurichten.

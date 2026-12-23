@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_4958c54f-47a9-4f53-808d-77aca3ca70ef/_4fb02efc-1b80-497d-af10-77433319be96.md
+# _4fb02efc-1b80-497d-af10-77433319be96 - \[Kommunikation\] Externer Austausch zur Informationssicherheit
+
+## Control Statement
+
+Governance und Compliance SOLLTE einen externen Austausch zur Informationssicherheit verankern.
+
+## Control guidance
+
+Um auch andere Perspektiven wahrzunehmen und Eindrücke zu erhalten, findet ein externer Austausch statt. Hierzu können beispielsweise Branchenverbände, Fachforen oder andere Einrichtungen genutzt werden.

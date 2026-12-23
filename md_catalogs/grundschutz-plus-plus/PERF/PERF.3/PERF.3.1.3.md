@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_929c7c4f-efe1-4092-907e-ba1e767a1ac3/_fcc79624-9fa4-4e70-9ad8-89af7dfdc777/_9c848e6f-ba7e-49de-9655-e95c57acafa3.md
+# _9c848e6f-ba7e-49de-9655-e95c57acafa3 - \[Audits\] Auswahl des Auditteams
+
+## Control Statement
+
+Monitoring-Evaluation MUSS fachlich geeignete und unabhängige Auditoren zur Gewährleistung der Objektivität und Qualität der Audits anweisen.
+
+## Control guidance
+
+Bei der Auswahl von Auditoren ist zu empfehlen insbesondere Fachkompetenz, Unabhängigkeit und Erfahrung zu berücksichtigen. Das Team muss über technisches und organisatorisches Wissen, Kenntnisse relevanter Normen und gesetzliche Anforderungen sowie die Fähigkeit zur objektiven, methodischen Bewertung verfügen, ohne in die zu prüfenden Prozesse direkt involviert zu sein.

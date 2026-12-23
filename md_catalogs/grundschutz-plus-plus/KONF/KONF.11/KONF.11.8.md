@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_29f77df2-4ae6-4bdf-8d1a-41c7a6ca2710/_d3e4416f-e997-4aec-a45b-eade4316d896.md
+# _d3e4416f-e997-4aec-a45b-eade4316d896 - \[Vertrauensbeziehungen\] Verschlüsselung schützenswerter Daten (at-rest)
+
+## Control Statement
+
+Konfiguration für Anwendungen KANN schützenswerte Daten bei der Speicherung (at-rest) verschlüsseln.
+
+## Control guidance
+
+Hierbei ist insbesondere an Zugangsdaten zu denken. Die Anforderung ist auch dann erfüllt, wenn Daten statt einer Verschlüsselung mit Hash und Salt versehen sind. Zur Umsetzung siehe BSI TR-02102.

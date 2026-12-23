@@ -1,9 +1,1 @@
-# _8eb6cebe-6ea5-4f78-a9b3-ce5a29f3bcc7 - \[Management von Schwachstellen\] Integritätsprüfung von Patches
-
-## Control Statement
-
-Detektion SOLLTE Patches vor der Installation auf Integrität testen.
-
-## Control guidance
-
-Wenn Patches durch Fehler bei der Übertragung oder sogar bewusst von Angreifern verändert wurden, kann dies nach der Installation zu nicht behebbaren Fehlerzuständen oder zur Verbreitung von Schadcode führen. Kann durch einen Abgleich von Prüfsummen umgesetzt werden, z.B. durch automatisierte Installationsroutinen oder einen manuellen Abgleich mit der Herstellerwebseite.
+../../../../grundschutz-plus-plus/DET/DET.5/DET.5.10.2.md

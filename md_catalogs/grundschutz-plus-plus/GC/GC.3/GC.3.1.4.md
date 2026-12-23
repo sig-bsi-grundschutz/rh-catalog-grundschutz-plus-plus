@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_2889d7fd-4859-4352-9037-3d6a9ace7aa4/_6874056a-4f01-497d-8ef4-0411a55671e7.md
+# _6874056a-4f01-497d-8ef4-0411a55671e7 - \[Compliance-Management\] Prävention von Verstößen
+
+## Control Statement
+
+Governance und Compliance MUSS Verfahren zur Prävention gegen Verstöße verankern.
+
+## Control guidance
+
+Verfahren können z. B. zielgruppengerechte Schulungen der für die Umsetzung und Einhaltung zuständigen Personen, die Berücksichtigung der Compliance-Verpflichtungen bei Freigabe- und Testprozessen sowie die Förderung einer konstruktiven Fehlerkultur sein.

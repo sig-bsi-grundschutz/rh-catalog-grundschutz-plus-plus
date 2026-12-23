@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_cbe8a318-2d67-4edc-a3d6-b892498b111b/_a7d0e63e-e589-4587-bf0b-043e36515dac.md
+# _a7d0e63e-e589-4587-bf0b-043e36515dac - \[Schutz vor Elementarschäden\] Leckagesensor
+
+## Control Statement
+
+Gebäudemanagement für Standorte KANN Wassereinbrüche überwachen.
+
+## Control guidance
+
+Maßnahmen können z.B. Wassersensorstreifen unter Doppelböden sein, die SNMP-Traps an ein Building Management System (BMS) senden.

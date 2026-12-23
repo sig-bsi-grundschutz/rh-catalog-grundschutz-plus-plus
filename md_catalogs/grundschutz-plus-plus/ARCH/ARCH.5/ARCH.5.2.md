@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_8180b8ce-d57d-4a68-be79-76c647fc96f9/_b94287af-31a1-4500-a8da-89583fdaef92.md
+# _b94287af-31a1-4500-a8da-89583fdaef92 - \[Perimeterschutz\] Blockieren direkter öffentlicher Verbindungen
+
+## Control Statement
+
+Architektur für IT-Systeme SOLLTE direkte Verbindungen von diesen ins öffentliche Netz blockieren.
+
+## Control guidance
+
+Direkte Verbindungen sind hier alle Verbindungen, die nicht von der Filterung erfasst werden. Die Anforderung ist für Firewallsysteme umgesetzt, wenn deren eingehende Verbindungen ebenfalls vollständig gefiltert werden, bevor sie Daten an Systemschnittstellen senden können.

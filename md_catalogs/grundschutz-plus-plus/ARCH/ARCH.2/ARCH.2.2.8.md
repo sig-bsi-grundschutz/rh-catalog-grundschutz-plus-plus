@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_db326398-c2cb-479f-99c4-860cac44855b/_53ea67c4-1ee1-47f3-abc2-0f2462c57cd1.md
+# _53ea67c4-1ee1-47f3-abc2-0f2462c57cd1 - \[Netzdesign\] Segmentierung von Test und Betrieb
+
+## Control Statement
+
+Architektur für Netze SOLLTE Verbindungen zwischen Testumgebungen und Betrieb einschränken.
+
+## Control guidance
+
+Entwicklungs-, Staging- und Testumgebungen haben oft geringere Sicherheitsvorkehrungen als Produktivsysteme. Eine saubere Trennung zwischen Test- und Produktivumgebung verhindert Übergriffe auf das Produktivsystem und vermeidet Ressourcenkonflikte.

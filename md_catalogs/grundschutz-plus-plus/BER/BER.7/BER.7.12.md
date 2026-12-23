@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a0e4d959-6ed7-4c83-acf8-29901ad3ddf9/_4e4a2385-0cb0-4bb4-938f-a47b96b6f819.md
+# _4e4a2385-0cb0-4bb4-938f-a47b96b6f819 - \[Schlüsselmanagement\] Authentizität
+
+## Control Statement
+
+Berechtigung SOLLTE die Verifikation der Authentizität öffentlicher Schlüssel vor jeder Nutzung verankern.
+
+## Control guidance
+
+Für die Implementierung genügt es, wenn die eingesetzten IT-Produkte bereits so entwickelt oder beschafft worden sind, dass sie die Prüfung automatisiert durchführen.

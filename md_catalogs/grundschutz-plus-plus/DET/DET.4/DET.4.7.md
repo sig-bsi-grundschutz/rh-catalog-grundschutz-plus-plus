@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_d1295ff6-7958-42f2-9e5e-987b0ed117dc/_e0194ca3-39a2-4c07-9e7e-c4aad16597c6.md
+# _e0194ca3-39a2-4c07-9e7e-c4aad16597c6 - \[Überwachung von Aktivitäten\] Anomale Nutzung der Anwendung
+
+## Control Statement
+
+Detektion für Anwendungen KANN die Nutzung der Anwendung auf Anomalien überwachen.
+
+## Control guidance
+
+Beispiele sind massenhafte Downloads von Dateiservern oder Cloud-Diensten, Datenbankabfragen die eine ungewöhnlich hohe Menge von Daten oder Einträgen, die unerreichbar sein sollen, zurückliefern, oder automatische E-Mail-Weiterleitungen an externe Domains.

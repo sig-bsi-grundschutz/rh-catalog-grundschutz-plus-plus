@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_4b35f8c9-b6f8-490d-859a-056d56c8c538/_834c85a0-f793-4d6a-8eba-5f26f38979cd.md
+# _834c85a0-f793-4d6a-8eba-5f26f38979cd - \[Stakeholder\] Analyse der externen interessierten Parteien
+
+## Control Statement
+
+Governance und Compliance MUSS alle externen interessierten Parteien sowie ihre Bedürfnisse und Erwartungen an das Informationssicherheitsmanagement der Institution analysieren.
+
+## Control guidance
+
+Alle relevanten externen interessierten Parteien werden ermittelt. Die externen interessierten Parteien umfassen beispielsweise: Gesetzgeber, Aufsichtsbehörden, Kunden, Dienstleister, Gesellschaft/Öffentlichkeit. Die Relevanz und Priorität der identifizierten Anforderungen werden bewertet und auf Grundlage dessen wird in Abstimmung mit der Institutionsleitung festgelegt, welche dieser Anforderungen als verbindliche Verpflichtungen in das ISMS aufgenommen werden.

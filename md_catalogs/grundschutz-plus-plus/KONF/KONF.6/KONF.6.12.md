@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_2bad4a78-2487-4d7d-838b-8a47addae235/_862961f1-924d-4557-9f81-e31730162561.md
+# _862961f1-924d-4557-9f81-e31730162561 - \[Rollen und Berechtigungen\] Konferenzmoderation
+
+## Control Statement
+
+Konfiguration für VK-Anwendungen SOLLTE bei öffentlichen Konferenzschaltungen eine Konferenzmoderation aktivieren.
+
+## Control guidance
+
+Bei Konferenzen kann es vorkommen, dass ungewollt Teilnehmende zu hören sind. Dies kann versehentlich geschehen oder im Rahmen eines Angriffes.

@@ -1,1 +1,9 @@
-../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_f05e8f6f-a5f0-41b9-9a37-f859152401aa/_37f932b2-e132-4bf0-b8c3-eed73eadc680.md
+# _37f932b2-e132-4bf0-b8c3-eed73eadc680 - \[Ausfallsicherheit\] Redundanz im Kernnetz
+
+## Control Statement
+
+Architektur für Netze SOLLTE für das Kernnetz redundante Netzkomponenten installieren.
+
+## Control guidance
+
+Ziel hierbei ist es, dass beim Ausfall eines Systems oder einer Systemkomponente die Netzanbindung stets weiterhin funktionsfähig bleibt (Single-Point-of-Failure).
