@@ -1,9 +1,1 @@
-# BES.4.6.3 - \[Auswahl von Produkten und Dienstleistungen\] Manipulationsschutz
-
-## Control Statement
-
-Beschaffungsmanagement für IT-Produkte KANN Schutzmechanismen gegen Manipulationen auf dem Lieferweg vereinbaren.
-
-## Control guidance
-
-Bei physischen Produkten können hierfür Siegel oder schwer fälschbare Kennzeichnungen verwendet werden, während bei Software und Daten kryptographische Prüfsummen oder digitale Signaturen eingesetzt werden können.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_96adc7ae-935e-4dae-83ab-07521980bc56/_4e08941c-a1c7-4718-934f-c1e8c3e17864.md

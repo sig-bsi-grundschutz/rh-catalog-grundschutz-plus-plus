@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  not.4.3-prm1:
-    values:
----
-
-# NOT.4.3 - \[Datensicherung\] Sicherung der Anwendung
-
-## Control Statement
-
-Notfallplanung für Anwendungen SOLLTE deren Datensicherung {{ insert: param, not.4.3-prm1 }} ausführen.
-
-## Control guidance
-
-Hierzu können z.B. sowohl die Daten einer Backend-Datenbank, als auch Konfigurationsdateien oder Sicherheitseinstellungen gehören. Bei einer Verzeichnisdatenbank z.B. sind typischerweise sowohl die eigentlichen Verzeichniseinträge wie Benutzer & Gruppenzugehörigkeiten, als auch Metadaten wie Benutzerattribute, Gruppenrichtlinien und Informationen zur Integration von Drittdiensten erforderlich, um die Verzeichnisdatenbank funktionsfähig wiederherzustellen.
+../../../.by-id/grundschutz-plus-plus/_723219b0-d58a-432d-bce2-2bf16c5874ae/_1078068d-5241-4138-a16e-22d9c44330fc/_dcfb7d28-71df-45f4-ada5-a284415e8c90.md

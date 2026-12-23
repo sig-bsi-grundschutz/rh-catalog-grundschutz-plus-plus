@@ -1,9 +1,1 @@
-# STM.4.1 - \[Risiko\] Durchführung der Risikobetrachtung
-
-## Control Statement
-
-Strukturmodellierung MUSS eine Risikobetrachtung bei durch die GS++-Methodik festgeleger Notwendigkeit ausführen.
-
-## Control guidance
-
-Diese Anforderung beschreibt Szenarien, die einen Aussprung in eine separate Risikobetrachtung erfordern. Eine Risikobetrachtung ist insbesondere notwendig bei Geschäftsprozessen oder Assets mit hohem Schutzbedarf, bei Herabstufung des Sicherheitsniveaus (von erhöht auf normal- SdT) oder bei Nicht-Umsetzung von Anforderungen. Zuletzt ist eine Risikobetrachtung zur Ergänzung des Anforderungspakets z.B. bei Assets ohne passende Anforderungen im GS++ erforderlich.
+../../../.by-id/grundschutz-plus-plus/_deba3c17-15a1-450e-84a9-129ac73b0b84/_445aa56d-d617-5ee0-8d73-f2c40d3b5037/_42cc5d6f-e4f8-4247-a8fa-f90988af02cb.md

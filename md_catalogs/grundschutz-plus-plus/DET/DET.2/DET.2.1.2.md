@@ -1,9 +1,1 @@
-# DET.2.1.2 - \[Meldung von Ereignissen\] Meldeformulare
-
-## Control Statement
-
-Detektion SOLLTE Meldeformulare für Vorfallsmeldungen installieren.
-
-## Control guidance
-
-Die Angabe des Meldezeitpunktes oder der Name des Meldenden, kann auch durch ein Formular automatisch ausgefüllt werden.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_81dbe58a-e702-4407-970c-7a07d9e48b0a/_d6a025c2-5cca-49d0-ab04-54cd419e147e.md

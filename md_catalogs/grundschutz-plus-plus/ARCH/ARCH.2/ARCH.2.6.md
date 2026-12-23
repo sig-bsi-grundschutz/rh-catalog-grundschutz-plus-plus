@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  arch.2.6-prm1:
-    values:
----
-
-# ARCH.2.6 - \[Netzdesign\] Topologieüberwachung
-
-## Control Statement
-
-Architektur für Netze SOLLTE die Einhaltung der Netzarchitektur {{ insert: param, arch.2.6-prm1 }} überprüfen.
-
-## Control guidance
-
-Unbeabsichtigte Netzverbindungen können z.B. über falsch gesteckte Kabel, WLAN auf Clients oder Modems im öffentlichen Telefonnetz (PSTN) an einer TK-Anlage entstehen. Die Anforderung kann durch Netzscans, Software zur Topologieüberwachung oder Protokollanalyse umgesetzt werden. Hierbei sind auch virtualisierte Systeme auf VM-Hosts zu berücksichtigen.
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_db326398-c2cb-479f-99c4-860cac44855b/_f97736f7-f2c7-4366-a996-7e28512972de.md

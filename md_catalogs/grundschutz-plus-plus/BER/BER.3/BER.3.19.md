@@ -1,9 +1,1 @@
-# BER.3.19 - \[Zugangskonten\] Gruppenkonten - Passwortwechsel bei Weggang
-
-## Control Statement
-
-Berechtigung SOLLTE für Gruppenkonten die Änderung von Zugangsdaten bei Weggang von Nutzenden ausführen.
-
-## Control guidance
-
-Gruppenkonten werden von mehreren Nutzenden (z.B. Schichtdienst) verwendet. Verlassen Nutzende die Institution oder Wechseln das Tätigkeitsfeld und das Passwort des Gruppenkontos wird nicht gewechselt, so besteht die Gefahr, dass das Gruppenkonto unberechtigt verwendet wird.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_2d8f7753-5bd5-42d3-8e26-1ef4582da9ea/_7cd7ca02-458d-4348-ae2f-0b096d4078e3.md

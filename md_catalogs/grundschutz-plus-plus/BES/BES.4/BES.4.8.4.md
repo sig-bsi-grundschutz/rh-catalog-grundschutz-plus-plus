@@ -1,9 +1,1 @@
-# BES.4.8.4 - \[Auswahl von Produkten und Dienstleistungen\] Offenlegung der Risikoanalyse
-
-## Control Statement
-
-Beschaffungsmanagement für Outsourcing KANN eine Offenlegung der Risikoanalyse aus dem ISMS des Dienstleisters, soweit eine Risikoanalyse nach IT-Grundschutz-Vorgehensweise notwendig ist, vereinbaren.
-
-## Control guidance
-
-Eine Offenlegung ist hierzu nur erforderlich, soweit die Informationen für die Risikoanalyse des Auftraggebers erforderlich sind.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_96adc7ae-935e-4dae-83ab-07521980bc56/_ff58fdb4-bc6e-42fc-9e28-eb89a32bc656.md

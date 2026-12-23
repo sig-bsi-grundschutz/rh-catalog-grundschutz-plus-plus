@@ -1,9 +1,1 @@
-# ARCH.2.2.4 - \[Netzdesign\] VoIP-Netz
-
-## Control Statement
-
-Architektur für Netze KANN Verbindungen zwischen Daten- und VoIP-Systemen einschränken.
-
-## Control guidance
-
-Werden sowohl Telefonie als auch andere Daten über dasselbe Netz geführt, so könnte dies bei einem Netzausfall dazu führen, dass keine Kommunikation mehr möglich ist, auch nicht zur Meldung oder Behebung der Störung. Die Wahrscheinlichkeit kann durch getrennt betriebene Voice- und Datennetze verringert werden. Für weitere Details siehe „Kompendium für organisationsinterne Telekommunikationssysteme mit erhöhtem Schutzbedarf".
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_db326398-c2cb-479f-99c4-860cac44855b/_02cac8a8-60e3-481d-96bf-3fa484afea78.md

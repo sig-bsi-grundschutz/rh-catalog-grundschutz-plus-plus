@@ -1,9 +1,1 @@
-# BER.5.9 - \[Umgang mit Authentisierungsmitteln\] Mehr-Faktor-Authentisierung für weitreichende Berechtigungen
-
-## Control Statement
-
-Berechtigung SOLLTE Mehr-Faktor-Authentisierung für weitreichende Berechtigungen aktivieren.
-
-## Control guidance
-
-Eine Mehr-Faktor-Authentifizierung bei Zugängen mit weitreichenden Berechtigungen, z.B. Administrationskonten, die Zugriff auf wichtige Server wie den Verzeichnisdienst, das MDM, EDR oder DNS haben, erschwert den unberechtigten Zugang zu diesen Zugängen. Auch der Zugriff auch besonders sensible Daten kann eine weitreichende Berechtigung sein.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_c23d7619-f0b2-49ef-92e8-4d5c5b62ead3/_55b70084-f446-42af-908b-0f514a72f380.md

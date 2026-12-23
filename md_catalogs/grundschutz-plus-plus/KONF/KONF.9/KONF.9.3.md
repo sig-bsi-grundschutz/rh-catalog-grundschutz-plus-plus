@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  konf.9.3-prm1:
-    values:
----
-
-# KONF.9.3 - \[Verfügbarkeit von Ressourcen\] Alternative Komponenten für kritische Funktionen
-
-## Control Statement
-
-Konfiguration für IT-Systeme KANN alternative Komponenten für {{ insert: param, konf.9.3-prm1 }} installieren.
-
-## Control guidance
-
-Beispiele sind redundante Stromnetzteile, Ethernet-Anschlüsse oder eine Mobilfunkanbindung als Ausfallsicherheit für die kabelgebundene Netzanbindung.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_100e91f0-6096-4663-98e5-1667ca9c2849/_bd64ca41-01df-48ba-85ea-3241017cf750.md

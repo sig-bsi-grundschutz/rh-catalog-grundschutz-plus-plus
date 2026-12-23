@@ -1,9 +1,1 @@
-# DEV.3.1 - \[Softwareentwicklung - Härtung\] Replay-Angriffe
-
-## Control Statement
-
-Entwicklung für Anwendungen SOLLTE Replay-Angriffe blockieren.
-
-## Control guidance
-
-Wenn die Anwendung Anfragen von anderen Anwendungen oder IT-Systemen entgegennimmt (z.B. per API), dann besteht die Gefahr, dass Angreifer eine vorherige Anfrage erneut verwenden um unbefugt Zugang zu erhalten. Maßnahmen können sein: (1) Identifikatoren, die nur einmal gültig sind (Nonce, Sequenznummern), (2) kryptographische Mechanismen wie MAC und Digitale Signaturen, Challenge-Response-Authentifizierung, OTP.
+../../../.by-id/grundschutz-plus-plus/_108b65aa-5964-49d7-b9eb-dc8946a923ca/_dad9060e-baa4-4044-9ec0-796714c4fbd5/_2eeb41fa-2354-4ea3-a641-c7e5a33a3087.md

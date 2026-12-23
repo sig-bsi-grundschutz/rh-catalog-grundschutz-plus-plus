@@ -1,9 +1,1 @@
-# BER.2.4 - \[Identitätsmanagement\] Protokollierung von Stammdatenänderungen
-
-## Control Statement
-
-Berechtigung SOLLTE Änderungen von Identitäts-Stammdaten protokollieren.
-
-## Control guidance
-
-Zu einem Ereignisprotokoll gehört der Zeitpunkt, das Zugangskonto, sowie welche Änderungen vorgenommen wurden.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_9a76360d-4c4c-4dd5-b783-ca4dc610de34/_7bba1e58-63d0-4588-81dc-f87c512e7e82.md

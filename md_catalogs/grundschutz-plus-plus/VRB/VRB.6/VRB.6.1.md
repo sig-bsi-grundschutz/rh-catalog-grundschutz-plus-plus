@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  vrb.6.1-prm1:
-    values:
----
-
-# VRB.6.1 - \[Wirksamkeitsprüfung\] Überprüfung der erreichten Verbesserung
-
-## Control Statement
-
-Verbesserung MUSS die Wirksamkeit der umgesetzten Korrektur- und Verbesserungsmaßnahmen {{ insert: param, vrb.6.1-prm1 }} testen.
-
-## Control guidance
-
-Die Wirksamkeitsprüfung stellt sicher, dass der kontinuierliche Verbesserungsprozess zu messbaren und nachhaltigen Fortschritten führt. Sie schaffen Transparenz über den aktuellen Status und unterstützen die Institution dabei, ihre Ressourcen optimal einzusetzen und den Erfolg ihrer Verbesserungsbemühungen zu demonstrieren.
+../../../.by-id/grundschutz-plus-plus/_662fb453-caf1-4e01-8152-b88027b71438/_3e413493-ecda-446c-9ed8-77825995aaeb/_89d9eada-bcdb-4b47-a3de-b26e22cca2a4.md

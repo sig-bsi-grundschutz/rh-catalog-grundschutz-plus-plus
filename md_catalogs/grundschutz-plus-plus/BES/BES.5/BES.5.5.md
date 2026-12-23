@@ -1,9 +1,1 @@
-# BES.5.5 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Nutzungsregelungen
-
-## Control Statement
-
-Beschaffungsmanagement für Dienstleistungen SOLLTE Regelungen zur Nutzung der Daten und damit verbundenen Assets vereinbaren.
-
-## Control guidance
-
-Hierzu zählen z.B. Zugriffsregelungen und Regelungen darüber unter welchen Bedingungen (Ort, Zeit, etc.) Daten genutzt werden dürfen. Darüber hinaus gehören auch Regelungen dazu, wann eine Nutzung aus Sicht der Institution explizit nicht akzeptabel ist.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_70b4f78c-736e-4e2b-b2bf-367e4b41590d/_cc1f6483-3c4d-4258-8f4c-f1d4dbff69c8.md

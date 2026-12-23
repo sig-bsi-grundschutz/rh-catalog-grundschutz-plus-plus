@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  pers.4.1-prm1:
-    values:
----
-
-# PERS.4.1 - \[Personalentwicklung\] Qualifikationsbedarf
-
-## Control Statement
-
-Personal für Mitarbeitende SOLLTE den Bedarf an Qualifikationsmaßnahmen anhand der Aufgaben {{ insert: param, pers.4.1-prm1 }} überprüfen.
-
-## Control guidance
-
-Qualifikationsmaßnahmen sind z.B. Zertifizierte Weiterbildungen, interne Schulungen oder universitäre Kurse. Prüfen Sie den Bedarf anhand der Aufgaben der Mitarbeitenden und berücksichtigen Sie dabei die in den Geschäftsprozessen verwendeten IT-Produkte. Zweckmäßig ist es hierzu in jedem Team einen Jahresplan zur Teilnahme an Qualifikationsmaßnahmen zu erstellen.
+../../../.by-id/grundschutz-plus-plus/_8c802b3e-567c-4dd2-a7d0-c915659deb57/_b464c9dc-72d9-42a2-bdd6-207717685de7/_9c551357-437f-4662-a8b5-0fac98831755.md

@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  ums.1.1-prm1:
-    values:
----
-
-# UMS.1.1 - \[Umsetzungsstatus\] Ermittlung des Umsetzungsstatus
-
-## Control Statement
-
-Umsetzung MUSS den Umsetzungsstatus der Anforderungen im Anforderungspaket vollständig {{ insert: param, ums.1.1-prm1 }} überprüfen.
-
-## Control guidance
-
-Der Umsetzungsstatus einer Anforderung kann grundsätzlich nur „umgesetzt“ („ja“) oder „nicht umgesetzt“ („nein“) sein. Eine Anforderung gilt nur dann als umgesetzt, wenn sie selbst sowie alle in Abhängigkeit stehenden Anforderungen umgesetzt sind.
+../../../.by-id/grundschutz-plus-plus/_af61e9e7-80ee-4630-b603-c615c6a966ec/_6f601170-b962-46c9-9924-8ab879831057/_e2c90fc0-e6e5-4a89-8099-39360b6e8eb9.md

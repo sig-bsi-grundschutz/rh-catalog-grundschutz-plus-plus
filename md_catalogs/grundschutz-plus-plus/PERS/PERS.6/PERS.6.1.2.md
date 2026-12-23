@@ -1,9 +1,1 @@
-# PERS.6.1.2 - \[Weggang von Mitarbeitenden\] Neubesetzung
-
-## Control Statement
-
-Personal für Mitarbeitende SOLLTE bei Weggang frei gewordene Zuständigkeiten zuweisen.
-
-## Control guidance
-
-Stellen Sie sicher, dass durch den Weggang von Mitarbeitenden keine Aufgaben des ISMS verwaisen – auch nicht bis zu einer geplanten Neueinstellung. Ordnen Sie stattdessen die Zuständigkeit für die Aufgaben/Rollenunverzüglich bestehendem Personal zu. Achten Sie dabei auch darauf, dass die festgelegten Rollentrennungen dabei nicht aufgehoben, bzw. durchbrochen werden. Um eine kontinuierliche Bearbeitung von Aufgaben sicherzustellen, ist eine Übergabe sinnvoll.
+../../../.by-id/grundschutz-plus-plus/_8c802b3e-567c-4dd2-a7d0-c915659deb57/_49a39d78-bee2-4cef-bb4f-c77da99b8467/_8c13947a-ea68-496e-8cdb-c5b807739cc2.md

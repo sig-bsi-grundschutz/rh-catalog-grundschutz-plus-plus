@@ -1,9 +1,1 @@
-# ARCH.8.3 - \[Ausfallsicherheit\] Redundante Server
-
-## Control Statement
-
-Architektur für Anwendungen KANN für die Funktionsfähigkeit der Anwendung erforderliche Hostsysteme redundant installieren.
-
-## Control guidance
-
-Redundanz ist gegeben, wenn sowohl das System als auch seine Netzanbindung redundant vorhanden sind. Das System selbst ist nur redundant, wenn auch seine Datenspeicher und Stromversorgung redundant ausgelegt sind. Automatische Umschaltung meint das Failover. Die Anforderung kann durch netzbasierte Load Balancer oder serverseitige automatisch Umschaltung umgesetzt werden (z.B. durch Hello-Pakete).
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_f05e8f6f-a5f0-41b9-9a37-f859152401aa/_d1a0c0ac-dc2e-4d90-b67d-b76eec256915.md

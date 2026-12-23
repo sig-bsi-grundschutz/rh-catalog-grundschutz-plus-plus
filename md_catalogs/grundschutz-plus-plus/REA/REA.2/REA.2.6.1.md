@@ -1,5 +1,1 @@
-# REA.2.6.1 - \[Reaktion\] Dokumentation des Vorgehens
-
-## Control Statement
-
-Sicherheitsvorfallsbehandlung SOLLTE die zur Behandlung durchgeführten Tätigkeiten dokumentieren.
+../../../.by-id/grundschutz-plus-plus/_28b2c88b-1a2a-4f9f-81c0-5d46b50c8f04/_30760622-d505-4b78-a59c-4acdee3c4a6b/_0dec7e28-dd82-46b2-9128-f520d7d24c3c.md

@@ -1,9 +1,1 @@
-# GC.3.1.2 - \[Compliance-Management\] Anhörung zuständiger Stellen
-
-## Control Statement
-
-Governance und Compliance SOLLTE für die Einhaltung gesetzlicher Verpflichtungen in der Informationsverarbeitung zuständige Stellen in der Institution anhören.
-
-## Control guidance
-
-Für die Einhaltung gesetzlicher Verpflichtungen in der Informationsverarbeitung zuständige Stellen in der Institution wurden bei der Dokumentation der Compliance-Verpflichtungen angehört. Hierunter können z. B. Rechtsabteilung, Datenschutzbeauftragte, Brandschutzbeauftragte oder Fachverantwortliche bei branchenspezifischen Vorschriften fallen.
+../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_2889d7fd-4859-4352-9037-3d6a9ace7aa4/_3d677306-5748-405a-b5f3-cdc2939e7d14.md

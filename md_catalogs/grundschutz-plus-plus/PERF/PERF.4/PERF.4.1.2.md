@@ -1,9 +1,1 @@
-# PERF.4.1.2 - \[Managementbewertungen\] Geänderte Rahmenbedingungen
-
-## Control Statement
-
-Monitoring-Evaluation SOLLTE veränderte Rahmenbedingungen mit Auswirkungen auf das Informationssicherheitsmanagement als Ergebnis der Überprüfung in einem Managementbericht dokumentieren.
-
-## Control guidance
-
-Die Ergebnisse der Überprüfung der Rahmenbedingungen – wie rechtliche, organisatorische, technische oder wirtschaftliche Veränderungen – müssen systematisch erfasst und auf ihre Auswirkungen auf das ISMS bewertet werden. Relevante Änderungen sind in der Managementbewertung einzubeziehen, da sie Einfluss auf die Risikobetrachtung und erforderliche Anforderungen bzw. Sicherheitsmaßnahmen haben können. Die Ergebnisse dieser Überprüfungen basieren auf den vorab erstellten Auditberichten sowie der geforderten Eignungsprüfung.
+../../../.by-id/grundschutz-plus-plus/_929c7c4f-efe1-4092-907e-ba1e767a1ac3/_b285951e-ef2e-4a4c-987b-a68d08c5ca46/_a45c5319-e786-4c30-868e-84416d2f0fe4.md

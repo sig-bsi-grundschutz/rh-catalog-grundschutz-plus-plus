@@ -1,9 +1,1 @@
-# BES.5.10.5 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Konsequenzen bei Verstößen
-
-## Control Statement
-
-Beschaffungsmanagement für Einkäufe KANN Abhilfemaßnahmen für den Fall von Verstößen durch den Lieferanten vereinbaren.
-
-## Control guidance
-
-Hierzu können Abhilfemaßnahmen wie die Abschaltung angreifbarer Systeme, die Information betroffener Personen sowie Entschädigungen für die betroffene Institution oder betroffene Dritte in einer festgelegten Höhe gehören.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_70b4f78c-736e-4e2b-b2bf-367e4b41590d/_119a13e9-ea12-41a3-a974-2d1cba295fb8.md

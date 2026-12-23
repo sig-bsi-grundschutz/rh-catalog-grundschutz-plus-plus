@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  det.4.9-prm1:
-    values:
----
-
-# DET.4.9 - \[Überwachung von Aktivitäten\] Manipulations-Checkup
-
-## Control Statement
-
-Detektion für IT-Systeme KANN das System auf Manipulationsversuche {{ insert: param, det.4.9-prm1 }} überprüfen.
-
-## Control guidance
-
-Falls Systeme einem erhöhten Manipulationsrisiko ausgesetzt sind (z.B. wegen öffentlicher Aufstellung), die Vertraulichkeit oder Integrität des Systems oder damit verbundener Daten oder Netze jedoch nicht vernachlässigenswert ist, so ist eine regelmäßige Überprüfung auf Manipulationen empfehlenswert. Hierfür können Gerätesiegel verwendet werden. Maßnahmen bei Feststellung einer Manipulation können z.B. das Zurücksetzen auf den Werkszustand oder die Aussonderung sein.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_d1295ff6-7958-42f2-9e5e-987b0ed117dc/_25f3ecb6-15f9-483f-a195-a976e36e89b8.md

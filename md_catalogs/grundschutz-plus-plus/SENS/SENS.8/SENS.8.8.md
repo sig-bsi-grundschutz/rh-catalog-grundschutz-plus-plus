@@ -1,9 +1,1 @@
-# SENS.8.8 - \[Physische Sicherheit\] Verwahrung Intern
-
-## Control Statement
-
-Sensibilisierung für Nutzende von Räumen SOLLTE zur sicheren Verwahrung von IT-Systemen und Datenträgern sensibilisieren.
-
-## Control guidance
-
-Herumliegende vertrauliche Dokumente und Datenträger sind ein leichtes Ziel für Diebe und können versehentlich verloren gehen. Hiergegen hilft die Verwahrung in einem verschlossenen Schrank oder anderweitig entsprechend geschützt. Dies ist besonders wichtig in Räumlichkeiten, welche oft zusammen mit oder ausschließlich von externen Personen genutzt werden, z.B. Konferenz- oder Veranstaltungsräume.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_7b79ab25-2173-4657-8ed3-c4b17a664931/_a5504b88-679b-418b-ab9e-5741317f29ff.md

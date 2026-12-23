@@ -1,9 +1,1 @@
-# GEB.10.2.5 - \[Schutz vor Elementarschäden\] Brandmeldeanlagen
-
-## Control Statement
-
-Gebäudemanagement für Standorte SOLLTE das Entstehen von Bränden überwachen.
-
-## Control guidance
-
-Die Umsetzung kann durch Brandmeldezentralen oder dezentrale Brandmeldealarmierung erfolgen, siehe DIN EN 54 und DIN VDE 0833-2.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_cbe8a318-2d67-4edc-a3d6-b892498b111b/_92dfd98d-40ed-4854-a3d8-00a84fe77cec.md

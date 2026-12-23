@@ -1,9 +1,1 @@
-# BES.2.1.1 - \[Bedarfserfassung\] Verwendungszweck
-
-## Control Statement
-
-Beschaffungsmanagement für IT-Produkte SOLLTE den Verwendungszweck dokumentieren.
-
-## Control guidance
-
-Relevant kann hierbei beispielsweise sein, ob es verschiedene Einsatzszenarien (z.B. Innen- und Außendienst) gibt.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_47a13147-f7c8-47cf-ab97-1ba09b52a759/_419911b0-2fc0-4f2c-898d-062b9466c35d.md

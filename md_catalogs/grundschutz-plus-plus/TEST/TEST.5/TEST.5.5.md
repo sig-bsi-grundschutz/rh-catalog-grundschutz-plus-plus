@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  test.5.5-prm1:
-    values:
----
-
-# TEST.5.5 - \[Bereitstellung\] Rückblick
-
-## Control Statement
-
-Änderungen und Tests SOLLTE die Erreichung der Bereitstellungsziele {{ insert: param, test.5.5-prm1 }} überprüfen.
-
-## Control guidance
-
-Ein effektiver Änderungsmanagementprozess profitiert von systematischen Überprüfungen nach der Implementierung. Dabei wird bewertet, ob die definierten Bereitstellungsziele tatsächlich erreicht wurden und ob Änderungen unbeabsichtigte Auswirkungen auf Sicherheit, Stabilität oder Verfügbarkeit hatten. Die gewonnenen Erkenntnisse können genutzt werden, um zukünftige Änderungen gezielter zu planen und Risiken zu reduzieren.
+../../../.by-id/grundschutz-plus-plus/_554ba2da-7317-4792-8548-141250039260/_5dbf36bf-6942-4d96-8337-0b9f93dff9bf/_3e647e0e-ec8e-4ca5-8474-c511b25e53af.md

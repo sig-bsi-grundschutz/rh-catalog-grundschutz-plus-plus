@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  geb.9.2-prm1:
-    values:
----
-
-# GEB.9.2 - \[Versorgungseinrichtungen\] Lasttest
-
-## Control Statement
-
-Gebäudemanagement für Standorte KANN die Belastbarkeit der Stromversorgung {{ insert: param, geb.9.2-prm1 }} überprüfen.
-
-## Control guidance
-
-Die Maßnahmen richten sich nach den geltenden Anforderungen an die Stromversorgung. Beispiele sind ein monatlicher USV-Selbsttest oder ein halbjährlicher Volllastbetrieb des Generators für mindestens 30 Minuten.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_846b6374-b374-4f2f-8088-84695b2bcb05/_56b79b13-09ed-4d7a-adea-bc8cb2cf97dd.md

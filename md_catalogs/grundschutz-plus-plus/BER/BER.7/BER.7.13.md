@@ -1,9 +1,1 @@
-# BER.7.13 - \[Schlüsselmanagement\] Gültigkeit
-
-## Control Statement
-
-Berechtigung SOLLTE die Verifikation der Gültigkeit des Schlüssels vor jeder Nutzung verankern.
-
-## Control guidance
-
-Die Gültigkeit ergibt sich aus Nutzungszeit und Revocation-Status. Für die Implementierung genügt es, wenn die eingesetzten IT-Produkte bereits so entwickelt oder beschafft worden sind, dass sie die Prüfung automatisiert durchführen.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a0e4d959-6ed7-4c83-acf8-29901ad3ddf9/_792bc79a-4114-461d-bc6e-3e16ee8069c4.md

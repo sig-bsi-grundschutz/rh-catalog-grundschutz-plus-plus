@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  det.4.12-prm1:
-    values:
----
-
-# DET.4.12 - \[Überwachung von Aktivitäten\] Monitoring der Netzverfügbarkeit
-
-## Control Statement
-
-Detektion für Netze SOLLTE die Verfügbarkeit des Netzes anhand von {{ insert: param, det.4.12-prm1 }} überwachen.
-
-## Control guidance
-
-Die Verfügbarkeit von Netzen, insbesondere des Internetanschlusses, sowie im Kern- und Verteilernetz, ist von zentraler Bedeutung für die Verfügbarkeit von IT-Infrastrukturen. Ein Monitoring ermöglicht es dem Betriebspersonal, bei Netzproblemen reagieren zu können, bevor Beschwerden von Nutzenden aufkommen. Kann durch Hello-Packete von Netzkomponenten oder die Erreichbarkeit von Diensten über das Netz umgesetzt werden.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_d1295ff6-7958-42f2-9e5e-987b0ed117dc/_e6cf2c48-c49f-4c10-9cca-252d903b0979.md

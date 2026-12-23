@@ -1,9 +1,1 @@
-# BER.2.1 - \[Identitätsmanagement\] Person-Identität
-
-## Control Statement
-
-Berechtigung SOLLTE eine eindeutige Identität zu genau einer natürlichen Person oder einem IT-System zuweisen.
-
-## Control guidance
-
-Hier wird eine Identität ("muellera") genau einer natürlichen Person ("Andrea Müller") zugewiesen, oder einem IT-System ("pc02348" zu "pc02348.our.domain").
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_9a76360d-4c4c-4dd5-b783-ca4dc610de34/_f8cb577c-7999-4837-b983-f96e4f33b1b2.md

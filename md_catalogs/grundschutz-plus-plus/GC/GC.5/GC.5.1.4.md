@@ -1,9 +1,1 @@
-# GC.5.1.4 - \[Informationssicherheitsleitlinie\] Freigabe der Sicherheitsleitlinie
-
-## Control Statement
-
-Governance und Compliance MUSS die festgelegte Sicherheitsleitlinie durch die Institutionsleitung autorisieren.
-
-## Control guidance
-
-Diese Autorisierung muss dokumentiert werden.
+../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_330c95ba-022d-4de5-91f6-58557e18a660/_230dbdf5-8328-4629-8734-1b2f4288d5eb.md

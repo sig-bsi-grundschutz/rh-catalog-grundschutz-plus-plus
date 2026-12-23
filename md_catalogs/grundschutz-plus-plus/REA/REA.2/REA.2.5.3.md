@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  rea.2.5.3-prm1:
-    values:
----
-
-# REA.2.5.3 - \[Reaktion\] Forensik-Dienstleister
-
-## Control Statement
-
-Sicherheitsvorfallsbehandlung KANN die Bereitschaft eines Forensik-Dienstleisters binnen {{ insert: param, rea.2.5.3-prm1 }} vereinbaren.
-
-## Control guidance
-
-Um im Ernstfall eine schnelle Untersuchung von Sicherheitsvorfällen zu ermöglichen, kann die Institution bereits unabhängig von einem Vorfall einen Vertrag mit einem qualifizierten Forensik-Dienstleister abschließen. Die Anforderung ist erst umgesetzt, wenn der Dienstleister für den Ernstfall eine Erstreaktion innerhalb einer bestimmten Frist garantiert. Die Untersuchung aller Ergebnisse kann die Frist überschreiten.
+../../../.by-id/grundschutz-plus-plus/_28b2c88b-1a2a-4f9f-81c0-5d46b50c8f04/_30760622-d505-4b78-a59c-4acdee3c4a6b/_ef31b4b8-5e5d-46fc-9baa-237808678a6d.md

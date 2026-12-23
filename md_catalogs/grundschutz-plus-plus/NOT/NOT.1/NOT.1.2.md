@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  not.1.2-prm1:
-    values:
----
-
-# NOT.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
-
-## Control Statement
-
-Notfallplanung MUSS die Verfahren und Regelungen {{ insert: param, not.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
-
-## Control guidance
-
-Eine geplante der etablierten Verfahren und Regelungen dient dazu festzustellen, ob diese noch wirksam, effizient und an die aktuellen Gegebenheiten angepasst sind. Eine anlassbezogene Überprüfung wird durch spezifische Ereignisse ausgelöst, wie etwa einen schwerwiegenden Sicherheitsvorfall, eine strategische Neuausrichtung der IT oder neue gesetzliche Anforderungen. Der Zweck dieser Anforderung ist es, die kontinuierliche Verbesserung und Anpassungsfähigkeit des Prozesses sicherzustellen, da veraltete Regelungen neuen technologischen Entwicklungen oder Bedrohungen nicht mehr gerecht werden könnten; ein vor Jahren für monolithische Anwendungen konzipierter Prozess ist beispielsweise für agile Entwicklungsmethoden oder Microservice-Architekturen ungeeignet. Die regelmäßige Überprüfung kann die Effektivität des Sicherheitsmanagements langfristig aufrechterhalten und die Resilienz der Institution stärken.
+../../../.by-id/grundschutz-plus-plus/_723219b0-d58a-432d-bce2-2bf16c5874ae/_83ec21bd-b968-581a-905d-8267c947945e/_e7154319-da30-43a0-8b6c-754a1c6c54e3.md

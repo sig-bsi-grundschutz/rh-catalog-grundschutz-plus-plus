@@ -1,9 +1,1 @@
-# BES.7.3 - \[Abnahme\] Anhörung Prozessbeteiligter
-
-## Control Statement
-
-Beschaffungsmanagement für Outsourcing SOLLTE alle am ausgelagerten Prozess beteiligten Mitarbeiter oder Rollen anhören.
-
-## Control guidance
-
-Je nach Prozess können hierzu z.B. IT-Betriebspersonal oder Cybersicherheitsexperten der Institution oder von weiteren Dienstleistern, oder die Rechtsabteilung gehören.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_1e7fd1c1-d45f-48c1-a3db-8ad9c9e9cf52/_805426be-1d47-46f0-88ab-0014e484fb9a.md

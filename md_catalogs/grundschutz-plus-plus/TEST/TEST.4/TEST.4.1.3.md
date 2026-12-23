@@ -1,9 +1,1 @@
-# TEST.4.1.3 - \[Freigabe\] Dokumentation der Freigabe
-
-## Control Statement
-
-Änderungen und Tests SOLLTE die Freigabe einschließlich Zeitpunkt, Vorhaben, Freigabekriterien und freigebender Personen dokumentieren.
-
-## Control guidance
-
-Je nach Organisationstruktur kann es sinnvoll sein, weitere Angaben aufzuführen, z.B. in der Freigabe durchgeführte Prüfschritte oder weitere beteiligte Personen. Allerdings kann sich die Freigabe auch auf eine Dokumentation der zuvor durchgeführten Tests stützen. In jedem Fall handelt es sich nur dann um eine Freigabe, wenn die entscheidenden Personen oder Rollen eine eigenständige Entscheidung getroffen haben, die auf einer eigenen Untersuchung des Änderungsvorhabens basiert.
+../../../.by-id/grundschutz-plus-plus/_554ba2da-7317-4792-8548-141250039260/_3c5acebf-32b1-42dc-a9ca-06c45aa320fb/_97bc7db7-ea9d-47ea-9402-163af7470f4b.md

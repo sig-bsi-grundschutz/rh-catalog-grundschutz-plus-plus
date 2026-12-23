@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  konf.10.2-prm1:
-    values:
----
-
-# KONF.10.2 - \[Konfiguration von Anwendungen\] Kryptographische Verfahren in Anwendungen
-
-## Control Statement
-
-Konfiguration für Anwendungen SOLLTE kryptographische Verfahren nach {{ insert: param, konf.10.2-prm1 }} im Einklang mit den zugehörigen Anforderungen zum Identitäts- und Berechtigungsmanagement aktivieren.
-
-## Control guidance
-
-Kryptographie wird für die Authentifizierung, Verschlüsselung und Integritätprüfung in Anwendungen verwendet, z.B. bei der Anmeldung an der Anwendung oder digitalen Signierung von Nachrichten. Die Formulierung "im Einklang mit den zugehörigen Anforderungen zum Identitäts- und Berechtigungsmanagement" bedeutet, dass die Authentifizierung so erfolgt, wie in der Praktik Berechtigung (BER) festgelegt. Hierzu gehört insbesondere die Verwendung aktueller kryptographischer Verfahren, wie sie im Thema Schlüsselmanagement zu finden ist. Anerkannte kryptographische Verfahren sind in der BSI TR-02102 zu finden.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_77993322-eb6f-4099-a1aa-f3c03a3ac7a1/_94aac721-fbe3-44d0-a0ce-55ebded001ab.md

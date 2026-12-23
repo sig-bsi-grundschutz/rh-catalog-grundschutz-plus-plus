@@ -1,9 +1,1 @@
-# PERF.4.1.4 - \[Managementbewertungen\] Interne Überprüfungen und Audits
-
-## Control Statement
-
-Monitoring-Evaluation SOLLTE Auditberichte als Ergebnis der Überprüfung in einem Managementbericht dokumentieren.
-
-## Control guidance
-
-Bei der Evaluierung müssen die Ergebnisse interner Überprüfungen und Audits dokumentiert werden, um festzustellen, ob das ISMS wirksam umgesetzt und aufrechterhalten wird. Dabei sind insbesondere identifizierte Abweichungen, Verbesserungspotenziale und umgesetzte Korrekturmaßnahmen nachvollziehbar darzustellen. Die Ergebnisse dieser Überprüfungen basieren auf den vorab erstellten Auditberichten sowie der geforderten Eignungsprüfung.
+../../../.by-id/grundschutz-plus-plus/_929c7c4f-efe1-4092-907e-ba1e767a1ac3/_b285951e-ef2e-4a4c-987b-a68d08c5ca46/_15f611e0-cd25-4dec-b757-9d46e5c6b0e6.md

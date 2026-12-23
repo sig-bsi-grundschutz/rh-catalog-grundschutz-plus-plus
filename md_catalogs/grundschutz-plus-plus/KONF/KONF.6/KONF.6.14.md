@@ -1,9 +1,1 @@
-# KONF.6.14 - \[Rollen und Berechtigungen\] Browser Sandboxing
-
-## Control Statement
-
-Konfiguration für Webbrowser SOLLTE Browser Sandboxing aktivieren.
-
-## Control guidance
-
-Sandboxing bedeutet, dass jede Instanz und jeder Verarbeitungsprozess nur auf die eigenen Ressourcen zugreifen kann. Die Isolation kann durch eigene Threads oder eigene Prozesse realisiert sein.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_2bad4a78-2487-4d7d-838b-8a47addae235/_9b157336-4f35-43f5-90e2-704c00d452e5.md

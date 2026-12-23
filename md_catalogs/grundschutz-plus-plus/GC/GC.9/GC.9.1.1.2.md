@@ -1,9 +1,1 @@
-# GC.9.1.1.2 - \[Sicherheitsorganisation\] Stellvertreterregelungen
-
-## Control Statement
-
-Governance und Compliance MUSS Stellvertreterregelungen für alle relevanten Rollen und Zuständigkeiten im ISMS zuweisen.
-
-## Control guidance
-
-Eine kontinuierliche Handlungsunfähigkeit der Sicherheitsorganisation kann nur mit Stellvertreterregelungen für alle relevanten Rollen gewährleistet werden.
+../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_c04122d4-3c02-4c27-bd26-e63f0534d0bd/_0d09d72c-92af-4749-9ce1-a523f0546e46.md

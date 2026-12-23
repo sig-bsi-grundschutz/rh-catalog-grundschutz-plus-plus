@@ -1,9 +1,1 @@
-# ARCH.2.2.10 - \[Netzdesign\] Drucker-Netz
-
-## Control Statement
-
-Architektur für Netze SOLLTE Verbindungen zwischen Druckern und anderen Systemen einschränken.
-
-## Control guidance
-
-Drucker können Schwachstellen aufweisen, die Angreifer ausnutzen, z.B. veraltete Firmware oder ungesicherte Netzprotokolle. Durch die Segmentierung wird die Angriffsoberfläche reduziert und die Netzüberwachung erleichtert. Die Umsetzung kann physisch oder durch VLANs erfolgen.
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_db326398-c2cb-479f-99c4-860cac44855b/_48013e9f-7f90-495c-8cbd-aaf33f5060fb.md

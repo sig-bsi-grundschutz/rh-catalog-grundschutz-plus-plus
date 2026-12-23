@@ -1,9 +1,1 @@
-# BER.7.8 - \[Schlüsselmanagement\] Etablierte Algorithmen bei der Schlüsselnutzung
-
-## Control Statement
-
-Berechtigung SOLLTE die ausschließliche Verwendung etablierter Algorithmen bei der Schlüsselnutzung verankern.
-
-## Control guidance
-
-Aktuelle etablierte Algorithmen sind in BSI TR-02102 zu finden. Für weitere Details zur Implementierung siehe Detailspezifikation kryptografischer Abläufe und Mechanismen des BSI.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a0e4d959-6ed7-4c83-acf8-29901ad3ddf9/_efea2ba5-e5b5-4344-9341-b87340dab114.md

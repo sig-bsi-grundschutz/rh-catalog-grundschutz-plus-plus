@@ -1,9 +1,1 @@
-# ARCH.2.2.7 - \[Netzdesign\] Management-Netz
-
-## Control Statement
-
-Architektur für Netze SOLLTE ein oder mehrere Management-Netze installieren.
-
-## Control guidance
-
-Ein Management-Netz ist ein physisch oder durch Netzfilter separiertes Netzsegment, das dediziert für die Überwachung, Verwaltung und Wartung von IT-Systemen bestimmt ist. Es ist von anderen Produktions- und Datennetzen getrennt, um den Zugriff auf kritische Verwaltungsfunktionen zu schützen und die Verfügbarkeit dieser Zugänge auch bei Problemen im restlichen Netz zu sichern. Dies gilt auch für virtualisierte Systeme. Im Kontext der Containerisierung empfiehlt es sich, administrative Zugänge auf Applikations-Container immer über die Container-Runtime erfolgen zu lassen.
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_db326398-c2cb-479f-99c4-860cac44855b/_d02f23d0-9c15-4811-838f-6440ee744334.md

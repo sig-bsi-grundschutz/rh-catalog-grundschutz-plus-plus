@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  gc.10.1.2-prm1:
-    values:
----
-
-# GC.10.1.2 - \[Kommunikation\] Kommunikation im Projektmanagement
-
-## Control Statement
-
-Governance und Compliance MUSS bei sicherheitsrelevanten Projekten die Beteiligung {{ insert: param, gc.10.1.2-prm1 }} zu festgelegten Zeitpunkten im Projektverlauf verankern.
-
-## Control guidance
-
-Bei allen Projekten, die Auswirkungen auf die Informationsverarbeitung haben erfolgt eine frühzeitige Beteiligung des ISB und ggfs. weiterer sicherheitsrelevanter Organe. Beispiele für sicherheitsrelevante Projekte sind die Einführung eines neuen IT-Systems oder einer neuen Software. Beispiele für geeignete Zeitpunkte der Beteiligung sind etwa während der Beschaffung und/ oder vor der Produktivsetzung.
+../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_4958c54f-47a9-4f53-808d-77aca3ca70ef/_6ccbc3f1-0984-4b12-86f2-708d40e9b635.md

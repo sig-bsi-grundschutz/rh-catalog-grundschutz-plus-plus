@@ -1,9 +1,1 @@
-# GC.5.1.1 - \[Informationssicherheitsleitlinie\] Festlegung einer Sicherheitsstrategie
-
-## Control Statement
-
-Governance und Compliance MUSS eine grundlegende Strategie zur Erreichung der Ziele für die Informationssicherheit gemeinsam mit der Institutionsleitung festlegen.
-
-## Control guidance
-
-Die Sicherheitsstrategie legt fest, wie die Organisation die Ziele erreichen möchte und fokussiert inbesondere den übergeordneten Ansatz und die Prinzipien.
+../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_330c95ba-022d-4de5-91f6-58557e18a660/_a13fb400-1756-4708-b212-502d284c4308.md

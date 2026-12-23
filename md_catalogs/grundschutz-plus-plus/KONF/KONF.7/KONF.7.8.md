@@ -1,9 +1,1 @@
-# KONF.7.8 - \[Schutz vor Schadcode\] Dual-Engine-Strategie
-
-## Control Statement
-
-Konfiguration für IT-Systeme KANN für die Erkennung von Schadcode unterschiedliche Scan-Engines aktivieren.
-
-## Control guidance
-
-Hiermit ist gemeint, dass die Angriffserkennung mittels (zwei oder mehr) verschiedenen Scan-Engines durchgeführt wird, um die Erkennungswahrscheinlichkeit zu erhöhen. Hierdurch kann es zu Performanceeinbußen oder einer höheren Fehlerkennungquote kommen.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_cf654423-ecec-43a5-98aa-b1af0a023e17/_a86b7cf5-33c8-40b5-81cd-db942cc27b74.md

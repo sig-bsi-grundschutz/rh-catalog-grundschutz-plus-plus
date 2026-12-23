@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  det.5.10.3-prm1:
-    values:
----
-
-# DET.5.10.3 - \[Management von Schwachstellen\] Test gemäß Änderungsmanagement
-
-## Control Statement
-
-Detektion KANN Patches entsprechend der Anforderungen der Praktik „Änderungen und Tests“ ausführen.
-
-## Control guidance
-
-Stellt sicher, dass Patches zusammen mit anderen Änderungen geprüft werden und trennt zwischen „Routine“- und „Notfall“-Änderungen.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_053a7519-64e7-4569-96e1-05dd10d73588/_7f1d3645-70d4-4c0d-a3c6-ecb497e3f45b.md

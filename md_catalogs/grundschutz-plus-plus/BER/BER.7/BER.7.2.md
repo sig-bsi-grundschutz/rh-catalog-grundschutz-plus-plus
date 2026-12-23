@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  ber.7.2-prm1:
-    values:
----
-
-# BER.7.2 - \[Schlüsselmanagement\] Schlüssellänge
-
-## Control Statement
-
-Berechtigung SOLLTE die Schlüssellängen nach {{ insert: param, ber.7.2-prm1 }} bei der Schlüsselerzeugung zuweisen.
-
-## Control guidance
-
-Für die Sicherheit von Schlüsseln wie Passwörter oder PINs ist die Länge von Bedeutung. Für Details siehe BSI TR-02102.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a0e4d959-6ed7-4c83-acf8-29901ad3ddf9/_39301f7d-20ca-49c0-97e5-a8b048877e68.md

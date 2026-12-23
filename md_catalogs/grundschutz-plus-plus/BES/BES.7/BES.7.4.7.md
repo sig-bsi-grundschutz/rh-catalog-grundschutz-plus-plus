@@ -1,9 +1,1 @@
-# BES.7.4.7 - \[Abnahme\] Organisatorische Schnittstellen
-
-## Control Statement
-
-Beschaffungsmanagement für Dienstleistungen SOLLTE die organisatorischen Schnittstellen des Dienstleisters dokumentieren.
-
-## Control guidance
-
-Unter organisatorischen Schnittstellen des Dienstleisters sind die festgelegten Berührungspunkte zwischen dem Dienstleister und der Institution zu verstehen, über die eine Zusammenarbeit, Abstimmung, Informationsweitergabe oder Entscheidungsfindung erfolgt. Hierzu zählen insbesondere (1) Ansprechpartner und zuständige Rollen auf beiden Seiten, (2) Verantwortlichkeiten und Zuständigkeitsabgrenzungen für die Erbringung und Steuerung der Dienstleistung sowie (3) Kommunikations-, Abstimmungs- und Eskalationswege für operative, administrative und sicherheitsrelevante Angelegenheiten, einschließlich für Notfälle oder Sicherheitsvorfälle. Organisatorische Schnittstellen können sowohl regelmäßige Abstimmungen im laufenden Dienstleistungsverhältnis als auch anlassbezogene Kontakte, etwa bei Sicherheitsvorfällen, Leistungsstörungen oder Änderungen der Dienstleistung, umfassen.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_1e7fd1c1-d45f-48c1-a3db-8ad9c9e9cf52/_c8752d5c-3fbf-4853-95f8-d5d87df73b7e.md

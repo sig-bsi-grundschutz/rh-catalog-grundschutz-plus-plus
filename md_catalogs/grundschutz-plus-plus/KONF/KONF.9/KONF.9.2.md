@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  konf.9.2-prm1:
-    values:
----
-
-# KONF.9.2 - \[Verfügbarkeit von Ressourcen\] Begrenzung der Hostleistung
-
-## Control Statement
-
-Konfiguration für Hostsysteme KANN die zur Verfügung stehende Rechenleistung anhand von {{ insert: param, konf.9.2-prm1 }} einschränken.
-
-## Control guidance
-
-Dies kann durch eine Beschränkung der Anzahl verwendeter Rechenkerne, der Rechenleistung pro Rechenkern oder durch eine indirekte Beschränkung (z.B. eine begrenzte Menge an Anfragen oder Eingabetoken in Anwendungen) umgesetzt werden.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_100e91f0-6096-4663-98e5-1667ca9c2849/_3b0eb166-07b9-4b51-a1f5-75513b28015c.md

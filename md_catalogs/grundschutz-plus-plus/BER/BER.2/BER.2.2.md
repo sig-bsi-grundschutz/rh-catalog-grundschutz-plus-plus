@@ -1,9 +1,1 @@
-# BER.2.2 - \[Identitätsmanagement\] Einschränkung
-
-## Control Statement
-
-Berechtigung SOLLTE die Einrichtung, Änderung oder Löschung einer Identität einschränken.
-
-## Control guidance
-
-Das Identitäts- und Berechtigungsmanagement ist entscheidend für die sichere Authentifizierung vor Zugang zu Informationen. Identitäten sind die Grundlage hierfür. Je nach Organisationsstruktur benötigen z.B. das Personalmanagement oder Administrierende schreibenden Zugang zu Identitäten.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_9a76360d-4c4c-4dd5-b783-ca4dc610de34/_e83e80c1-6725-4812-82be-f86dce11d07e.md

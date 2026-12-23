@@ -1,9 +1,1 @@
-# NOT.4.11 - \[Datensicherung\] Datenträgerarchiv
-
-## Control Statement
-
-Notfallplanung SOLLTE ein Datenträgerarchiv installieren.
-
-## Control guidance
-
-Datenträgerarchive sind verschlossene Räume, die dediziert zur langfristigen Aufbewahrung von Datenträgern bestimmt sind. Die Anforderung gilt auch dann als umgesetzt, wenn zusätzlich zur Datensicherung im Datenträgerarchiv auch noch Kopien existieren, die nicht im Datenträgerarchiv aufbewahrt werden. Ein wesentlicher Mehrwert von Datenträgerarchiven ist die geschützte Aufbewahrung. Daher zählt ein Datenträgerarchiv nur dann als Mehrwert, wenn das Archiv sich auch in einem anderen Brandabschnitt befindet als die Originaldaten.
+../../../.by-id/grundschutz-plus-plus/_723219b0-d58a-432d-bce2-2bf16c5874ae/_1078068d-5241-4138-a16e-22d9c44330fc/_d0538604-ab92-44f7-a018-a1b32195bc22.md

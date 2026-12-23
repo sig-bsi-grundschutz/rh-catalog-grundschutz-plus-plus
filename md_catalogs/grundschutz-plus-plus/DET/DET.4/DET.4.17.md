@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  det.4.17-prm1:
-    values:
----
-
-# DET.4.17 - \[Überwachung von Aktivitäten\] Anwendungsbasiertes Kapazitätsmanagement
-
-## Control Statement
-
-Detektion für Anwendungen KANN die Ressourcenauslastung systemübergreifend anhand von {{ insert: param, det.4.17-prm1 }} überwachen.
-
-## Control guidance
-
-Hierbei kann nicht nur die aktuelle Auslastung einzelner Server, sondern die Auslastung der Anwendung insgesamt, auch über einen längeren Zeitverlauf inklusive Lastspitzen und Durchschnittswerten, betrachtet werden.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_d1295ff6-7958-42f2-9e5e-987b0ed117dc/_f094dca7-3bfb-477b-8a50-da1587033e4d.md

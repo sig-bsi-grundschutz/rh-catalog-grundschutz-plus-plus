@@ -1,9 +1,1 @@
-# STM.2.1.3 - \[Anforderungspaket\] Mapping der Assets auf Zielobjektkategorien
-
-## Control Statement
-
-Strukturmodellierung MUSS allen relevanten Assets eine oder mehrere Zielobjektkategorien zuweisen.
-
-## Control guidance
-
-Zielobjektkategorien sind standardisierte Klassen für die im GS++ beschriebenen Anforderungen. Durch das Mapping werden Assets damit in die Systematik des GS++ überführt. Für jedes Asset wird geprüft, welche Kategorie(n) seine Funktion und seinen Einsatz im Geschäftsprozess am besten abbilden. Die Zuordnung erfolgt funktionsorientiert, nicht nur nach technischen Merkmalen. Entscheidend ist, wie das Asset im Geschäftsprozess wirkt. Schwer zuordenbare Assets werden im Rahmen der Risikobetrachtung analysiert, um sicherzustellen, dass auch hierfür Anforderungen bzw. Maßnahmen abgeleitet werden können.
+../../../.by-id/grundschutz-plus-plus/_deba3c17-15a1-450e-84a9-129ac73b0b84/_296d10e0-e54b-4c31-aadf-1307d5d9d3ba/_1bd2c7b2-badf-4705-9731-aa8888531708.md

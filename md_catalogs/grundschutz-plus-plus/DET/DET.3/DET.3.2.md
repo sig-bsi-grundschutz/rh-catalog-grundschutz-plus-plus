@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  det.3.2-prm1:
-    values:
----
-
-# DET.3.2 - \[Protokollierung\] Protokollierung in IT-Systemen
-
-## Control Statement
-
-Detektion für IT-Systeme SOLLTE Sicherheitsrelevante Ereignisse mindestens für {{ insert: param, det.3.2-prm1 }} protokollieren.
-
-## Control guidance
-
-Für die Definition eines Sicherheitsrelevanten Ereignisses, siehe Glossar (Namensräume des Grundschutz++). Relevant sind hierbei insbesondere die Protokollierung auf zentralen Diensten und Servern. Dazu gehören auch vorhandene Cloud-Anwendungen oder -Dienste. Hier besteht ein enger Bezug zur Praktik Änderungen und Tests.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_f89a51b5-45ec-43ba-8ebd-c079b7780802/_f6a544f6-6e82-4b64-b8a0-f95999372673.md

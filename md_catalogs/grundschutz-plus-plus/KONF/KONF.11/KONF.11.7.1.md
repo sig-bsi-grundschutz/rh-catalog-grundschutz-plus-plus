@@ -1,9 +1,1 @@
-# KONF.11.7.1 - \[Vertrauensbeziehungen\] Einschränkung von Zonentransfers
-
-## Control Statement
-
-Konfiguration für DNS-Server SOLLTE Zonentransfers einschränken.
-
-## Control guidance
-
-Zum Schutz vor DNS-Reconnaissance und DNS-Spoofing, da Zonendaten alle DNS-Einträger einer Domäne enthalten. Kann durch Einschränkung auf autorisierte IP-Adressen und TSIG umgesetzt werden.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_29f77df2-4ae6-4bdf-8d1a-41c7a6ca2710/_cf0655b0-3c6a-48a5-8f29-4445c26c3659.md

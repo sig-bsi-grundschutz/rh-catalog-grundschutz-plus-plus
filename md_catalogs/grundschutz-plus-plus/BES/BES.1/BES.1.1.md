@@ -1,9 +1,1 @@
-# BES.1.1 - \[Grundlagen\] Verfahren und Regelungen
-
-## Control Statement
-
-Beschaffungsmanagement MUSS Verfahren und Regelungen zur Beschaffung von IT-Produkten und Dienstleistungen verankern.
-
-## Control guidance
-
-Relevant sind hierbei sowohl Beschaffungen von Produkten und Dienstleistungen für den internen Betrieb als auch Verträge bei denen Informationen für die Institution extern verarbeitet werden, z.B. Cloud-Dienstleistungen. Die bei der Festlegung des Verfahrens im Einzelnen zu berücksichtigenden Inhalte ergeben sich aus den Anforderungen dieser Praktik.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_c4529299-9937-5723-830b-b1fed691db28/_ee4c5028-8cf8-44b6-b154-ea870db33a13.md

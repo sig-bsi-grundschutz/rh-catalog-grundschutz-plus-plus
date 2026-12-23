@@ -1,9 +1,1 @@
-# DET.3.1.3 - \[Protokollierung\] Fehler der Anwendung
-
-## Control Statement
-
-Detektion für Anwendungen SOLLTE Fehlermeldungen der Anwendung protokollieren.
-
-## Control guidance
-
-Fehlermeldungen können wichtige Hinweise auf technisches Versagen oder menschliches Fehlverhalten liefern. Insbesondere, wenn Fehlermeldungen neuartig sind, oder gehäuft auftreten, können sie Indiz für Probleme sein, die behandlungsbedürftig sind. Denken Sie insbesondere auch an Fehlermeldungen in automatisierten Prozessen, da diese möglicherweise sonst nicht zur Kenntnisnahme gelangen.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_f89a51b5-45ec-43ba-8ebd-c079b7780802/_8a99b098-7642-4fec-996c-cbe94e7f88e6.md

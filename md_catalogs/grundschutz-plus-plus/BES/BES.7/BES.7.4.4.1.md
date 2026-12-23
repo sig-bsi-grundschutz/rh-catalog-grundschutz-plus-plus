@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  bes.7.4.4.1-prm1:
-    values:
----
-
-# BES.7.4.4.1 - \[Abnahme\] Software Bill of Materials (SBOM)
-
-## Control Statement
-
-Beschaffungsmanagement für IT-Produkte KANN für jede gelieferte Software die entsprechende Software Bill of Materials (SBOM) nach {{ insert: param, bes.7.4.4.1-prm1 }} dokumentieren.
-
-## Control guidance
-
-Je nach Produkt können hierzu auch die Firmware, das Betriebssystem oder mehrere Softwarebestandteile einer Anwendung gehören. Ein anerkannter Standard für SBOM ist die BSI TR-03183-2.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_1e7fd1c1-d45f-48c1-a3db-8ad9c9e9cf52/_f89b0154-ccb8-401f-b352-9135e685a4e7.md

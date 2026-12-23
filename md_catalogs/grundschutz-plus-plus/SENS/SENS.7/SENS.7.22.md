@@ -1,9 +1,1 @@
-# SENS.7.22 - \[Umgang mit spezifischen Zielobjekten\] Unverschlüsselte Faxleitungen
-
-## Control Statement
-
-Sensibilisierung für Nutzende von Faxanwendungen SOLLTE gegen die Risiken der unauthentisierten und unverschlüsselten Faxnutzung sensibilisieren.
-
-## Control guidance
-
-Da Faxverbindungen in der Regel weder eine Authentifikation des Empfängers noch eine Transportverschlüsselung vornehmen, können diese leicht abgefangen oder manipuliert werden. Dem kann durch eine Ankündigung sowie eine Sende- und Empfangsbestätigung entgegengewirkt werden.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_364dfb41-a2c3-439e-8e80-a65d7ff4a41e/_6de76a23-9301-4203-9561-c56f459b8a1f.md

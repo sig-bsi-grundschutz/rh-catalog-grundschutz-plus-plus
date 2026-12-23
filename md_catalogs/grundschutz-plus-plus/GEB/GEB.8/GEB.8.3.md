@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  geb.8.3-prm1:
-    values:
----
-
-# GEB.8.3 - \[Verwahrung von Speichermedien\] Schutz der Datenträger vor Brandschäden
-
-## Control Statement
-
-Gebäudemanagement für Standorte KANN feuerfeste Behältnisse nach {{ insert: param, geb.8.3-prm1 }} installieren.
-
-## Control guidance
-
-Datenträgerarchive sind bei Bränden besonders schützenswert, da hier häufig die langzeitig kritischen Daten gelagert werden. Kann durch Brandschutzschränke oder Datensafes umgesetzt werden, die nach DIN EN 1047-1 oder ISO 11799 zertifiziert sind.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_bce6496a-7e16-411d-84ab-ee463207689e/_7fa6a340-5f12-41a3-b9df-a44dfcc6e0be.md

@@ -1,9 +1,1 @@
-# GEB.6.1 - \[Platzierung von Assets\] Zugang zu Ausgabesystemen
-
-## Control Statement
-
-Gebäudemanagement für IT-Systeme SOLLTE den Zugang zu nicht-öffentlichen Ausgabesystemen einschränken.
-
-## Control guidance
-
-Ausgabesysteme sind z.B. Monitore oder Drucker. Nicht-öffentlich sind diese, wenn darauf schützenswerte Inhalte ausgegeben werden, z.B. Arbeitsplätze von internen Sachbearbeitern, Netzdrucker der Personalabteilung.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_038aa0ae-dd86-495f-8f15-dcf25c708bfb/_9c8e26af-7fd2-4a30-ac89-232a0bc418a1.md

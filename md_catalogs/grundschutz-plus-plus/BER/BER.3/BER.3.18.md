@@ -1,9 +1,1 @@
-# BER.3.18 - \[Zugangskonten\] Gruppenkonten - Wechsel dokumentieren
-
-## Control Statement
-
-Berechtigung SOLLTE für Gruppenkonten die Identitäten, welche die Möglichkeit zum Zugriff haben, zum Wechselzeitpunkt dokumentieren.
-
-## Control guidance
-
-Es kann z.B. anhand von Dienst- oder Anwesenheitsplänen nachvollzogen werden, wer wann theoretisch Zugriff gehabt haben könnte. Werden keine Gruppenkonten verwendet, so ist die Anforderung entbehrlich.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_2d8f7753-5bd5-42d3-8e26-1ef4582da9ea/_abdd8f32-ec02-491a-a39b-7b0b25a597ca.md

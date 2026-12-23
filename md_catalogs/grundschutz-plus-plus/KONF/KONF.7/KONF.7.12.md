@@ -1,9 +1,1 @@
-# KONF.7.12 - \[Schutz vor Schadcode\] Einschränkung von Skripten
-
-## Control Statement
-
-Konfiguration für IT-Systeme KANN die Ausführung nicht autorisierter Skripte einschränken.
-
-## Control guidance
-
-Skripte könnten Schadcode enthalten oder zu Fehlerzuständen auf dem System führen. Die Auswirkungen schädlicher Skripte können eingeschränkt werden, indem nur bestimmte Systemfunktionen für Skripte erlaubt werden. Die Umsetzung ist mit Funktionen wie dem Windows PowerShell Constrained Language Mode oder Linux Secure Computing Mode möglich. Verfügt das System über keine Möglichkeit zur Ausführung von Skripten, so ist die Anforderung entbehrlich.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_cf654423-ecec-43a5-98aa-b1af0a023e17/_f835dc6a-5af1-424d-994a-219141d268d7.md

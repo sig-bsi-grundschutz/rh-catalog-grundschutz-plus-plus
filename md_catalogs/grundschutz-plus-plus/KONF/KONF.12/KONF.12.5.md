@@ -1,9 +1,1 @@
-# KONF.12.5 - \[Kontrollierte Datenverarbeitung\] Auto-Vervollständigung von Daten
-
-## Control Statement
-
-Konfiguration für Webbrowser SOLLTE die Auto-Vervollständigung von Daten einschränken.
-
-## Control guidance
-
-Webseiten können Eingaben auch auslesen, bevor diese abgesendet werden. Die Deaktivierung der Auto-Vervollständigung verhindert, dass der Browser diese Daten automatisch eingibt.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_0588c1f1-d57a-4356-a14d-36bdf2f90b53/_884ebdea-7054-48bf-932a-bb4f704baa8e.md

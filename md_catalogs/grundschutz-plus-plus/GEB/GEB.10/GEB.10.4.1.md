@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  geb.10.4.1-prm1:
-    values:
----
-
-# GEB.10.4.1 - \[Schutz vor Elementarschäden\] Niederohmigkeit
-
-## Control Statement
-
-Gebäudemanagement für Standorte KANN Blitzschutzeinrichtungen {{ insert: param, geb.10.4.1-prm1 }} auf Niederohmigkeit überprüfen.
-
-## Control guidance
-
-Eine niedrige Ohmzahl in Erdungs- und Potentialausgleichseinrichtungen gewährleistet, dass Blitzströme schnell und wirksam abgeleitet werden. Siehe DIN VDE 0100-443 u. -534. Beachten Sie dabei auch die Prüfpflicht aus der Betriebssicherheitsverordnung (BetrSichV).
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_cbe8a318-2d67-4edc-a3d6-b892498b111b/_a70149a9-75af-4784-8011-e1433c72dcfc.md

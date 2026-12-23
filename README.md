@@ -11,7 +11,7 @@ Prerequisite: [catalog template](https://github.com/IBM/compliance-trestle-templ
 
 ##### view catalog markdown
 
-Navigate to the `md_catalogs` folder, then descend to the control of interest.
+Navigate to `md_catalogs/grundschutz-plus-plus/`, then descend by human **label** (e.g. `GC/GC.1/GC.1.1.md`). Those paths are symlinks into `md_catalogs/.by-id/grundschutz-plus-plus/`, where trestle keeps the canonical OSCAL-`id` (`_<uuid>`) tree for generate/assemble. Do not point `catalog-assemble` at the label tree.
 
 <details>
 <summary>visual</summary>

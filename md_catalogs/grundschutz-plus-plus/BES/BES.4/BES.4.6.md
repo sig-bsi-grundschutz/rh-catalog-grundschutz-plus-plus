@@ -1,9 +1,1 @@
-# BES.4.6 - \[Auswahl von Produkten und Dienstleistungen\] Security by Default
-
-## Control Statement
-
-Beschaffungsmanagement für Einkäufe SOLLTE Security by Default vereinbaren.
-
-## Control guidance
-
-Der Detaillierungsgrad der Kriterien kann sich hierbei nach Umfang und Klassifizierung der Beschaffung richten. Bei einfachen Beschaffungen von geringer Bedeutung kann es ausreichend sein grundlegende Sicherheitsmechanismen wie Verschlüsselung und Authentifizierung zu vereinbaren, während bei umfangreichen oder anderweitig risikobehafteten Beschaffungen eine Vereinbarung einzelner Sicherheitsmechanismen sinnvoll ist.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_96adc7ae-935e-4dae-83ab-07521980bc56/_eaea6c10-713f-41d4-95f1-128784ef15d5.md

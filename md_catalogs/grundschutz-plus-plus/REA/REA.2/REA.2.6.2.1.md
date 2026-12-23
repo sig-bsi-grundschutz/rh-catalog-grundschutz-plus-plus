@@ -1,5 +1,1 @@
-# REA.2.6.2.1 - \[Reaktion\] Information zuständiger Behörden
-
-## Control Statement
-
-Sicherheitsvorfallsbehandlung SOLLTE bei Vorfällen die zuständigen Behörden im Einklang mit den Compliance-Verpflichtungen informieren.
+../../../.by-id/grundschutz-plus-plus/_28b2c88b-1a2a-4f9f-81c0-5d46b50c8f04/_30760622-d505-4b78-a59c-4acdee3c4a6b/_d0c11aa7-cae9-48ca-b4a6-734b0adf336f.md

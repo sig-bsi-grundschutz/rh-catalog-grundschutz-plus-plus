@@ -1,9 +1,1 @@
-# BER.2.5 - \[Identitätsmanagement\] Deaktivierung bei Weggang
-
-## Control Statement
-
-Berechtigung SOLLTE die zugeordnete Identität bei Weggang von Nutzenden deaktivieren.
-
-## Control guidance
-
-Weggang meint hier die nicht nur kurzfristige Beendigung der Aktivitäten der Identität, z.B. bei Kündigung, Elternzeit, Sabbatical. Die Anforderung ist auch umgesetzt, wenn die Identität gelöscht wird. Empfehlenswert ist die Löschung jedoch erst nach Ablauf längerer Löschfristen, um die Nachvollziehbarkeit von Aktionen im Audit Log zu erhalten.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_9a76360d-4c4c-4dd5-b783-ca4dc610de34/_fbc81602-53a3-44a0-a6bf-c83b3ec60964.md

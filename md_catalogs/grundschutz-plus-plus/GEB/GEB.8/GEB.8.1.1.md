@@ -1,9 +1,1 @@
-# GEB.8.1.1 - \[Verwahrung von Speichermedien\] Kritische Medien ins Archiv
-
-## Control Statement
-
-Gebäudemanagement für Standorte KANN geschäftskritische Speichermedien in Datenträgerarchiven platzieren.
-
-## Control guidance
-
-Geschäftskritische Datenträger lagern in gesicherten, klimatisierten Archiven mit Zugriffskontrolle, Brandschutz und nachvollziehbarer Aus-/Rückgabedokumentation.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_bce6496a-7e16-411d-84ab-ee463207689e/_59be69ee-346c-4a89-b93d-558cfd50f57f.md
