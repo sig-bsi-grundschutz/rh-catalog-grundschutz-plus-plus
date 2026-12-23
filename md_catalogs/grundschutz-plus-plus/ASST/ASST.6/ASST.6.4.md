@@ -1,9 +1,1 @@
-# ASST.6.4 - \[Rücknahme von Assets\] Zurücksetzen auf Ausgangszustand
-
-## Control Statement
-
-Informationen und Assets für IT-Systeme SOLLTE bei Rücknahme das Zurücksetzen in einen definierten Ausgangszustand ausführen.
-
-## Control guidance
-
-Mit definierter Ausgangszustand ist hier ein Zustand gemeint, in dem alle während der Nutzung möglicherweise angefallenen vertraulichen Daten wieder gelöscht oder vernichtet sind. Dies kann in vielen Fällen am einfachsten durch Überschreiben der Speichermedien, kryptografisches Löschen oder das vollständige Zurücksetzen auf Werkseinstellungen erfolgen. Zur Umsetzung einer Vernichtung siehe DIN 66399. Alternativ kann auch ein vordefiniertes Systemimage installiert werden, wodurch das System für die erneute Ausgabe vorbereitet wird, wenn das Systemimage alle vorher auf dem System vorhandenen Daten überschreibt oder diese vollständig verschlüsselt waren.
+../../../.by-id/grundschutz-plus-plus/_02088622-573d-4225-883c-9afe0c7dc69b/_0dc994d9-6c58-4fd3-9487-1c9a74b0752f/_0ca16c9c-e998-420b-9006-417e155d30d6.md

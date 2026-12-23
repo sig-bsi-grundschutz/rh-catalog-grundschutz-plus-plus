@@ -1,9 +1,1 @@
-# ARCH.4.1.2 - \[Zugangsbeschränkungen\] Quarantäne
-
-## Control Statement
-
-Architektur für Interne Netzsegmente KANN ein Quarantänenetz für nicht authentifizierte IT-Systeme installieren.
-
-## Control guidance
-
-Wenn Systeme aufgrund bestimmter Voraussetzungen sich nicht authentifizieren (z.B. installierte Sicherheitsupdates oder weil sie keine 802.1X-Anmeldung unterstützen), kann ein vollständiges blockieren aller Netzverbindungen die Verfügbarkeit erforderlicher Geschäftsprozesse unmöglich machen. Um IT-Systemen einen eingeschränkten Zugang zu Netzressourcen zu ermöglichen – etwa damit diese die Voraussetzungen durch den Download von Updates erfüllen können – kann ein Quarantänenetz eingerichtet werden, das z.B. Zugang zu bestimmten Downloadservern oder eine Meldung des Problems ermöglicht.
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_c2d727b8-fcd4-46d5-a64b-b3901ea738d8/_5f97efff-4db1-4b26-8ab9-4521108e5c0c.md

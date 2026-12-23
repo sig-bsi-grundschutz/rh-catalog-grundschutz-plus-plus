@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  det.4.15-prm1:
-    values:
----
-
-# DET.4.15 - \[Überwachung von Aktivitäten\] Ressourcenauslastung von Hostsystemen
-
-## Control Statement
-
-Detektion für Hostsysteme SOLLTE die Ressourcenauslastung anhand von {{ insert: param, det.4.15-prm1 }} überwachen.
-
-## Control guidance
-
-Hierzu zählt z.B. die Auslastung der CPU, des Arbeitsspeichers, des Festspeichers. Dazu ist es sinnvoll vorab Schwellwerte zu ermitteln (KPI Baselining). Mögliche Reaktionsmaßnahmen bei zu hoher Auslastung sind z.B. die Lastverteilung auf mehrere Host-Rechner oder die Beschränkung der Ressourcennutzung pro Client.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_d1295ff6-7958-42f2-9e5e-987b0ed117dc/_170aaef0-d7a1-49be-a219-7ef13c8be738.md

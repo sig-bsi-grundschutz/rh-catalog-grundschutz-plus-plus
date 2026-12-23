@@ -1,9 +1,1 @@
-# ASST.3.4 - \[Regelungen zum Gebrauch\] Kennzeichnung ohne vertrauliche Daten
-
-## Control Statement
-
-Informationen und Assets für IT-Systeme SOLLTE Kennzeichnung ohne vertrauliche Daten verankern.
-
-## Control guidance
-
-Enthalten Kennzeichnungen vertrauliche Daten wie den Namen des zugeordneten Mitarbeiters, des Standortes, der Netzstruktur oder der Abteilung, so könnten diese Angaben von Angreifern ausgelesen werden, z.B. über das Netz, per Bluetooth oder durch physisches Ablesen. Die so abgeflossenen Daten könnten Angreifer zur weiteren Ausforschung der Institution oder des Zugangs zu Daten missbrauchen.
+../../../.by-id/grundschutz-plus-plus/_02088622-573d-4225-883c-9afe0c7dc69b/_ded840ba-8462-49cb-bde7-dfb2632d7871/_e6bdfec9-97ef-405a-a90f-e5b63f900e21.md

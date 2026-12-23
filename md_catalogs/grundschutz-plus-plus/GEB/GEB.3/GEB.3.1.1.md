@@ -1,9 +1,1 @@
-# GEB.3.1.1 - \[Physischer Zutritt\] Videoüberwachung
-
-## Control Statement
-
-Gebäudemanagement für Standorte KANN Zutritte per Video überwachen.
-
-## Control guidance
-
-Die Auswertung der Videoaufzeichnungen kann je nach Risikoprofil und Geschäftsprozessen anlassbezogen und stichpunktartig, kontinuierlich durch Wachpersonal oder durch Verwendung von KI-Videoanalyse, z.B. zur Erkennung von „tail-gating“ oder zurückgelassenen Gegenständen, erfolgen. Hier besteht ein enger Zusammenhang zu Compliance-Verpflichtungen zum Datenschutz (z.B. Informationspflichten), insbesondere im öffentlichen Raum.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_ae1d6874-2947-4e06-9dac-edb94ba47bd2/_842a359b-f8fe-4c81-82e3-50d949dc4bbd.md

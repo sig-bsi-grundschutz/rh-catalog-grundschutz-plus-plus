@@ -1,9 +1,1 @@
-# BER.5.6 - \[Umgang mit Authentisierungsmitteln\] Vorkonfigurierte Authentisierungsmittel von IT-Systemen
-
-## Control Statement
-
-Berechtigung für IT-Systeme SOLLTE vorkonfigurierte Authentisierungsmittel deaktivieren.
-
-## Control guidance
-
-Herstellerseitige Standardkonten und Default-Passwörter stellen ein beliebtes Eingangstor für Angreifer dar. Achten Sie hierbei nicht nur auf Passwörter, sondern auch auf andere Zugangsmittel wie Hardware-Zugangstoken, Zertifikate oder physische Zugangskontrollsysteme.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_c23d7619-f0b2-49ef-92e8-4d5c5b62ead3/_7e0edf55-22d6-42d8-973f-d3f8635a0913.md

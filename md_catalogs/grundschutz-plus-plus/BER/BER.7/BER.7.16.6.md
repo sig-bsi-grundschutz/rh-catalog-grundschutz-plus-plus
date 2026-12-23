@@ -1,9 +1,1 @@
-# BER.7.16.6 - \[Schlüsselmanagement\] Revocationstatus
-
-## Control Statement
-
-Berechtigung SOLLTE den Revocationstatus des Schlüssels im Verzeichnis öffentlicher Schlüssel dokumentieren.
-
-## Control guidance
-
-Der Revocationsstatus des Schlüsseln erfasst, ob der Schlüssel zurückgezogen wurde, etwa weil er aufgrund einer Kompromittierung nicht mehr sicher verwendet werden kann.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a0e4d959-6ed7-4c83-acf8-29901ad3ddf9/_7d843f5e-e393-4f0b-a72c-0c3de4936859.md

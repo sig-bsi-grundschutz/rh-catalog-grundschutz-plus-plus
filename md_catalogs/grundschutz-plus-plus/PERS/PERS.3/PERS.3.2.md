@@ -1,9 +1,1 @@
-# PERS.3.2 - \[Personalzugang\] Verfahrensanweisungen
-
-## Control Statement
-
-Personal für Mitarbeitende SOLLTE explizit zur Einhaltung von Verfahrensanweisungen bei Neuzugang anweisen.
-
-## Control guidance
-
-Wenn neue Mitarbeitende keine explizite Anweisung erhalten, dass Sicherheitsanweisungen existieren und einzuhalten sind, könnte es zu verspäteter Kenntnisnahme der Regelungen und dadurch zu Mängeln in der Einhaltung kommen. Das ist insbesondere bei Mitarbeitenden der Fall, die in manche Informationsverarbeitungsprozesse eingebunden sind, aber keinen Zugang zu Plattformen wie dem Intranet erhalten: Werden Verfahrensanweisungen nur im Intranet abgelegt, aber nicht bei Neuzugang explizit bekannt gegeben, so können diese Personen keine Kenntnis davon nehmen. Die Menge der Verfahrensanweisungen ergibt sich aus den für die jeweilige Tätigkeit relevanten gesetzlichen Anforderungen, sowie den Anforderungen zu den Handlungsworten „anweisen“ und „verbieten“.
+../../../.by-id/grundschutz-plus-plus/_8c802b3e-567c-4dd2-a7d0-c915659deb57/_2af62e3f-0681-400d-b829-ab05178a15c4/_2bd3c14a-de1c-436e-9400-3ae619ab9b9a.md

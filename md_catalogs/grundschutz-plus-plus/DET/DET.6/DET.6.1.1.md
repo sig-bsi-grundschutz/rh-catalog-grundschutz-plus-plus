@@ -1,17 +1,1 @@
----
-x-trestle-set-params:
-  det.6.1.1-prm1:
-    values:
-  det.6.1.1-prm2:
-    values:
----
-
-# DET.6.1.1 - \[Vorfallserkennung\] Automatisierte Feststellung
-
-## Control Statement
-
-Detektion SOLLTE kritische Vorfälle anhand von {{ insert: param, det.6.1.1-prm1 }} durch {{ insert: param, det.6.1.1-prm2 }} protokollieren.
-
-## Control guidance
-
-Zur Erfüllung der Anforderung ist es nicht erforderlich, dass alle denkbaren Sicherheitsvorfälle automatisch erkannt werden, sondern nur, dass diejenigen Vorfälle, die in der vorhandenen Infrastruktur automatisch feststellbar sind und mit einem hohen Risiko verbunden sind, automatisch festgestellt werden. Beispiele sind hier ein Virenbefall des zentralen Verzeichnisdienstes, unautorisierte Datenabflüsse oder das Aufbrechen eines Fensters im Sicherheitsbereich. Ressourcen meint hier z.B. Systeme, Zugangskonten, Datenkategorien.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_2bad125b-a136-415f-b72f-47c999fe16e8/_92f55893-595b-4d3d-80eb-ef8e7b5ed1cb.md

@@ -1,9 +1,1 @@
-# ARCH.4.3 - \[Zugangsbeschränkungen\] Authentifizierung von Routingprotokollen
-
-## Control Statement
-
-Architektur für Netze SOLLTE Änderungen an Routing-Tabellen im Einklang mit den zugehörigen Anforderungen des Identitäts- und Berechtigungsmanagements authentifizieren.
-
-## Control guidance
-
-Hierzu zählt z.B. die Authentifizierung von BGP/OSPF-Sitzungen zur Verhinderung von Route Hijacking, BGP origin validation with RPKI oder OSPF/ISIS/BGP MD5 or TTL+hMAC authentication. Die Formulierung "im Einklang mit den Festlegungen des Identitäts- und Berechtigungsmanagements" bedeutet, dass die Authentifizierung so erfolgt, wie in der Praktik IDM festgelegt. Hierzu gehört insbesondere die Verwendung aktueller kryptographischer Verfahren, wie sie im Thema Kryptographie zu finden ist.
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_c2d727b8-fcd4-46d5-a64b-b3901ea738d8/_739ad3ad-cbbc-4809-9f20-1c59e85c864b.md

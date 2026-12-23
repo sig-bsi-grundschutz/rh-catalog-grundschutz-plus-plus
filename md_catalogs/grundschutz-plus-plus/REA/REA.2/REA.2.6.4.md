@@ -1,9 +1,1 @@
-# REA.2.6.4 - \[Reaktion\] Service Level
-
-## Control Statement
-
-Sicherheitsvorfallsbehandlung KANN Service Level verankern.
-
-## Control guidance
-
-Service Level bei der Sicherheitsvorfallsbehandlung legen verbindliche Zielvorgaben für Reaktions- und Bearbeitungszeiten fest, z. B. wie schnell ein Sicherheitsvorfall erkannt, bestätigt, eingestuft und gelöst werden muss. Damit wird sichergestellt, dass alle Beteiligten klare Erwartungen an Schnelligkeit und Qualität der Reaktion haben.
+../../../.by-id/grundschutz-plus-plus/_28b2c88b-1a2a-4f9f-81c0-5d46b50c8f04/_30760622-d505-4b78-a59c-4acdee3c4a6b/_21a311d8-46eb-4844-b6ae-7ec7597fb124.md

@@ -1,9 +1,1 @@
-# DEV.3.2 - \[Softwareentwicklung - Härtung\] Routinen zur Fehlerbehandlung
-
-## Control Statement
-
-Entwicklung für Anwendungen SOLLTE spezifische und allgemeine Routinen zur Fehlerbehandlung ausführen.
-
-## Control guidance
-
-Behandeln Sie Fehler (Exceptions) möglichst nahe an der Quelle (z.B. Buffer Overflows, fehlende Dateien) und sehen sie eine Routine vor, die unerwartete Fehler abfängt. Geben Sie passende Fehlermeldungen aus und protokollieren Sie Fehler.
+../../../.by-id/grundschutz-plus-plus/_108b65aa-5964-49d7-b9eb-dc8946a923ca/_dad9060e-baa4-4044-9ec0-796714c4fbd5/_e06f7f69-4c90-4e39-b6be-a9428548e824.md

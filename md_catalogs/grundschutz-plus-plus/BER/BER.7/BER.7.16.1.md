@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  ber.7.16.1-prm1:
-    values:
----
-
-# BER.7.16.1 - \[Schlüsselmanagement\] Zertifizierungsstelle
-
-## Control Statement
-
-Berechtigung SOLLTE die Beglaubigung von Schlüsseln {{ insert: param, ber.7.16.1-prm1 }} zuweisen.
-
-## Control guidance
-
-Die Beglaubigung von Schlüsseln ist technisch komplex. Gleichzeitig hängt von ihr die Vertrauensstellung von Systemen und Anwendungen im Informationsverbund ab. Daher ist es sinnvoll diese Aufgabe konkret bestimmten Personen oder Rollen zuzuweisen.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a0e4d959-6ed7-4c83-acf8-29901ad3ddf9/_7b80290b-5c6d-4e39-857c-0a63a8e2543a.md

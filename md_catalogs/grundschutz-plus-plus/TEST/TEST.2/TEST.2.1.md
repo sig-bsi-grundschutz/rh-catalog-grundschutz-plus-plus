@@ -1,9 +1,1 @@
-# TEST.2.1 - \[Vorbereitung\] Versionshistorie
-
-## Control Statement
-
-Änderungen und Tests SOLLTE eine Versionshistorie wesentlicher Änderungen protokollieren.
-
-## Control guidance
-
-Wesentlich sind Änderungen, wenn sie Auswirkungen auf die Informationssicherheit von Produktivsystemen und -anwendungen haben können, die über eine geringe Anzahl von Nutzenden hinausgeht.
+../../../.by-id/grundschutz-plus-plus/_554ba2da-7317-4792-8548-141250039260/_04395293-6d5e-46e8-bc4b-d1ce49d08c7d/_4fb97f16-4d41-49cb-99fe-ff623b2a2874.md

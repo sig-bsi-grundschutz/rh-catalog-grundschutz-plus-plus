@@ -1,9 +1,1 @@
-# DLS.2.1 - \[Nutzung von digitalen Dienstleistungen\] Mehr-Faktor-Authentifizierung
-
-## Control Statement
-
-Dienstleistersteuerung für Dienstleistungen SOLLTE Mehr-Faktor-Authentifizierung bei Login in Online-Dienste aktivieren.
-
-## Control guidance
-
-Online-Dienste wie die Verwaltung von TK-Rufnummern oder Cloud-Office-Anwendungen sind ein beliebtes Ziel für Angriffe durch Phishing oder Datenleaks. Sichern Sie diese Zugänge mit Mehr-Faktor-Authentifizierung (z.B. OTP) ab.
+../../../.by-id/grundschutz-plus-plus/_1291637b-aa0e-4b80-a309-5aca40e1c01b/_2d92d691-07fe-4bc6-8c39-5bdaabb3e027/_8bbca369-db4c-421d-b930-f4257acc1b83.md

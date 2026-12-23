@@ -1,9 +1,1 @@
-# KONF.6.2 - \[Rollen und Berechtigungen\] Gemeinsam genutzte Verzeichnisse
-
-## Control Statement
-
-Konfiguration für Dateiserver SOLLTE die Zugriffsrechte gemeinsam verwendeter Verzeichnisse einschränken.
-
-## Control guidance
-
-Relevant sind hierbei sowohl speziell eingerichtete Verzeichnisse für die gemeinsame Bearbeitung von Dateien als auch Verzeichnisse, die vom System für gemeinsame Dateien verwendet werden, z.B. /tmp. Unter Linux kann das Sticky-Bit verwendet werden, um den Zugriff auf die Dateien in diesem Verzeichnis einzuschränken, so dass nur noch der Eigentümer einer Datei (oder der Eigentümer des Verzeichnisses) diese Datei löschen oder umbenennen darf.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_2bad4a78-2487-4d7d-838b-8a47addae235/_ec10cb70-9101-4293-ab4c-92d57f84af77.md

@@ -1,9 +1,1 @@
-# BES.2.1.6 - \[Bedarfserfassung\] Support- und Wartungsverträge
-
-## Control Statement
-
-Beschaffungsmanagement für IT-Produkte SOLLTE den Bedarf an Support- und Wartungsverträgen basierend auf dem Schutzbedarf für Verfügbarkeit dokumentieren.
-
-## Control guidance
-
-Dies zielt auf den Abschluss von Support- und Wartungsverträgen für alle IT-Produkte ab, deren Verfügbarkeit nicht durch die Institution allein sichergestellt werden kann. Zur Ermittlung des Bedarfes können die Empfehlungen des jeweiligen Anbieters zu Wartungsintervallen herangezogen werden. Dabei kann es vorkommen, dass unterschiedliche Komponenten durchaus unterschiedliche Wartungsintervalle benötigen.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_47a13147-f7c8-47cf-ab97-1ba09b52a759/_0cdd35ea-188d-4731-99e3-27b5dbe8eca6.md

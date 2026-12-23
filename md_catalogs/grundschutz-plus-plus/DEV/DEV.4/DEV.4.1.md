@@ -1,9 +1,1 @@
-# DEV.4.1 - \[Softwareentwicklung - Code\] Nutzerinformation bei kritischen Ereignissen
-
-## Control Statement
-
-Entwicklung für Anwendungen SOLLTE bei sicherheitskritischen Ereignissen die betroffenen Nutzenden informieren.
-
-## Control guidance
-
-Z.B. bei Anmeldung von neuen Geräten, Zurücksetzen des Passwortes, ungewöhnlichen Standorten oder der Änderung von Stammdaten.
+../../../.by-id/grundschutz-plus-plus/_108b65aa-5964-49d7-b9eb-dc8946a923ca/_788c2014-fff2-45f3-97c4-46f56ece2a1b/_15c87c6f-7b62-4dcf-88a5-f38bb5a00ce5.md

@@ -1,9 +1,1 @@
-# UMS.1.2 - \[Umsetzungsstatus\] Bewertung des Restrisikos
-
-## Control Statement
-
-Umsetzung SOLLTE das bestehende Restrisiko durch die nicht umgesetzten Anforderungen festlegen.
-
-## Control guidance
-
-Die Risiken der Nichtumsetzung von Anforderungen können auch konsolidiert werden, um diese für die Institutionsleitung nachvollziehbarer zu machen.
+../../../.by-id/grundschutz-plus-plus/_af61e9e7-80ee-4630-b603-c615c6a966ec/_6f601170-b962-46c9-9924-8ab879831057/_8b7626ab-3fcf-45bd-a7ba-45705436c909.md

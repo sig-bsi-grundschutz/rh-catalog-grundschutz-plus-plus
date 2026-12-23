@@ -1,9 +1,1 @@
-# NOT.4.12 - \[Datensicherung\] Georedundanz
-
-## Control Statement
-
-Notfallplanung KANN die georedundante Aufbewahrung mindestens einer Kopie der Datensicherung verankern.
-
-## Control guidance
-
-Werden Datensicherungen in der Nähe von Originaldaten aufbewahrt, so könnten beide von Elementaren Gefährdungen wie Überflutungen betroffen sein. Georedundant bedeutet in der Regel 200km Luftlinie oder mehr von den Originaldaten entfernt. Details siehe BSI Kriterien für die Standortwahl von Rechenzentren. Die Anforderung kann auch durch die gegenseitige Aufbewahrung in georedundanten Rechenzentren erfüllt werden.
+../../../.by-id/grundschutz-plus-plus/_723219b0-d58a-432d-bce2-2bf16c5874ae/_1078068d-5241-4138-a16e-22d9c44330fc/_13789041-edcf-4270-a8d1-49bdd0d54ab4.md

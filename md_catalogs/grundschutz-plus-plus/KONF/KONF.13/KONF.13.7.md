@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  konf.13.7-prm1:
-    values:
----
-
-# KONF.13.7 - \[Senden und Empfangen von Nachrichten\] TLS-Reports
-
-## Control Statement
-
-Konfiguration für E-Mail KANN TLS-Reports {{ insert: param, konf.13.7-prm1 }} überprüfen.
-
-## Control guidance
-
-TLS-Reports, auch TLS-RPT (Transport Layer Security Reporting) genannt, sind Berichte, mit denen Betreiber von Mailservern einander Probleme beim E-Mail-Versand über TLS melden können. Sie können Informationen zu Verbindungsproblemen und möglichen Sicherheitsproblemen enthalten. Hierzu kann TLS-RPT (Transport Layer Security Reporting) genutzt werden.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_268f6bca-9550-461a-85a5-7da7908fb95c/_becbeefc-417d-42e4-b2a0-7a296c23fa9c.md

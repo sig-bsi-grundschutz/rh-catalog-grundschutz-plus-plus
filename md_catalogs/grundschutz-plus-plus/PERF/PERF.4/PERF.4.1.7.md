@@ -1,9 +1,1 @@
-# PERF.4.1.7 - \[Managementbewertungen\] Status des Realisierungsplans
-
-## Control Statement
-
-Monitoring-Evaluation SOLLTE die erfolgreiche Umsetzung von Maßnahmen und des damit verringerten Risikos (Status des Umsetzungsplans) als Ergebnis der Überprüfung in einem Managementbericht dokumentieren.
-
-## Control guidance
-
-Die Überprüfung von Umsetzungsdefiziten und Risiken ist im ISMS ein zentraler Bestandteil des Monitorings und der Evaluierung. Monitoring sorgt für die kontinuierliche Beobachtung des Fortschritts bei Maßnahmenumsetzung, während die Evaluierung die Wirksamkeit dieser Maßnahmen bewertet und bei Bedarf Anpassungen empfiehlt. So wird sichergestellt, dass Risiken nachhaltig reduziert und Sicherheitsziele erreicht werden. D. h. der Status des Realisierungsplans muss fortlaufend überprüft werden. Die Ergebnisse dieser Überprüfungen basieren auf den vorab erstellten Auditberichten sowie der geforderten Eignungsprüfung.
+../../../.by-id/grundschutz-plus-plus/_929c7c4f-efe1-4092-907e-ba1e767a1ac3/_b285951e-ef2e-4a4c-987b-a68d08c5ca46/_d24f550c-1502-4587-899b-5e7594363419.md

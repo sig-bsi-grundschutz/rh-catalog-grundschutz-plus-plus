@@ -1,9 +1,1 @@
-# DEV.4.3 - \[Softwareentwicklung - Code\] Softwarebestandteile (SBOM)
-
-## Control Statement
-
-Entwicklung für Anwendungen SOLLTE die Bestandteile mit Hilfe einer Software Bill of Materials (SBOM) vor dem Release dokumentieren.
-
-## Control guidance
-
-Details siehe BSI TR-03183-2. Anwendungen zur Modulverwaltung und Software Composition Analysis (SCA) können dabei unterstützen SBOMs als Teil eines CI/CD Prozesses automatisiert zu sammeln.
+../../../.by-id/grundschutz-plus-plus/_108b65aa-5964-49d7-b9eb-dc8946a923ca/_788c2014-fff2-45f3-97c4-46f56ece2a1b/_5b695087-3a35-441a-b8c9-9937a681a996.md

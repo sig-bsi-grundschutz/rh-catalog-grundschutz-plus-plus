@@ -1,9 +1,1 @@
-# UMS.6.2 - \[Umsetzungsfortschrittsverfolgung\] Fortschreibung des Umsetzungsplans
-
-## Control Statement
-
-Umsetzung MUSS ein Verfahren zur Fortschreibung des Umsetzungsplans verankern.
-
-## Control guidance
-
-Die Fortschreibung sollte die Anpassung von Zeitplänen und Ressourcenzuweisungen, Neubewertungen von Prioritäten, die Ergänzung neuer Maßnahmen und Streichung nicht mehr relevanter Maßnahmen sowie die Integration von Erkenntnissen aus der Wirksamkeitsprüfung umfassen.
+../../../.by-id/grundschutz-plus-plus/_af61e9e7-80ee-4630-b603-c615c6a966ec/_7a14fdd1-99c6-4443-b48d-90e1bf4a73a9/_2383a636-5eab-43e4-b026-c6fbaae7ae56.md

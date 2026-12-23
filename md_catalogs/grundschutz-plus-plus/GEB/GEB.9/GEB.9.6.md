@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  geb.9.6-prm1:
-    values:
----
-
-# GEB.9.6 - \[Versorgungseinrichtungen\] Zugang zu Räumen für technische Infrastruktur
-
-## Control Statement
-
-Gebäudemanagement für Räume für technische Infrastruktur SOLLTE den Zugang zu Räumen für technische Infrastruktur auf {{ insert: param, geb.9.6-prm1 }} einschränken.
-
-## Control guidance
-
-HIerzu gehören insbesondere Versorgungsverteiler, z.B. für Netzverteilung, Frischwasser, Abwasser, Stromversorgung und andere zentrale Versorgungseinrichtungen. sind essenziell für die Einsatzfähigkeit und den Schutz des Gebäudes. Der Zugang zu diesen Verteilern kann z.B. durch Schließanlagen, Bewachung und Einbruchmeldesysteme realisiert werden.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_846b6374-b374-4f2f-8088-84695b2bcb05/_7260f1aa-7b3b-42aa-a4f2-c85bd8047a4b.md

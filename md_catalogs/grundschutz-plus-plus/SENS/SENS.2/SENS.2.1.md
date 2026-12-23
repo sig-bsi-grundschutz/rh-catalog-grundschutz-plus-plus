@@ -1,9 +1,1 @@
-# SENS.2.1 - \[Grundlegende Sensibilisierung\] Schutzziele
-
-## Control Statement
-
-Sensibilisierung für Nutzende SOLLTE zu den Schutzzielen Verfügbarkeit, Vertraulichkeit und Integrität sensibilisieren.
-
-## Control guidance
-
-Für die grundlegende Schulung kann z.B. auf den Online-Kurs des BSI zum IT-Grundschutz zurückgegriffen werden.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_32b3abbe-7d9a-466f-afe5-4a42be1cc24a/_3d48b1b4-4896-456f-8c7b-46e0b63a1e68.md

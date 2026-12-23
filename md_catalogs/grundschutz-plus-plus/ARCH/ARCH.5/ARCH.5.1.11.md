@@ -1,9 +1,1 @@
-# ARCH.5.1.11 - \[Perimeterschutz\] P-A-P-Struktur
-
-## Control Statement
-
-Architektur für Externe Netzanschlüsse SOLLTE eine P-A-P-Struktur für eingehende und ausgehende Verbindungen installieren.
-
-## Control guidance
-
-Die P-A-P-Struktur besteht aus 2 Paketfiltern (P) und einem Filter auf Anwendungsebene (A), die durch Hardware getrennt sind und alle Verbindungen auf Anwendungsebene filtern. In Hardware getrennte Systeme sind hier solche, die jeweils über eigene Rechenkomponenten (CPU, RAM, etc.) verfügen und nur über Netzverbindungen zusammenhängen. Dies minimiert die Angriffsfläche für übergreifende Angriffe wie Covert Channel oder Side Channel.
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_8180b8ce-d57d-4a68-be79-76c647fc96f9/_bd23cb10-ab1e-42b2-81bc-b7c1705fb16a.md

@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  det.4.12.1-prm1:
-    values:
----
-
-# DET.4.12.1 - \[Überwachung von Aktivitäten\] Auslastung des Netzes
-
-## Control Statement
-
-Detektion für Netze SOLLTE die Auslastung des Netzes anhand von {{ insert: param, det.4.12.1-prm1 }} überwachen.
-
-## Control guidance
-
-Die Überwachung der Netzauslastung ermöglicht eine schnelle Reaktion bei Verfügbarkeitsproblemen. Wichtige Indikatoren sind Auslastung der verfügbaren Bandbreite, Netzlatenz und Packverluste. Unerwartet hoher Datenverkehr kann auch ein Indiz für einen unautorisierten Zugriff auf große Datenmengen sein. Zur Umsetzung ist es zweckmäßig zunächst Normwerte zu ermitteln (Baselining).
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_d1295ff6-7958-42f2-9e5e-987b0ed117dc/_1fc84b56-0931-439d-9b5a-4642926e0d04.md

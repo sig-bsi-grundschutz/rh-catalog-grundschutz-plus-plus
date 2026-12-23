@@ -1,9 +1,1 @@
-# ARCH.9.5 - \[Kapazitätsmanagement\] Schutz gegen volumetrische DoS-Angriffe
-
-## Control Statement
-
-Architektur für Netze KANN Schutzmaßnahmen gegen volumetrische DoS-Angriffe aktivieren.
-
-## Control guidance
-
-Volumetrische Angriffe können z.B. durch die Verwendung von Anycast-DNS, Upstream Rate Limiting, On-Premise- oder Cloud-Scrubbing, BGP FlowSpec-Filter, Auto-Null-Routing oder Remotely Triggered Blackholing abgewehrt werden.
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_60e6c533-2880-4ce2-99b0-a544a6110f14/_ac441ef0-08de-40c4-b600-8be20d8a55b1.md

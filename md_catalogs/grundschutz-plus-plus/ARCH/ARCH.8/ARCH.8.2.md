@@ -1,9 +1,1 @@
-# ARCH.8.2 - \[Ausfallsicherheit\] Redundante TK-Anbindung
-
-## Control Statement
-
-Architektur für Externe Netzanschlüsse KANN redundante TK-Anbindungen für eingehende und ausgehende Verbindungen installieren.
-
-## Control guidance
-
-Telekommunikationsanbindungen sind z.B. SIP-Trunks zum öffentlichen Telefonnetz (PSTN). Für weitere Details siehe „Kompendium für organisationsinterne Telekommunikationssysteme mit erhöhtem Schutzbedarf".
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_f05e8f6f-a5f0-41b9-9a37-f859152401aa/_11904e1d-22f5-4855-b2b4-5b82a423c2d7.md

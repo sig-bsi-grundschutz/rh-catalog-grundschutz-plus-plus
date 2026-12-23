@@ -1,9 +1,1 @@
-# KONF.1.1 - \[Grundlagen\] Verfahren und Regelungen
-
-## Control Statement
-
-Konfiguration MUSS Verfahren und Regelungen zum Konfigurationsmanagement verankern.
-
-## Control guidance
-
-Die Umsetzung kann in einem eigenen Prozess, oder integriert in andere Prozesse und Aufgaben erfolgen. Die bei der Festlegung des Verfahrens im Einzelnen zu berücksichtigenden Inhalte ergeben sich aus den Anforderungen dieser Praktik.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_4883c2b8-50c2-5454-b1f3-4bee8ba4e940/_88097b92-337f-4adf-b7b9-ebd62e78ce7f.md

@@ -1,9 +1,1 @@
-# SENS.11.2 - \[Sensibilisierung der Leitungsebene\] Führen als Vorbild
-
-## Control Statement
-
-Sensibilisierung für Führungskräfte SOLLTE zu ihrer Vorbildfunktion bei der Informationssicherheit sensibilisieren.
-
-## Control guidance
-
-Die Vorbildfunktion von Führungskräften ist entscheidend, um eine robuste Sicherheitskultur zu etablieren und die Einhaltung der geschulten Inhalte im Arbeitsalltag zu gewährleisten.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_0c5e4691-4fe6-42a1-b809-4b326c292b67/_c5032864-bc5c-4f60-a136-9b10aa2f3f10.md

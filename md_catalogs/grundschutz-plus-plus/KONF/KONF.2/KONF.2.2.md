@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  konf.2.2-prm1:
-    values:
----
-
-# KONF.2.2 - \[Konfiguration von Systemen\] Kryptographische Verfahren in IT-Systemen
-
-## Control Statement
-
-Konfiguration für IT-Systeme SOLLTE kryptographische Verfahren nach {{ insert: param, konf.2.2-prm1 }} im Einklang mit den zugehörigen Anforderungen zum Identitäts- und Berechtigungsmanagement aktivieren.
-
-## Control guidance
-
-Kryptographie wird für die Authentifizierung, Verschlüsselung und Integritätprüfung in Systemen verwendet, z.B. bei der Verschlüsselung von Speichermedien, bei der Anmeldung am System, Transportverschlüsselung von Systemupdates oder Integritätsprüfung von Systemfunktionen. Die Formulierung "im Einklang mit den zugehörigen Anforderungen zum Identitäts- und Berechtigungsmanagement" bedeutet, dass die Funktionen so zu konfigurieren sind, wie in der Praktik Berechtigung (BER) festgelegt. Hierzu gehört insbesondere die Verwendung aktueller kryptographischer Verfahren, wie sie im Thema Kryptographie zu finden ist.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_c5a737da-f4f1-4e79-bd36-4600f2d4e6bb/_e4570c64-4790-4a5c-95e4-4c168d447566.md

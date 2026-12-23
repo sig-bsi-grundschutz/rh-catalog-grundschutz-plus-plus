@@ -1,9 +1,1 @@
-# BES.4.8.2 - \[Auswahl von Produkten und Dienstleistungen\] Cloud-Konformität
-
-## Control Statement
-
-Beschaffungsmanagement für Cloud-Dienste SOLLTE einen Konformitätsnachweis durch Dritte vereinbaren.
-
-## Control guidance
-
-Beispielsweise durch ein C5 Testat. Hierbei ist zu prüfen, ob der Geltungsbereich und der Schutzbedarf die genutzten Clouddienste erfasst (Auswertung des Nachweises). Dies gilt auch für Subdienstleister.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_96adc7ae-935e-4dae-83ab-07521980bc56/_ccb6ba42-3bb5-4ef8-b089-70a6e383f96c.md

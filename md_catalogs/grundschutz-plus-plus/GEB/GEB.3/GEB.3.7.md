@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  geb.3.7-prm1:
-    values:
----
-
-# GEB.3.7 - \[Physischer Zutritt\] Kontrolle der Zutrittskontrolle
-
-## Control Statement
-
-Gebäudemanagement für Standorte SOLLTE die angewendeten Zutrittskontrollmaßnahmen {{ insert: param, geb.3.7-prm1 }} überprüfen.
-
-## Control guidance
-
-Die Funktionsfähigkeit von Zugangkontrollen wie Wachdiensten und Schließanlagen ist essenziell, um den Zutritt Unbefugter wirksam verhindern zu können. Regelmäßige Überprüfungen können beispielsweise durch angekündigte oder unangekündigte Rundgänge, die stichprobenartige Auswertung von Kameraaufzeichnungen und Logbüchern oder die Analyse verschiedener Kennzahlen erfolgen.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_ae1d6874-2947-4e06-9dac-edb94ba47bd2/_407e3436-9719-4c45-a009-183c7818d376.md

@@ -1,17 +1,1 @@
----
-x-trestle-set-params:
-  sens.1.2-prm1:
-    values:
-  sens.1.2-prm2:
-    values:
----
-
-# SENS.1.2 - \[Grundlagen\] Erfolgsmessung
-
-## Control Statement
-
-Sensibilisierung SOLLTE den Erfolg der Sensibilisierung anhand {{ insert: param, sens.1.2-prm1 }} {{ insert: param, sens.1.2-prm2 }} überprüfen.
-
-## Control guidance
-
-Zur Erfolgsmessung sind sowohl quantitative als auch qualitative Kriterien heranzuziehen, die unabhängig nachvollziehbar und überprüfbar sind. Erfolg zeigt sich dabei sowohl im erworbenen Wissen der Zielgruppen zur Informationssicherheit als auch in der tatsächlich umgesetzten Praxis von Schutzmaßnahmen.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_63746a4e-6b94-5a84-9391-4853c411263b/_9d6cd1f9-6aa0-4042-a9dd-9d696a75a6de.md

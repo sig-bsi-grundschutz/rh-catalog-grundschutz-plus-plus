@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  ber.7.14-prm1:
-    values:
----
-
-# BER.7.14 - \[Schlüsselmanagement\] Schlüssel vor Ablauf prüfen
-
-## Control Statement
-
-Berechtigung SOLLTE Schlüssel auf das baldige Auslaufen der Nutzungszeit {{ insert: param, ber.7.14-prm1 }} überprüfen.
-
-## Control guidance
-
-Wird die Gültigkeit von Schlüsseln vor dem Auslaufen nicht überwacht, so könnten Schlüssel ungültig werden, wodurch Schnittstellen oder Anwendungen plötzlich nicht mehr verfügbar sein könnten. Läuft ein Schlüssel bald ab, obwohl der Zweck weiterhin bestehen bleibt, so ist es sinnvoll den Schlüssel rechtzeitig durch einen neuen zu ersetzen. Hierbei ist zu beachten, dass bei Schlüsselwechsel verschlüsselte Daten entschlüsselt und erneut verschlüsselt werden.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a0e4d959-6ed7-4c83-acf8-29901ad3ddf9/_681822fa-f526-4580-9436-7c7d4c94edf3.md

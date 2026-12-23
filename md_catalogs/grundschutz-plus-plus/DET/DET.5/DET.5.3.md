@@ -1,9 +1,1 @@
-# DET.5.3 - \[Management von Schwachstellen\] Schwachstellenscans
-
-## Control Statement
-
-Detektion SOLLTE eine Vorgehensweise zum Scan nach Schwachstellen einschließlich deren Auswertung und Behandlung verankern.
-
-## Control guidance
-
-Über das Netz erreichbare Schwachstellen bergen das Risiko, dass hierüber Angriffe in IT-Systeme und Anwendungen eindringen, Daten auslesen oder sich über das Netz verbreiten. Schwachstellenscans finden solche Lücken, indem sie Anfragen zu bekannten Schwachstellen im Netz stellen und die Antworten auswerten. Regelmäßige Scans tragen dazu bei, dass Sicherheitslücken entdeckt werden, bevor sie ausgenutzt werden.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_053a7519-64e7-4569-96e1-05dd10d73588/_7f84ed26-e585-402f-bc0e-40904319cfc8.md

@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  ber.7.7-prm1:
-    values:
----
-
-# BER.7.7 - \[Schlüsselmanagement\] Kein Transport privater Schlüssel
-
-## Control Statement
-
-Berechtigung KANN den Export privater Schlüssel durch {{ insert: param, ber.7.7-prm1 }} autorisieren.
-
-## Control guidance
-
-Im Allgemeinen ist es sinnvoll, private Schlüssel nur dort zu erzeugen, wo sie auch genutzt werden. Andernfalls könnten sie durch den Export kompromittiert werden. Hiervon sind allerdings zahlreiche Ausnahmen denkbar, z.B. zur Schlüsselerzeugung auf besonders abgesicherten Systemen, zum Transport auf Redundanzsysteme oder zur Datensicherung. Daher ist eine Abwägung sinnvoll, ob der Export zu genehmigen ist.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a0e4d959-6ed7-4c83-acf8-29901ad3ddf9/_c28426cd-d01c-427d-bade-141936177c55.md

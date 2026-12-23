@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  geb.10.2.7-prm1:
-    values:
----
-
-# GEB.10.2.7 - \[Schutz vor Elementarschäden\] Brandschutzprüfung
-
-## Control Statement
-
-Gebäudemanagement für Standorte SOLLTE die Wirksamkeit der Brandschutzmaßnahmen {{ insert: param, geb.10.2.7-prm1 }} überprüfen.
-
-## Control guidance
-
-Eine regelmäßige Überprüfung von Brandmeldeanlagen, Rauchmeldern und organisatorische Maßnahmen stellt sicher, dass diese weiterhin funktionieren. Hier besteht ein enger Zusammenhang zu Compliance-Verpflichtungen, die Brandschutzprüfungen fordern.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_cbe8a318-2d67-4edc-a3d6-b892498b111b/_3b904a6b-c440-4360-ab4a-37b76fc639a7.md

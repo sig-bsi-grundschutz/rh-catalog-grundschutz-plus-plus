@@ -1,9 +1,1 @@
-# KONF.6.15 - \[Rollen und Berechtigungen\] Virtualisierte Browser-Umgebung
-
-## Control Statement
-
-Konfiguration für Webbrowser KANN Virtualisierte Browser-Umgebung aktivieren.
-
-## Control guidance
-
-Eine Browser-Umgebung ist virtualisiert, wenn der Code des Browser nicht im Betriebssystem des Clients, sondern in einem dediziert hierzu virtualisierten Betriebssystem ausgeführt wird, z.B. ReCoBS.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_2bad4a78-2487-4d7d-838b-8a47addae235/_2717f887-571c-4830-a5de-a87c44bbca23.md

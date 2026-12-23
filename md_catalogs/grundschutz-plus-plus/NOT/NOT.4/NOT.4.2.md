@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  not.4.2-prm1:
-    values:
----
-
-# NOT.4.2 - \[Datensicherung\] Sicherung des Systems
-
-## Control Statement
-
-Notfallplanung für IT-Systeme SOLLTE deren Datensicherung {{ insert: param, not.4.2-prm1 }} ausführen.
-
-## Control guidance
-
-Zu den erforderlichen Daten können z.B. Konfigurationsdateien des Betriebssystems, Firmware, Lizenzen, Treiber und die Systemdokumentation gehören. Bei gleichartigen Systemen kann die Anforderung auch durch die Sicherung einer Kopie erfolgen, wenn mit dieser alle IT-Systeme dieser Art funktionsfähig wiederhergestellt werden können. Die Anforderung kann auch durch die Wiederherstellung aus einem Versionskontrollsystem erfolgen.
+../../../.by-id/grundschutz-plus-plus/_723219b0-d58a-432d-bce2-2bf16c5874ae/_1078068d-5241-4138-a16e-22d9c44330fc/_a77c3a5e-44fc-482c-974a-e4d9dc7cd255.md

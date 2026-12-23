@@ -1,9 +1,1 @@
-# ARCH.5.1.2 - \[Perimeterschutz\] Netzbasierte Angriffe
-
-## Control Statement
-
-Architektur für Netze SOLLTE bekannte netzbasierte Angriffsmethoden blockieren.
-
-## Control guidance
-
-Netzbasierte Angriffe verwenden Netzwerktechnologien (typischerweise auf OSI Layer 2-3), z.B. Fragmentierungsangriffe. Beispiele für mögliche Maßnahmen sind DHCP snooping, ARP/Dynamic ARP Inspection, IP-source guard, BPDU guard, root guard, port-security (sticky MAC).
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_8180b8ce-d57d-4a68-be79-76c647fc96f9/_09d37d0c-fda7-4f38-9aa6-f8cbae7d878d.md

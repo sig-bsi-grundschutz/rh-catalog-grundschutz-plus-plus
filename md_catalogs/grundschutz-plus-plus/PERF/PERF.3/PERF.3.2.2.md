@@ -1,9 +1,1 @@
-# PERF.3.2.2 - \[Audits\] Kommunikation an Stakeholder
-
-## Control Statement
-
-Monitoring-Evaluation MUSS alle relevanten Stakeholder über die Auditergebnisse informieren.
-
-## Control guidance
-
-Eine angemessene Kommunikation der Auditergebnisse an alle relevanten Stakeholder muss sichergestellt werden, um das Bewusstsein für identifizierte Risiken zu schärfen und die Umsetzung von Verbesserungsmaßnahmen zu fördern. Die Auswertung von Auditergebnissen dient dazu, systematische Abweichungen, Schwachstellen und Verbesserungspotenziale im Informationssicherheitsmanagement zu identifizieren. Diese Maßnahmen werden anschließend in den Umsetzungsplan eingefügt und ihre Umsetzung nachverfolgt.
+../../../.by-id/grundschutz-plus-plus/_929c7c4f-efe1-4092-907e-ba1e767a1ac3/_fcc79624-9fa4-4e70-9ad8-89af7dfdc777/_3f9935bd-65fa-4212-a7e7-726f39933c7d.md

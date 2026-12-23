@@ -1,9 +1,1 @@
-# GEB.9.5.1 - \[Versorgungseinrichtungen\] Physisch geschützte Verlegung
-
-## Control Statement
-
-Gebäudemanagement für Standorte SOLLTE eine geschützte Kabelverlegung installieren.
-
-## Control guidance
-
-Freigelegte Glasfaser- oder Kupferleitungen könnten angezapft oder durchtrennt werden. Die Implementierung kann z.B. Erfolgen durch: Das Verlegen von Backbone-Kabeln in Metallrohren oder verschlossenen Kabelschränken; manipulationssichere Siegel an Stellen, an denen die Kabel die Sicherheitsbereiche verlassen.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_846b6374-b374-4f2f-8088-84695b2bcb05/_71c569f6-99e4-4fd4-8648-84b9c8a0539e.md

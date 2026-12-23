@@ -1,9 +1,1 @@
-# SENS.3.1 - \[Schutz vor Schadprogrammen\] Schadprogramme
-
-## Control Statement
-
-Sensibilisierung für Nutzende SOLLTE gegen die Risiken von Schadprogrammen sensibilisieren.
-
-## Control guidance
-
-Viele Dateitypen, wie z. B. Office-Dateien mit Makros, Adobe PDF, .exe, .ps1, oder .vbs, können Schadcode enthalten, der bei Ausführung die Kontrolle über das System übernimmt und Angreifern zur weiteren Ausbreitung im Informationsverbund dient.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_f580d6e8-61d4-4a7f-8552-d99586634099/_f5f8738d-0c08-4b55-a01a-e8883d6401c8.md

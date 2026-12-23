@@ -1,9 +1,1 @@
-# BER.3.3 - \[Zugangskonten\] Einschränkung des Managements
-
-## Control Statement
-
-Berechtigung SOLLTE das Management von Zugangskonten auf Administrierende einschränken.
-
-## Control guidance
-
-Management meint hier Aktionen wie z.B. das Erstellen oder Ändern von Metadaten oder Berechtigungen oder die Löschung des Zugangskontos.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_2d8f7753-5bd5-42d3-8e26-1ef4582da9ea/_6b065020-06dc-4be4-86f7-12371499a6c0.md

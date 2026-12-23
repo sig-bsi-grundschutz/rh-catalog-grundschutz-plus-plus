@@ -1,9 +1,1 @@
-# BER.4.1.1 - \[Berechtigungsmanagement\] Rollenbasierte Berechtigung
-
-## Control Statement
-
-Berechtigung SOLLTE Berechtigungen rollenbasiert zuweisen.
-
-## Control guidance
-
-Aus Gründen der Nachvollziehbarkeit und des administrativen Aufwands wird die direkte Vergabe von Berechtigungen an Einzelkonten vermieden. Berechtigungen werden gemäß dem Least-Privilege-Prinzip in Rollen gebündelt, wobei die Zuweisung und der Entzug ausschließlich über diese Rollen erfolgt. Etwaige Ausnahmen, beispielsweise für temporäre Spezialrechte, werden restriktiv gehandhabt, nachvollziehbar dokumentiert und zeitlich befristet.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a4083c4c-2ba7-4444-be07-6171b5d83f28/_a9aa521b-e610-40ae-80d0-f1dd3b4ec47f.md

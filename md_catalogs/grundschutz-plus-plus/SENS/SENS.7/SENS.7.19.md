@@ -1,9 +1,1 @@
-# SENS.7.19 - \[Umgang mit spezifischen Zielobjekten\] Unverschlüsselte SMS oder MMS
-
-## Control Statement
-
-Sensibilisierung für Nutzende von Mobilen Endgeräten KANN die Kommunikation über SMS oder MMS untersagen.
-
-## Control guidance
-
-SMS und MMS werden in der Regel unverschlüsselt übertragen und sind daher nicht für sensible Informationen geeignet. Stattdessen kann oft auf verschlüsselte Anwendungen wie Messenger oder VoIP zurückgegriffen werden.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_364dfb41-a2c3-439e-8e80-a65d7ff4a41e/_99a4ed67-648c-4dfb-8fcf-2ce1b8a907db.md

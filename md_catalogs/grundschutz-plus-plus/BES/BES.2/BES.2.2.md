@@ -1,9 +1,1 @@
-# BES.2.2 - \[Bedarfserfassung\] Dokumentation des Rechtsraums und der Datenlokation
-
-## Control Statement
-
-Beschaffungsmanagement für Cloud-Dienste SOLLTE Rechtsraum und Datenlokation dokumentieren.
-
-## Control guidance
-
-Beispielsweise könnte die Datenlokation auf europäische Standorte eingeschränkt sein, während der Anbieter seinen Hauptsitz im außereuropäischen Rechtsraum hat und daher nicht der DSGVO unterliegt. Werden keine Daten aus dem Informationsverbund verarbeitet, so ist die Anforderung entbehrlich.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_47a13147-f7c8-47cf-ab97-1ba09b52a759/_d4001ad1-3cac-4b4c-b075-dae3a8678a65.md

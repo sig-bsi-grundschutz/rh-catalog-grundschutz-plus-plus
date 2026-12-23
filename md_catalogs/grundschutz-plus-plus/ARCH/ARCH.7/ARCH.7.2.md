@@ -1,9 +1,1 @@
-# ARCH.7.2 - \[Dedizierte Systeme\] Dedizierte Hardware
-
-## Control Statement
-
-Architektur für Hostsysteme KANN diese auf dedizierter Hardware platzieren.
-
-## Control guidance
-
-Um die Verfügbarkeit ausreichender Ressourcen sicherzustellen und zyklische Abhängigkeiten zu vermeiden (z.B. einen VM-Host, dessen Domain Controller auf ihm selbst virtualisiert wird).
+../../../.by-id/grundschutz-plus-plus/_6710c63e-bb40-4742-9bae-1779ba21f2a9/_bf7db888-b581-45a9-bccd-32cc5bdb81b5/_85fe83c0-ac96-43c8-b2a9-98059b801b73.md

@@ -1,9 +1,1 @@
-# GC.3.1.3 - \[Compliance-Management\] Vertragliche Verpflichtungen
-
-## Control Statement
-
-Governance und Compliance SOLLTE vertragliche Verpflichtungen, welche die Verarbeitung von Informationen durch die Institution betreffen, analysieren.
-
-## Control guidance
-
-Vertragliche Verpflichtungen, welche die Verarbeitung von Informationen durch die Institution betreffen, sind dokumentiert. Vertragliche Verpflichtungen meint alle Pflichten, die sich aus rechtlich bindenden Vereinbarungen ergeben, unabhängig davon, ob diese als Vertrag bezeichnet werden oder nicht.
+../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_2889d7fd-4859-4352-9037-3d6a9ace7aa4/_fc2115c2-43fe-4b22-88c5-b28784174936.md

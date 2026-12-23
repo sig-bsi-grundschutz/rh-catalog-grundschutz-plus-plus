@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  konf.2.5.1-prm1:
-    values:
----
-
-# KONF.2.5.1 - \[Konfiguration von Systemen\] Automatische Konfigurationsverwaltung
-
-## Control Statement
-
-Konfiguration für IT-Systeme KANN die Überprüfung der Konfiguration durch {{ insert: param, konf.2.5.1-prm1 }} aktivieren.
-
-## Control guidance
-
-Eine automatische Konfigurationsverwaltung ermöglicht eine einheitliche Konfiguration, z.B. für Passwortvorgaben, Verschlüsselung oder automatische Updates. Insbesondere bei der Verwaltung zahlreicher Endgeräte oder einer Bring Your Own Device Strategie (BYOD) bietet eine solche Verwaltung den einzig praktikablen Ansatz die Sicherheitsparameter der Geräte zu kontrollieren. Dies kann über selbst betriebenes zentrales Managementsystem (UEM oder MDM), Cloud-Dienste wie Intune oder Konfigurationsmanagement-Werkzeuge wie Ansible umgesetzt werden. Bei Abweichungen kann entweder ein automatisierter Mechanismus die erforderliche Konfiguration vornehmen, oder eine manuelle Entscheidung über die passende Behandlung erfolgen.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_c5a737da-f4f1-4e79-bd36-4600f2d4e6bb/_fceb6b0b-2cf9-4644-9f48-c6b307b2d0ad.md

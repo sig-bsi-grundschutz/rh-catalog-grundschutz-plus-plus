@@ -1,9 +1,1 @@
-# PERF.3.1.4 - \[Audits\] Umfang von Audits
-
-## Control Statement
-
-Monitoring-Evaluation MUSS in angemessenem Umfang Audits ausführen.
-
-## Control guidance
-
-Der Umfang eines Audits beschreibt, was, wie und in welchem Rahmen geprüft wird. Dazu gehören der organisatorische und technische Geltungsbereich (z. B. Standorte, Abteilungen, IT-Systeme), der Prüfzeitraum, sowie die eingesetzten Prüfmethoden wie Interviews, Dokumentensichtung oder Systemtests. Der Auditumfang wird vor Beginn des Audits klar definiert, um den Ablauf gezielt zu planen und die Ergebnisse nachvollziehbar zu dokumentieren.
+../../../.by-id/grundschutz-plus-plus/_929c7c4f-efe1-4092-907e-ba1e767a1ac3/_fcc79624-9fa4-4e70-9ad8-89af7dfdc777/_dd98f0ad-e27d-44dd-8a44-1fee1657b714.md

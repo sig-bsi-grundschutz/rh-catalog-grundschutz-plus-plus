@@ -1,9 +1,1 @@
-# SENS.6.1 - \[Umgang mit Datenträgern\] Scan angenommener Wechseldatenträger
-
-## Control Statement
-
-Sensibilisierung für Nutzende SOLLTE zum Virenscan angenommener Wechseldatenträger anweisen.
-
-## Control guidance
-
-Datenträger, wie USB-Sticks aus unbekannten oder externen Quellen, können Schadprogramme enthalten. Der Virenscan kann durch eine Datenträgerschleuse oder durch eine Virenprüfung im IT-System selbst umgesetzt werden.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_44a2f01e-7bc2-4530-aa6f-edd721cb4cd9/_a2cc232d-ff51-45f0-bfe3-be82d53ca390.md

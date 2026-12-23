@@ -1,9 +1,1 @@
-# BER.7.9 - \[Schlüsselmanagement\] Zweckbindung
-
-## Control Statement
-
-Berechtigung SOLLTE Verstöße gegen die Zweckbindung bei der Schlüsselnutzung untersagen.
-
-## Control guidance
-
-Zweckbindung bedeutet, dass der Schlüssel ausschließlich zu dem im Verzeichnis öffentlicher Schlüssel festgelegten Nutzungszweck verwendet werden darf. Die Zweckbindung gilt insbesondere auch für den privaten Schlüssel.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a0e4d959-6ed7-4c83-acf8-29901ad3ddf9/_c5ed06a9-b144-43a9-b269-ff914304036a.md

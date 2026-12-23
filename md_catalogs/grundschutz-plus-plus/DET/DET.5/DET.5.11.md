@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  det.5.11-prm1:
-    values:
----
-
-# DET.5.11 - \[Management von Schwachstellen\] Automatisierte Überwachung von Systemupdates
-
-## Control Statement
-
-Detektion für IT-Systeme SOLLTE den Patchstatus durch {{ insert: param, det.5.11-prm1 }} überwachen.
-
-## Control guidance
-
-Der Patchsstatus des Informationsverbundes kann dabei durch Kennzahlen bestimmt werden, z.B. durchschnittliche Zeit bis zum Patch (Mean Time To Patch), Prozentsatz aktuell gepatchter Assets, Anzahl offener/geschlossener Ausnahmen.
+../../../.by-id/grundschutz-plus-plus/_f479aa5a-6dd9-4b9b-973e-8c4f85b074ed/_053a7519-64e7-4569-96e1-05dd10d73588/_d652bc78-8f87-42ef-a52a-7bdd9a43212f.md

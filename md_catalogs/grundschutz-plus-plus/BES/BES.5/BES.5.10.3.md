@@ -1,9 +1,1 @@
-# BES.5.10.3 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Schwachstellenbehebung
-
-## Control Statement
-
-Beschaffungsmanagement für Einkäufe SOLLTE eine Verpflichtung für Lieferanten, die den Auftraggeber betreffende Schwachstelle zeitnah zu beheben, vereinbaren.
-
-## Control guidance
-
-Die Verpflichtung bezieht sich hierbei auf die gesamte Lebensdauer der Dienstleistungen oder Produkte. Je nach Vertrag kann die Behebung von Schwachstellen z.B. durch Sicherheitsupdates oder den Austausch von Komponenten gewährleistet werden.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_70b4f78c-736e-4e2b-b2bf-367e4b41590d/_d7946adc-4cf2-4fc9-aad7-9d43c6855384.md

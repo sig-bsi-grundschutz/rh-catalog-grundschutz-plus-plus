@@ -1,9 +1,1 @@
-# SENS.2.8.1 - \[Grundlegende Sensibilisierung\] Melden von Fehler- und Warnmeldungen
-
-## Control Statement
-
-Sensibilisierung für Nutzende SOLLTE zum Melden von Fehler- und Warnmeldungen sensibilisieren.
-
-## Control guidance
-
-Unerwartete Fehler- oder Warnmeldungen könnten ein Indiz für weitreichendere Störungen oder sogar einen Angriff sein. Das Melden von Fehler- oder Warnmeldungen ist daher im Zweifel eine gute Idee nicht nur um den Betrieb aufrechtzuerhalten, sondern auch um die Informationssicherheit zu gewährleisten.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_32b3abbe-7d9a-466f-afe5-4a42be1cc24a/_143c39e7-3bee-42e6-9876-dc55973f2ed4.md

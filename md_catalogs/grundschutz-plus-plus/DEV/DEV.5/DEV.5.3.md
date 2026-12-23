@@ -1,9 +1,1 @@
-# DEV.5.3 - \[Softwareentwicklung - Updates\] Integritätsprüfung
-
-## Control Statement
-
-Entwicklung für Anwendungen SOLLTE Nutzende über Möglichkeiten zur Verifikation der Integrität von Installations-, Update- und Patchdateien informieren.
-
-## Control guidance
-
-Dies kann z.B. durch die Veröffentlichung von Prüfsummen über einen authentifizierten Kanal wie eine Webseite mit X.509-Zertifikat erfolgen.
+../../../.by-id/grundschutz-plus-plus/_108b65aa-5964-49d7-b9eb-dc8946a923ca/_accbabf3-e91b-4f5c-a1e3-7109c1971a6b/_878e31fd-614f-4034-8d96-2604e4ed6b92.md

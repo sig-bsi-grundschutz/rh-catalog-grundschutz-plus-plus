@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  dls.3.1-prm1:
-    values:
----
-
-# DLS.3.1 - \[Kontrolle von Dienstleistern\] Einhaltung der Sicherheitsvorgaben
-
-## Control Statement
-
-Dienstleistersteuerung für Dienstleistungen SOLLTE die Einhaltung der Sicherheitsvorgaben durch den Dienstleister {{ insert: param, dls.3.1-prm1 }} überprüfen.
-
-## Control guidance
-
-Hierzu ist zu prüfen, ob Anzeichen vorliegen, dass der Dienstleister die im Vertrag geforderten Vorgaben nicht einhält und falls erforderlich Gegenmaßnahmen einzuleiten. Die Prüfung kann z.B. Zertifikate, regelmäßige Stichproben oder das Monitoring von Datenleaks vorsehen.
+../../../.by-id/grundschutz-plus-plus/_1291637b-aa0e-4b80-a309-5aca40e1c01b/_a804efd3-0198-445a-b065-005a59096b67/_5b17bd9b-ff38-46eb-a1ef-7b38429f128b.md

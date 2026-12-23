@@ -1,9 +1,1 @@
-# SENS.7.14 - \[Umgang mit spezifischen Zielobjekten\] Unautorisierte WLANs
-
-## Control Statement
-
-Sensibilisierung für Nutzende von Mobilen Endgeräten KANN die Nutzung unautorisierter WLANs untersagen.
-
-## Control guidance
-
-Zwar sind immer mehr Verbindungen automatisch verschlüsselt, dennoch bergen WLAN-Verbindungen außerhalb der Institution das Risiko, dass Verbindungsdaten abgefangen oder IT-Systeme angegriffen werden.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_364dfb41-a2c3-439e-8e80-a65d7ff4a41e/_007d7888-bcc0-4595-b448-f178962c609f.md

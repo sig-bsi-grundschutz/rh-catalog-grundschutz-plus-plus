@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  geb.8.4-prm1:
-    values:
----
-
-# GEB.8.4 - \[Verwahrung von Speichermedien\] Überwachung schonender Klimatisierung
-
-## Control Statement
-
-Gebäudemanagement für Archiv KANN für die Datenträger schonende Temperatur und Luftfeuchtigkeit anhand von {{ insert: param, geb.8.4-prm1 }} überwachen.
-
-## Control guidance
-
-IT-Infrastruktur benötigt typischerweise eine Umwelttemperatur von nicht viel mehr als 25°C und eine Luftfeuchtigkeit von nicht über 60%. Bei höheren Werten altern Komponenten schneller und das Risiko von Ausfällen durch Abwärme oder Spannungsüberschläge steigt. Grenzwerte können anhand der Herstellerangaben der im Raum eingesetzten Datenträger ermittelt werden. Die Überwachung kann mit klimatechnischen Sensoren im Raum realisiert werden.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_bce6496a-7e16-411d-84ab-ee463207689e/_b76d96fa-3c33-470e-a624-1fe1aff44cc9.md

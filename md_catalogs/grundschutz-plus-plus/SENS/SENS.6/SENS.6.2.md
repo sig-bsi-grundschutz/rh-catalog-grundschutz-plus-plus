@@ -1,9 +1,1 @@
-# SENS.6.2 - \[Umgang mit Datenträgern\] Verschlüsselung
-
-## Control Statement
-
-Sensibilisierung für Nutzende SOLLTE zum Verschlüsseln von Wechseldatenträgern anweisen.
-
-## Control guidance
-
-Falls Wechseldatenträger zum Austausch vertraulicher Daten verwendet werden, so sind diese vor der ersten Verwendung vollständig zu verschlüsseln. Die Verschlüsselung kann in Hard- oder Software, oder auf Dateiebene erfolgen.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_44a2f01e-7bc2-4530-aa6f-edd721cb4cd9/_ff90bcf5-8c4a-4329-b453-6e77b235687d.md

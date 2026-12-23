@@ -1,9 +1,1 @@
-# KONF.12.7 - \[Kontrollierte Datenverarbeitung\] Erweiterte Attribute
-
-## Control Statement
-
-Konfiguration für Dateiserver SOLLTE erweiterte Attribute aktivieren.
-
-## Control guidance
-
-Erweiterte Attribute ermöglichen die Speicherung von Metadaten zu Dateien zur Speicherung von Zugriffsrechten und Statusindikatoren. Kann unter Linux durch Samba mit Extended Attributes und unter Windows durch Nutzung des NTFS-Dateisystems umgesetzt werden.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_0588c1f1-d57a-4356-a14d-36bdf2f90b53/_7ec374a6-4efc-45a4-b596-4e8fc1402daf.md

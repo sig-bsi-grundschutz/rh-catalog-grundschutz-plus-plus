@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  test.1.2-prm1:
-    values:
----
-
-# TEST.1.2 - \[Grundlagen\] Regelmäßige Überprüfung
-
-## Control Statement
-
-Änderungen und Tests MUSS die Verfahren und Regelungen {{ insert: param, test.1.2-prm1 }} und anlassbezogen auf Aktualität überprüfen.
-
-## Control guidance
-
-Eine geplante Überprüfung der etablierten Verfahren und Regelungen dient dazu festzustellen, ob diese noch wirksam, effizient und an die aktuellen Gegebenheiten angepasst sind. Eine anlassbezogene Überprüfung wird durch spezifische Ereignisse ausgelöst, wie etwa einen schwerwiegenden Sicherheitsvorfall, eine strategische Neuausrichtung der IT oder neue gesetzliche Anforderungen. Der Zweck dieser Anforderung ist es, die kontinuierliche Verbesserung und Anpassungsfähigkeit des Prozesses sicherzustellen, da veraltete Regelungen neuen technologischen Entwicklungen oder Bedrohungen nicht mehr gerecht werden könnten; ein vor Jahren für monolithische Anwendungen konzipierter Prozess ist beispielsweise für agile Entwicklungsmethoden oder Microservice-Architekturen ungeeignet. Die regelmäßige Überprüfung kann die Effektivität des Sicherheitsmanagements langfristig aufrechterhalten und die Resilienz der Institution stärken.
+../../../.by-id/grundschutz-plus-plus/_554ba2da-7317-4792-8548-141250039260/_823f4816-4b5f-5e90-8651-cbc9abc339ed/_d7d1a4e4-2fbc-404c-a245-a82174f694d4.md

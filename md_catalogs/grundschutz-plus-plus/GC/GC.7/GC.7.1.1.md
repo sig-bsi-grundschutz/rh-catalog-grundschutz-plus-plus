@@ -1,9 +1,1 @@
-# GC.7.1.1 - \[Informationssicherheitseinstufung\] Festlegung der Geschäftsprozesse
-
-## Control Statement
-
-Governance und Compliance MUSS die Geschäftsprozesse oder Informationen die für den Geltungsbereich relevant sind festlegen.
-
-## Control guidance
-
-Hierbei kann oft auf bestehende Prozesslandkarten und Managementsysteme zurückgegriffen werden. Besteht noch keine Prozessübersicht in der Institution, so können die technischen und organisatorischen Praktiken als Ausgangsvorschlag für relevante Prozesse herangezogen werden (siehe Prozessschritt 2 - Anforderungsanalyse).
+../../../.by-id/grundschutz-plus-plus/_b843af63-e2a3-4dcd-ab8e-fe66dde9b138/_74e1ef8c-6faf-4741-8731-2cf7785dedbf/_b75cea5b-dc1e-4b96-b34a-5053242dabc1.md

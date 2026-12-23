@@ -1,9 +1,1 @@
-# PERS.1.1 - \[Grundlagen\] Verfahren und Regelungen
-
-## Control Statement
-
-Personal MUSS Verfahren und Regelungen zum Personalmanagement verankern.
-
-## Control guidance
-
-Der Prozess stellt sicher, dass qualifiziertes und zuverlässiges Personal für alle Aufgaben zur Verfügung steht und allen Beteiligten ihre Aufgaben und Zuständigkeiten bekannt sind. Hierbei sind Einstellung, Einarbeitung, Weiterbildung und Austritt von Mitarbeitenden zu berücksichtigen. Die bei der Festlegung des Verfahrens im Einzelnen zu berücksichtigenden Inhalte ergeben sich aus den Anforderungen dieser Praktik.
+../../../.by-id/grundschutz-plus-plus/_8c802b3e-567c-4dd2-a7d0-c915659deb57/_ead1a8df-7719-58c4-ab11-252554b98b40/_1ba30bb6-4b83-4e7c-b4f8-10d12531d50b.md

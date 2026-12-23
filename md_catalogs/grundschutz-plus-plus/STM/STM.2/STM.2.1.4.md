@@ -1,9 +1,1 @@
-# STM.2.1.4 - \[Anforderungspaket\] Modellierung der Anforderungen mit Zielobjektkategorie
-
-## Control Statement
-
-Strukturmodellierung MUSS die den Zielobjektkategorien zugehörigen Anforderungen auf die zugewiesenen Assets modellieren.
-
-## Control guidance
-
-Nun werden die Anforderungen aus dem GS++ auf die identifizierten Zielobjektkategorien modelliert. Die modellierten Anforderungen bilden das individuelle Anforderungspaket des festgelegten Informationsverbunds in Bezug auf den ausgewählten Geschäftsprozess.
+../../../.by-id/grundschutz-plus-plus/_deba3c17-15a1-450e-84a9-129ac73b0b84/_296d10e0-e54b-4c31-aadf-1307d5d9d3ba/_11fe535b-f1f3-49d2-ab01-65fc651281b5.md

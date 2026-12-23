@@ -1,9 +1,1 @@
-# BES.5.4 - \[Auswahl von Produkten und Dienstleistungen - Zusammenarbeit\] Informationssicherheitskontrollmechanismen
-
-## Control Statement
-
-Beschaffungsmanagement für Einkäufe SOLLTE Informationssicherheitskontrollmechanismen vereinbaren.
-
-## Control guidance
-
-Genaue und vollständige Beschreibung der Mechanismen, insbesondere zur Zugriffskontrolle durch Mehr-Faktor-Authentifizierung, Verschlüsselung von Daten beim Transport und bei der Speicherung, Härtung von Systemen, Überwachung sicherheitsrelevanter Ereignisse oder zum Schwachstellenmanagement.
+../../../.by-id/grundschutz-plus-plus/_cf85fe4e-56dc-4942-9564-aa80aa13a626/_70b4f78c-736e-4e2b-b2bf-367e4b41590d/_d2df7724-3a8a-4125-bd43-fa78cfe61d7b.md

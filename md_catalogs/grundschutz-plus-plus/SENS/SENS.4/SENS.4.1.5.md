@@ -1,9 +1,1 @@
-# SENS.4.1.5 - \[Authentisierung\] Biometrische Authentifikation
-
-## Control Statement
-
-Sensibilisierung für Nutzende SOLLTE gegen die Fälschbarkeit von biometrischen Authentifizierungsmerkmalen sensibilisieren.
-
-## Control guidance
-
-Ein Angreifer könnte z.B. einen Fingerabdruck von einer glatten Oberfläche abnehmen und damit ein Gerät missbräuchlich entsperren.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_44f9534d-e992-4c9c-8170-6e32f350cbd7/_9065b5b9-cf47-40c1-9238-0f3e2f912fb9.md

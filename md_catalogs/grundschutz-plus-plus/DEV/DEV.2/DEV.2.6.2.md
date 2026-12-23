@@ -1,9 +1,1 @@
-# DEV.2.6.2 - \[Softwareentwicklung - Security by Design\] Ausgabekodierung
-
-## Control Statement
-
-Entwicklung für Anwendungen SOLLTE eine Ausgabekodierung ausführen.
-
-## Control guidance
-
-Ausgabekodierung (Output Encoding) ist wichtig, da sie spezielle Zeichen neutralisiert und so Angriffe wie Cross-Site Scripting (XSS) oder HTML-Injektionen verhindert, die ansonsten Schadcode ausführen könnten. Empfehlenswert ist kontextabhängiges Encoding und Escaping, basierend auf standardisierten Frameworks wie OWASP ESAPI.
+../../../.by-id/grundschutz-plus-plus/_108b65aa-5964-49d7-b9eb-dc8946a923ca/_4be7dbf9-f9b9-4f79-8315-41cc9bd14030/_dee85b12-b7f9-445e-802a-bbe13d67538e.md

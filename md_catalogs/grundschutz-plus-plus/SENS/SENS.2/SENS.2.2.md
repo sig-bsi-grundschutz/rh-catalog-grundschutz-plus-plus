@@ -1,9 +1,1 @@
-# SENS.2.2 - \[Grundlegende Sensibilisierung\] Meldewege
-
-## Control Statement
-
-Sensibilisierung für Nutzende SOLLTE zu den Meldewegen und Informationsquellen bei Fragen informieren.
-
-## Control guidance
-
-Zur Bekanntgabe von Meldewegen gehört, welche Meldewege (z.B. Adresse, Rufnummer, Ticketsystem) zur Verfügung stehen und welche weiteren Informationsquellen (z.B. Wissensmanagement im Intranet, Dienstanweisungen, Betriebshandbuch, Chatbots) relevante Informationen zur Informationssicherheit enthalten.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_32b3abbe-7d9a-466f-afe5-4a42be1cc24a/_08dde2c0-4676-493f-bf6f-71453113b852.md

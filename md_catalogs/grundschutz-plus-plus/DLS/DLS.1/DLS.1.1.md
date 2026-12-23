@@ -1,9 +1,1 @@
-# DLS.1.1 - \[Grundlagen\] Verfahren und Regelungen
-
-## Control Statement
-
-Dienstleistersteuerung für Dienstleistungen MUSS ein Verfahren zur Steuerung und geordneten Beendigung von Dienstleistungsverträgen verankern.
-
-## Control guidance
-
-Hierzu gehört die Kontrolle der Einhaltung von Vereinbarungen zur Sicherheit mit Dienstleistern und (falls erforderlich) einen geeigneten Weg für die Beendigung von Verträgen vorzubereiten. Die bei der Festlegung des Verfahrens im Einzelnen zu berücksichtigenden Inhalte ergeben sich aus den Anforderungen dieser Praktik.
+../../../.by-id/grundschutz-plus-plus/_1291637b-aa0e-4b80-a309-5aca40e1c01b/_4211a377-80ba-505b-826c-c74ccd5c6208/_41ed06ba-0c2f-4c7e-abef-96b13e838061.md

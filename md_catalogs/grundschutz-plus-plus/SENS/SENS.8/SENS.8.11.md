@@ -1,9 +1,1 @@
-# SENS.8.11 - \[Physische Sicherheit\] Verwendung von Brandschutmitteln
-
-## Control Statement
-
-Sensibilisierung für Mitarbeitende SOLLTE zur korrekten Verwendung bereitgestellter Brandschutz-Hilfsmittel sensibilisieren.
-
-## Control guidance
-
-Hierzu zählt z.B. die Einweisung in die korrekte Verwendung von Handfeuerlöschern, welche in Serverräumen oder Rechenzentren bereitgestellt werden.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_7b79ab25-2173-4657-8ed3-c4b17a664931/_37823d46-59ad-487b-bba1-5917c017c625.md

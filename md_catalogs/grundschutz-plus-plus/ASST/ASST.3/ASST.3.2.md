@@ -1,9 +1,1 @@
-# ASST.3.2 - \[Regelungen zum Gebrauch\] Entfernung nicht erforderlicher Rest- oder Zusatzdaten
-
-## Control Statement
-
-Informationen und Assets für Daten SOLLTE die Entfernung nicht erforderlicher Rest- oder Zusatzdaten verankern.
-
-## Control guidance
-
-Hierunter können z.B. Metainformationen wie Bearbeitername oder Geostandort fallen. Handelt es sich um strukturierte Daten, so ist eine automatisierte Entfernung leicht möglich. Für unstrukturierte Daten hat sich eine Kombination aus automatischer Filterung / Regex und manueller Überprüfung bewährt.
+../../../.by-id/grundschutz-plus-plus/_02088622-573d-4225-883c-9afe0c7dc69b/_ded840ba-8462-49cb-bde7-dfb2632d7871/_5316fe85-7996-41dc-a475-4d5cfeda250c.md

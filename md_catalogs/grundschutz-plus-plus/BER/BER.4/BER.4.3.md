@@ -1,9 +1,1 @@
-# BER.4.3 - \[Berechtigungsmanagement\] Begründung von Berechtigungen
-
-## Control Statement
-
-Berechtigung SOLLTE die Vergabe von Berechtigungen und Änderungen an Berechtigungen mit einer Begründung dokumentieren.
-
-## Control guidance
-
-Zweck ist die Nachvollziehbarkeit der Vergabe von Berechtigungen. Die Dokumentation kann z.B. mit einem Identity-Access-Management oder Personalmanagementsystem automatisiert werden.
+../../../.by-id/grundschutz-plus-plus/_389cd5ad-fb81-4a95-8f7a-8f1fe1881709/_a4083c4c-2ba7-4444-be07-6171b5d83f28/_d1151b4b-8e26-48fe-a4fe-8c6f14d3bdce.md

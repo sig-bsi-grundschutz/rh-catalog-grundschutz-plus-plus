@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  geb.3.6-prm1:
-    values:
----
-
-# GEB.3.6 - \[Physischer Zutritt\] Einbruchmeldeanlagen
-
-## Control Statement
-
-Gebäudemanagement für Standorte KANN Einbrüche nach {{ insert: param, geb.3.6-prm1 }} überwachen.
-
-## Control guidance
-
-Für Standorte mit erhöhtem Schutzbedarf ist eine Einbruchmeldeanlage sinnvoll. Die Anforderung gilt erst dann als umgesetzt, wenn alle vorhandenen Türen, Fenster und sonstige geschützte Öffnungen über die Einbruchmeldeanlage auf Verschluss, Verriegelung und Durchbruch überwacht werden.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_ae1d6874-2947-4e06-9dac-edb94ba47bd2/_01193c74-a4fc-4669-816c-651fcdca362e.md

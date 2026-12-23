@@ -1,9 +1,1 @@
-# KONF.7.9 - \[Schutz vor Schadcode\] Einschränkung der Installation
-
-## Control Statement
-
-Konfiguration für IT-Systeme SOLLTE die Installation von Anwendungen einschränken.
-
-## Control guidance
-
-Es empfiehlt sich z.B. die zu installierende Software nicht unkontrolliert in das Wurzeldateisystem des Betriebssystems zu installieren. Wenn die zu installierende Software aus dem Quellcode kompiliert werden soll, dann empfiehlt es sich diese nur unter einem unprivilegierten Konto zu entpacken, zu konfigurieren und zu übersetzen.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_cf654423-ecec-43a5-98aa-b1af0a023e17/_6bb8fed8-6745-4b58-81cb-ddff66da28d9.md

@@ -1,9 +1,1 @@
-# GEB.7.2 - \[Schlüsselverwaltung\] Verwahrung von Schlüsseln
-
-## Control Statement
-
-Gebäudemanagement für Nutzende von Standorten SOLLTE zur Verwahrung von Schlüsseln anweisen.
-
-## Control guidance
-
-Eine Verwahrung ist eine Aufbewahrung von Zugangssschlüsseln derart, dass Unbefugte keinen Zugriff hierauf haben. Dies kann durch das Mitführen der Schlüssel, oder durch eine verschlossene Aufbewahrung, z.B. in einem Schlüsselschrank, umgesetzt werden.
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_9d651c54-5613-407c-a035-abe0039cf0fe/_b4af7248-ff08-4cb7-99b5-cd5f589ec1df.md

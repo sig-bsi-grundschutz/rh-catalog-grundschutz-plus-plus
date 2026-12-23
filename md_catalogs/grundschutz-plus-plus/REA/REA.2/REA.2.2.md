@@ -1,9 +1,1 @@
-# REA.2.2 - \[Reaktion\] Automatische Erstreaktion
-
-## Control Statement
-
-Sicherheitsvorfallsbehandlung KANN eine automatische Erstreaktion aktivieren.
-
-## Control guidance
-
-Die automatische Erstreaktion kann je nach Risikoprofil durch institutionseigene Host- oder Network Intrusion Prevention Systeme (HIPS / NIPS) oder eine vergleichbare Cloud-Lösung umgesetzt werden.
+../../../.by-id/grundschutz-plus-plus/_28b2c88b-1a2a-4f9f-81c0-5d46b50c8f04/_30760622-d505-4b78-a59c-4acdee3c4a6b/_3c124fd5-bd24-4864-a931-b3a226177f2e.md

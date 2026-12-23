@@ -1,9 +1,1 @@
-# GEB.10.2.1 - \[Schutz vor Elementarschäden\] Baulicher Brandschutz
-
-## Control Statement
-
-Gebäudemanagement für Räume SOLLTE bauliche Brandschutzeinrichtungen nach den entsprechenden Normen installieren.
-
-## Control guidance
-
-Relevant ist für das Brandverhalten von Bauprodukten und Bauarten die europäische Normenreihe DIN EN 13501 mit ihren sieben Klassen (A1, A2, B, C, D, E, F).
+../../../.by-id/grundschutz-plus-plus/_17b37cff-5445-4487-acec-ef18d91cfec2/_cbe8a318-2d67-4edc-a3d6-b892498b111b/_d2545c9e-2476-4841-a9a6-dafa9b471f1b.md

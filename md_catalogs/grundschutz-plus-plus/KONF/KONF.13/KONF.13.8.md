@@ -1,15 +1,1 @@
----
-x-trestle-set-params:
-  konf.13.8-prm1:
-    values:
----
-
-# KONF.13.8 - \[Senden und Empfangen von Nachrichten\] DMARC-Reports
-
-## Control Statement
-
-Konfiguration für E-Mail KANN DMARC-Reports {{ insert: param, konf.13.8-prm1 }} überprüfen.
-
-## Control guidance
-
-Mit DMARC kann der Empfänger dem Sender automatische Berichte über den DMARC-Status empfangener E-Mails bereitstellen. Diese Berichte liefern Hinweise auf fehlgeschlagene Authentifizierungsprüfungen, Fehlkonfigurationen oder Missbrauchsversuche. Eine automatisierte Auswertung unterstützt dabei, Zustellprobleme frühzeitig zu erkennen und geeignete Korrekturmaßnahmen abzuleiten.
+../../../.by-id/grundschutz-plus-plus/_8e46d34c-5145-44f8-882e-790e2dcffa09/_268f6bca-9550-461a-85a5-7da7908fb95c/_96dd928d-e5ac-47ec-a2a2-320ae0359e73.md

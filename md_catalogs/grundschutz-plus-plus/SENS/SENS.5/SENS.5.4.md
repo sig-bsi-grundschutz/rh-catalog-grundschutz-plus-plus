@@ -1,9 +1,1 @@
-# SENS.5.4 - \[Umgang mit Informationen\] Rest- und Zusatzdaten
-
-## Control Statement
-
-Sensibilisierung für Nutzende SOLLTE zur Vermeidung oder Entfernung von Rest- und Zusatzdaten vor dem Versand sensibilisieren.
-
-## Control guidance
-
-Rest- und Zusatzinformationen sind z.B. die Metadatenfelder in Office- oder PDF-Dateien, sowie die Änderungshistorie.
+../../../.by-id/grundschutz-plus-plus/_66da6dfc-8bb3-4dcb-9809-72f3be19845e/_0ff0f2da-afe5-49eb-825b-59c101cb39c0/_ff7cc34b-1d15-42f0-8d2d-2c9dd77d6474.md
