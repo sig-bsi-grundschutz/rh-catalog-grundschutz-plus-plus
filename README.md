@@ -8,7 +8,7 @@ This repo does **not** edit, extend, or reinterpret catalog content. Profile sel
 | --- | --- |
 | `catalogs/grundschutz-plus-plus/catalog.json` | Exact OSCAL catalog synced from BSI |
 | `md_catalogs/grundschutz-plus-plus/` | Generated Markdown (one file per control, by human label) |
-| `md_catalogs/.by-id/grundschutz-plus-plus/` | Same controls as OSCAL `id` symlinks for trestle generate/assemble |
+| `md_catalogs/.by-id/grundschutz-plus-plus/` | Same controls as OSCAL `id` symlinks (trestle layout; CI generate-only) |
 | `upstream.env` | Upstream repo/path/ref used by the sync workflow |
 
 - [View catalog markdown](#view-catalog-markdown)
@@ -19,7 +19,7 @@ This repo does **not** edit, extend, or reinterpret catalog content. Profile sel
 
 ##### View catalog markdown
 
-Navigate to `md_catalogs/grundschutz-plus-plus/`, then descend by human **label** (e.g. `GEB/GEB.1/GEB.1.1.1.md`). Those are the real Markdown files (so GitHub shows content); do not hand-edit them — regenerate after a catalog sync. `md_catalogs/.by-id/grundschutz-plus-plus/` mirrors the same controls under OSCAL `id` (`_<uuid>`) as symlinks for trestle generate/assemble. Do not point `catalog-assemble` at the label tree.
+Navigate to `md_catalogs/grundschutz-plus-plus/`, then descend by human **label** (e.g. `GEB/GEB.1/GEB.1.1.1.md`). Those are the real Markdown files (so GitHub shows content); do not hand-edit them — regenerate after a catalog sync. `md_catalogs/.by-id/grundschutz-plus-plus/` mirrors the same controls under OSCAL `id` (`_<uuid>`) as symlinks for trestle layout. CI only **generates** markdown from `catalog.json` — it never assembles markdown back into the catalog.
 
 <details>
 <summary>visual</summary>
